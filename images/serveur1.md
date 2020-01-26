@@ -1,8 +1,13 @@
 ## Navigateur / Serveur Web 
 
 @startuml
-Navigateur   -[#red]->       "Serveur Web"    : REQUETE
-"Serveur Web"  -[#0000FF]->    Navigateur     : REPONSE
+
+actor visiteur #green
+
+visiteur        ->              Navigateur       : adresse page Web (URL)
+Navigateur      -[#red]->       "Serveur Web"    : REQUETE
+"Serveur Web"   -[#0000FF]->    Navigateur       : REPONSE
+Navigateur      ->              visiteur         : afficher page Web
 @enduml
 
 ## Front / Back 
