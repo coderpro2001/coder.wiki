@@ -346,6 +346,29 @@
     ET MOT DE PASSE:          (VOTRE NOM EN MAJUSCULES):2020
     IMPORTANT: CHANGER LE MOT DE PASSE ET EN CREER UN BIEN COMPLIQUE
 
+    LE SITE PUBLIC
+    https://isabelle.coderpro.fr/
+    
+    POUR ACCEDER A LA PARTIE ADMIN
+    https://isabelle.coderpro.fr/wp-admin/
+    LOGIN:          isabelle
+    MOT DE PASSE:   NOMDEFAMILLE:2020
+
+
+
+    LE SITE PUBLIC
+    https://axel.coder.pro.fr/
+    POUR ACCEDER A LA PARTIE ADMIN
+    https://axel.coderpro.fr/wp-admin/
+    LOGIN:          axel
+    MOT DE PASSE:   NOMDEFAMILLE:2020
+
+
+    LE SITE PUBLIC
+    https://altas.coder.pro.fr/
+    POUR ACCEDER A LA PARTIE ADMIN
+    https://altas.coderpro.fr/wp-admin/
+
 
 ## LIENS HTML
 
@@ -366,6 +389,42 @@
     https://www.w3schools.com/html/
 
 
+
+## DEMARRER AVEC WORDPRESS
+
+    VERIFIER QUE SON SITE EST BIEN INSTALLE
+
+    SE CONNECTER A LA PARTIE ADMINISTRATION
+
+    (CONSEIL: GARDER LES 2 PAGES DANS LES FAVORIS...)
+
+    ENSUITE DANS REGLAGES/LECTURE
+    COCHER L'OPTION POUR NE PAS ATTIRER LES MOTEURS DE RECHERCHE
+    (NE PAS OUBLIER D'ENREGISTRER...)
+
+    CREER 2 PAGES
+    Accueil
+    Blog
+
+    ET ENSUITE CHANGER LES OPTIONS
+    DANS REGLAGES/LECTURE
+
+    La page d’accueil affiche
+        CHOISIR POUR PAGE D'ACCUEIL VOTRE PAGE Accueil
+        CHOISIR POUR PAGE DES ARTICLES VOTRE PAGE Blog
+
+
+
+    https://drive.google.com/drive/folders/
+    
+    0BxDBS7E
+    aaokRZTV
+    ockF0Si1
+    VaUk
+
+    ALLER SUR LE DOSSIER PARTAGE
+    ET CHOISIR LE BLOC THEME-Divi.zip
+    ET CHOISIR DE LE TELECHARGER
 
 
 
