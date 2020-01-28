@@ -347,6 +347,25 @@
     IMPORTANT: CHANGER LE MOT DE PASSE ET EN CREER UN BIEN COMPLIQUE
 
 
+## LIENS HTML
+
+    EN FRANCAIS
+
+    https://developer.mozilla.org/fr/docs/Web/HTML/Element
+
+    https://openclassrooms.com/fr/courses/1603881-apprenez-a-creer-votre-site-web-avec-html5-et-css3
+
+
+    https://openclassrooms.com/fr/courses/1603881-apprenez-a-creer-votre-site-web-avec-html5-et-css3/1604361-creez-votre-premiere-page-web-en-html
+
+
+    EN ANGLAIS
+
+    https://www.freecodecamp.org/news/html-full-course-for-beginners/
+
+    https://www.w3schools.com/html/
+
+
 
 
 
