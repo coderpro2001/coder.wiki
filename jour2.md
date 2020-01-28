@@ -310,6 +310,43 @@
     => SCENARIO REEL 
 
 
+## CET APRES MIDI
+
+    JE RAJOUTE DE LA THEORIE ? non...
+
+    EXERCICE PRATIQUE:
+
+    CONTINUER A TRAVAILLER SUR VOTRE ARTICLE WORDPRESS POUR CREER VOTRE PAGE CV
+    https://simplon.coderpro.fr/
+    https://simplon.coderpro.fr/wp-admin/
+    login:          studio
+    mot de passe:   Guillaume:2020
+
+    
+    CODER UNE PAGE HTML DE ZERO...
+    AVEC VISUAL STUDIO CODE
+    CREER UN DOSSIER SUR LE BUREAU simplon
+    DANS CE DOSSIER CREER UN SOUS-DOSSIER jour2
+    ET DANS CE SOUS-DOSSIER CREER UNE PAGE HTML cv.html
+    CODEE DE ZERO...
+    OBJECTIF: CREER UNE PAGE POUR VOTRE CV
+
+    POUR VALIDER VOTRE CODE HTML
+    COPIER VOTRE CODE HTML ICI
+    ET LANCER LA VERIFICATION DU CODE
+    https://validator.w3.org/#validate_by_input
+
+
+    CREER VOTRE SITE PERSO WORDPRESS
+    https://yacine.coderpro.fr
+    ...
+    https://yacine.coderpro.fr/wp-admin/
+    JE VAIS CREER UN COMPTE ADMINISTRATEUR
+    LOGIN AVEC VOTRE PRENOM   yacine
+    ET MOT DE PASSE:          (VOTRE NOM EN MAJUSCULES):2020
+    IMPORTANT: CHANGER LE MOT DE PASSE ET EN CREER UN BIEN COMPLIQUE
+
+
 
 
 
