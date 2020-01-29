@@ -241,6 +241,149 @@ EST SUREMENT DEJA QUELQUE PART SUR INTERNET
     https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
 
+## EXERCICE POUR CET APRES-MIDI
+
+
+    CREER UN SITE VITRINE DE QUELQUES PAGES
+    EN HTML ET CSS
+
+    * AJOUTER PLUSIEURS SECTIONS
+    * AJOUTER DES IMAGES
+    * AJOUTER DES COLONNES
+
+## ETAPES POUR CREER UN SITE VITRINE
+
+
+    PERSONA CLIENT:
+    QUI EST LE CLIENT ?
+    depanneur smartphone
+
+    CREER UN DOSSIER exo3
+    DANS CE DOSSIER ON VA CREER KES FICHIERS POUR NOS PAGES
+    ACCUEIL         index.html
+    SERVICES        services.html    
+    CONTACT         contact.html
+
+    => CREER LES 3 FICHIERS (VIDES POUR LE MOMENT)
+
+    => COMMENCER A TRAVAILLER SUR LA PAGE D'ACCUEIL
+    => index.html
+
+    CREER LA STRUCTURE DE BASE HTML5 (AVEC VSCODE...)
+
+    ON AJOUTE DANS LA BALISE body
+    LES 3 BALISES
+    header
+    main
+    footer
+
+    <body>
+        <!-- ICI JE VAIS CONSTRUIRE LA STRUCTURE DE MA PAGE -->
+        <header>
+
+        </header>
+        <main>
+
+        </main>
+        <footer>
+            
+        </footer>    
+    </body>
+
+
+    ET ENSUITE JE RAJOUTE UN NIVEAU DE BALISES SUPPLEMENATAIRES
+
+    <body>
+    <!-- ICI JE VAIS CONSTRUIRE LA STRUCTURE DE MA PAGE -->
+        <header>
+            <h1>TITRE DE MA PAGE</h1>
+        </header>
+        <main>
+            <section>
+                <h2>SECTION 1</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste voluptatem debitis magni animi suscipit, maxime nobis expedita voluptatibus molestias voluptatum! Expedita quam minima id debitis. Suscipit quas aperiam excepturi perspiciatis?</p>
+            </section>
+        </main>
+        <footer>
+            <p>tous droits réservés</p>
+        </footer>    
+    </body>
+
+
+
+    POUR INSERER UNE IMAGE, ON UTILISE LA BALISE img
+    ET L'ATTRIBUT src POUR FOURNIR LE FICHIER QUI CONTIENT NOTRE IMAGE
+    (L'ATTRIBUT alt FOURNIT LE TEXTE POUR LES PERSONNES MALVOYANTES)
+
+    <img src="smartphone-casse.jpg" alt="smartphone cassé">
+
+
+    SI ON VEUT AJOUTER DES COLONNES
+    IL FAUT CREER 2 NIVEAUX DE BALISES
+    UNE BALISE PARENTE AVEC UNE CLASSE class="container"
+    ET LES BALISES ENFANTS QUI REPRESENTENT CHAQUE COLONNE
+
+    <div class="container">
+        <div>COLONNE1</div>
+        <div>COLONNE2</div>
+        <div>COLONNE3</div>
+    </div>
+
+
+    UNE FOIS QUE LA STRUCTURE DU CONTENU EST EN PLACE
+    ON PEUT COMMENCER A AJOUTER DU CODE CSS (Cascading StyleSheet)
+    POUR AMELIORER LA MISE EN PAGE
+    => CONSEIL
+    => AJOUTER DES ATTRIBUTS class="" SUR LES BALISES IMPORTANTES
+    => VA PERMETTRE DE SIMPLIFIER LES SELECTEURS CSS
+    => AVEC PLUS DE PRATIQUE, CE SERA PLUS FACILE...
+
+    POUR AJOUTER DU CSS QUI SERA COMMUN A TOUTES LES PAGES
+    CREER UN FICHIER style.css
+    ET ON VA LE RELIER AU FICHIER HTML
+    AVEC LA BALISE link
+        AVEC LES ATTRIBUTS rel ET href
+
+    <link rel="stylesheet" href="style.css">
+
+    (LA BALISE link EST ENFANT DE LA BALISE head)
+
+    ET ENSUITE AJOUTER LE CODE CSS A APPLIQUER
+
+```css
+    /* ICI ON METTRA LE CODE CSS COMMUN POUR TOUTES LES PAGES DU SITE */
+
+h1  /* SELECTEUR DE BALISE */ 
+{
+    /* ON VA DONNER LES PROPRIETES CSS A APPLIQUER SUR NOTRE SELECTION */
+    color: rgb(0,0,255);
+    text-align: center;
+    font-size:20px;
+}
+
+img 
+{
+    max-width:100%; /* TAILLE MAXIMALE */
+}
+
+/* CSS FLEX POUR AFFICHER DES COLONNES */
+/* 
+QUAND ON A UNE BALISE AVEC L'ATTRIBUT class="container"
+POUR LE SELECTIONNER EN CSS
+ON ECRIT 
+.container
+
+*/
+.container
+{
+    display: flex;  /* PERMET D'AFFICHER LES BALISES ENFANT EN COLONNES */
+    justify-content: space-between;  /* REPARTIT LES COLONNES SUR TOUTE LA LARGEUR */
+}
+
+```
+
+
+
 
 
 
