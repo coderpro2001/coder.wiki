@@ -265,7 +265,10 @@ EST SUREMENT DEJA QUELQUE PART SUR INTERNET
     CONTACT         contact.html
 
     => CREER LES 3 FICHIERS (VIDES POUR LE MOMENT)
-
+        ATTENTION: 
+        POUR LES NOMS DES FICHIERS, PAS DE CARACTERES SPECIAUX, ACCENTS, etc...
+        SEULEMENT LES minuscules, lettres, chiffres, et tiret haut "-"
+        
     => COMMENCER A TRAVAILLER SUR LA PAGE D'ACCUEIL
     => index.html
 
