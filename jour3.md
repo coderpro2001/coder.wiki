@@ -268,7 +268,7 @@ EST SUREMENT DEJA QUELQUE PART SUR INTERNET
         ATTENTION: 
         POUR LES NOMS DES FICHIERS, PAS DE CARACTERES SPECIAUX, ACCENTS, etc...
         SEULEMENT LES minuscules, lettres, chiffres, et tiret haut "-"
-        
+
     => COMMENCER A TRAVAILLER SUR LA PAGE D'ACCUEIL
     => index.html
 
@@ -384,6 +384,14 @@ ON ECRIT
 }
 
 ```
+
+## ASTUCES
+
+
+    POUR ENLEVER LA COULEUR DE FOND ET OBTENIR UNE ZONE EN TRANSPARENCE
+    AVEC UNE IMAGE AU FORMAT JPG VERS UN FORMAT PNG
+
+    https://www.remove.bg/upload
 
 
 
