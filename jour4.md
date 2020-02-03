@@ -196,8 +196,10 @@
 
     DANS LE DOSSIER simplon/jour4/
 
-    CONSEIL: LES NOMS DE DOSSIERS ET FICHIERS
-        EN minuscule ET JAMAIS DE CARACTERE SPECIAL
+    CONSEIL: 
+        LES NOMS DE DOSSIERS ET FICHIERS
+        EN minuscule 
+        ET JAMAIS DE CARACTERE SPECIAL
         QUE DES LETTRES ET CHIFFRES 
         UTILISER COMME SEPARATEUR - 
         (TIRET HAUT DU 6...)
@@ -230,8 +232,22 @@
 
 
 
+### ARBORESCENCE QU'ON MET EN PLACE
 
 
+    jour4
+    ├── assets
+    │   ├── css
+    │   │   └── style.css
+    │   └── img
+    │       ├── equipe.jpg
+    │       └── smartphone-casse.jpg
+    └── index.html
+
+
+## ANTISECHES HTML, CSS
+
+    https://htmlcheatsheet.com/css/
 
 
 
