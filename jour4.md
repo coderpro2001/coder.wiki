@@ -165,8 +165,9 @@
         * NAVIGATEUR
         * SERVEUR WEB (XAMPP)
         http://localhost/
+
         APACHE ASSOCIE LE DOSSIER htdocs/ 
-        AVEC LA RACINE DU NOM DE DOMAINE
+        AVEC LA RACINE DU NOM DE DOMAINE http://localhost/
 
     http://localhost/simplon/jour4/index.html
 
@@ -189,7 +190,7 @@
 
 
 
-    EXERCICE PRATIQUE POUR CET APRES-MIDI
+## SITE STATIQUE: EXERCICE PRATIQUE POUR CET APRES-MIDI
 
     CREER UN SITE DE 3 PAGES
 
