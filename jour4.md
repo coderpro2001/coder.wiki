@@ -221,6 +221,18 @@
     http://localhost/simplon/jour4/contact.html
 
 
+### LES FORMATS D'IMAGES POUR LE WEB
+
+    jpg     => PAS DE TRANSPARENCE
+    png     => PEUT AVOIR DE LA TRANSPARENCE
+    gif     => PEUT AVOIR DE LA TRANSPARENCE ET ANIMATION
+    svg     => VECTORIEL
+
+
+
+
+
+
 
 
 
