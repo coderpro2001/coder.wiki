@@ -122,30 +122,119 @@
 
 
 
-UNE FOIS INSTALLE
+    UNE FOIS INSTALLE
 
-VERIFIER QUE TOUT FONCTIONNE
-
-
-DANS LE NAVIGATEUR, ENTRER CETTE URL:
-
-http://localhost/
+    VERIFIER QUE TOUT FONCTIONNE
 
 
-CEUX SUR LINUX, VOUS DEVEZ AVOIR UN DOSSIER htdocs
+    DANS LE NAVIGATEUR, ENTRER CETTE URL:
 
-/opt/lampp/htdocs
+    http://localhost/
 
 
-CEUX SUR WINDOWS
+    CEUX SUR LINUX, VOUS DEVEZ AVOIR UN DOSSIER htdocs
 
-C:/xampp/htdocs
+    /opt/lampp/htdocs
 
-BIEN MEMORISER COMMENT RETROUVER CE DOSSIER htdocs
-CAR VOUS PASSER VOTRE VIE AVEC
 
-=> DANS VISUAL STUDIO CODE, 
-    VOUS ALLEZ OUVRIR CE DOSSIER htdocs
+    CEUX SUR WINDOWS
+
+    C:/xampp/htdocs
+
+    BIEN MEMORISER COMMENT RETROUVER CE DOSSIER htdocs
+    CAR VOUS PASSER VOTRE VIE AVEC
+
+    => DANS VISUAL STUDIO CODE, 
+        VOUS ALLEZ OUVRIR CE DOSSIER htdocs
+
+
+    CREER DANS htdocs UN SOUS-DOSSIER simplon
+
+    CEUX SUR LINUX
+
+    /opt/lampp/htdocs/simplon/
+
+
+    CEUX SUR WINDOWS
+
+    C:/xampp/htdocs/simplon/
+
+
+    SUR UN VRAI PROJET:
+    * LE DEVELOPPEUR CODE SUR SON ORDINATEUR
+        * NAVIGATEUR
+        * SERVEUR WEB (XAMPP)
+        http://localhost/
+        APACHE ASSOCIE LE DOSSIER htdocs/ 
+        AVEC LA RACINE DU NOM DE DOMAINE
+
+    http://localhost/simplon/jour4/index.html
+
+        APACHE VA CHERCHER LE FICHIER index.html
+        QUI DOIT ETRE DANS LES SOUS-DOSSIERS 
+        /simplon/jour4/
+
+
+    * ENSUITE, QUAND LE SITE EST PRET
+        ON MET EN "PRODUCTION"
+        ON VA TRANSFERER LE SITE "LOCAL" SUR LE VRAI HEBERGEMENT
+        https://coderpro.fr/
+
+
+    EXERCICE:
+
+    QUELLE EST L'URL DANS LE NAVIGATEUR POUR AFFICHER LA PHOTO ?
+
+    http://localhost/simplon/jour4/assets/img/smartphone-casse.jpg
+
+
+
+    EXERCICE PRATIQUE POUR CET APRES-MIDI
+
+    CREER UN SITE DE 3 PAGES
+
+    DANS LE DOSSIER simplon/jour4/
+
+    CONSEIL: LES NOMS DE DOSSIERS ET FICHIERS
+        EN minuscule ET JAMAIS DE CARACTERE SPECIAL
+        QUE DES LETTRES ET CHIFFRES 
+        UTILISER COMME SEPARATEUR - 
+        (TIRET HAUT DU 6...)
+
+
+    CREER UN SITE 
+    AVEC DES COLONNES 
+    ET DES IMAGES
+
+    LES FICHIERS CSS SERONT DANS UN SOUS-DOSSIER
+    assets/css/
+    LES FICHIERS IMAGES SERONT DANS UN SOUS-DOSSIER
+    assets/img/
+
+    SI TOUT SE PASSE BIEN
+    LES 3 PAGES DE VOTRE SITE AURONT COMME URL COMPLETES
+    DANS LE NAVIGATEUR
+
+    http://localhost/simplon/jour4/index.html
+    http://localhost/simplon/jour4/services.html
+    http://localhost/simplon/jour4/contact.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
