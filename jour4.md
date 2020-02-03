@@ -247,6 +247,12 @@
 
 ## ANTISECHES HTML, CSS
 
+    LA LISTE DES PROPRIETES CSS EST TRES LONGUE
+    (PLUSIEURS CENTAINES...)
+    
+    https://css-tricks.com/almanac/properties/
+
+
     https://htmlcheatsheet.com/css/
 
 
