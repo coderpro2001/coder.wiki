@@ -154,7 +154,33 @@
 
     (Sync FAIT D'ABORD UN pull ET ENSUITE UN push...)
 
-    
+
+## URL COMPLETE, ABSOLUE, RELATIVE
+
+
+    URL COMPLETE
+
+    http://localhost:81/simplon/projet/jour5/index.html
+
+    URL ABSOLUE
+    /simplon/projet/jour5/index.html
+
+    SI JE VEUX CHARGER UN FICHIER CSS
+    URL COMPLETE
+    http://localhost:81/simplon/projet/jour5/assets/css/style.css
+
+    URL ABSOLUE (SANS NOM DE DOMAINE)
+    /simplon/projet/jour5/assets/css/style.css
+
+    URL RELATIVE PAR RAPPORT A index.html
+    (ON PART DU DOSSIER QUI CONTIENT index.html)
+    assets/css/style.css
+
+
+
+
+
+
 
 
 
