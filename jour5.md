@@ -73,6 +73,97 @@
 
 
 
+## CREER UN COMPTE SUR github.com
+
+    https://github.com/
+
+    CREER SON COMPTE
+    ET SE CONNECTER A SON COMPTE github.com
+
+    SI ON A BIEN CREE SON COMPTE, ON PEUT ACCEDER A SON ESPACE github.com AVEC UNE URL COMME CA:
+
+    https://github.com/testlonghai
+
+
+
+    CREER UN REPOSITORY SUR github.com
+    ET ENSUITE PRENDRE L'URL EN HTTPS
+    ET ENTRER LA LIGNE DE COMMANDE DANS LE TERMINAL VSCODE
+
+    git clone https://github.com/testlonghai/projet.git
+
+
+    ON A DANS NOTRE DOSSIER simplon UN DOSSIER projet
+    ON VA CODER DANS LE DOSSIER projet
+    ET ENSUITE, ON VA CREER DES SAUVEGARDES
+    ET ENSUITE, ON VA TRANSFERER CES SAUVEGARDES SUR github.com
+
+
+    POUR CONFIGURER GIT 
+
+    OUVRIR UN TERMINAL DANS LE DOSSIER projet
+    2 MANIERES:
+    * CLIQUER SUR LE DOSSIER projet ET DANS LE MENU CONTEXTUEL
+    OUVRIR Open in Terminal
+    * DANS LE MENU DE VSCODE Terminal / New Terminal
+        ET ENSUITE CHANGER DE DOSSIER
+        cd projet
+
+    UNE FOIS QUE LE TERMINAL EST DANS LE BON DOSSIER
+
+    git config user.name testlonghai
+
+    git config user.email testlonghai@applh.com
+
+    REUSSIR A OUVRIR LE FICHIER .git/config
+    => PAS POSSIBLE AVEC VSCODE
+    => PASSER VOTRE EXPLORATEUR DE FICHIER
+    
+    ENSUITE MODIFIER LE FICHIER .git/config
+
+    	url = https://votreusernamegit:VOTREMOTDEPASSE@github.com/testlonghai/projet.git
+
+
+## ETAPES DE DEVELOPPEMENT
+
+
+    POUR LES PROCHAINES SEMAINES
+    ON VA TRAVAILLER DANS LE DOSSIER simplon/projet/
+
+    ET VOUS ALLEZ VERIFIER SUR VOTRE SERVEUR WEB LOCAL (XAMPP) QUE VOTRE CODE FONCTIONNE
+    ENSUITE, VOUS ALLEZ SAUVEGARDER VOTRE CODE EN FAISANT UN commit
+    ET ENSUITE, VOUS ALLEZ PUBLIER VOTRE CODE SUR github.com
+    ENSUITE, ON POURRA SUR LE VRAI HEBERGEMENT (coderpro.fr) RECUPERER VOTRE CODE DEPUIS github.com
+
+
+## EXERCICE PRATIQUE POUR CET APRES-MIDI
+
+    CREER UN DOSSIER simplon/projet/jour5/
+    ET AJOUTER 3 FICHIERS POUR CREER UN SITE DE 3 PAGES
+    simplon/projet/jour5/index.html
+    simplon/projet/jour5/services.html
+    simplon/projet/jour5/contact.html
+
+
+    TRAVAIL EN PLUS: 
+    FAIRE DES SAUVEGARDES A CHAQUE ETAPE IMPORTANTE
+    (commit => ajouter un message explicatif et Ctrl-Entrée)
+
+    ET ENSUITE, FAIRE DES SYNCHRO (Menu => Sync)
+    POUR ENVOYER SON CODE SUR github.com
+
+    (Sync FAIT D'ABORD UN pull ET ENSUITE UN push...)
+
+    
+
+
+
+
+
+
+
+
+
 
 
 
