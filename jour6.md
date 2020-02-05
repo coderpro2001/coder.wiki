@@ -2,7 +2,7 @@
 
 ## LIVESHARE DU MERCREDI
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?1EBCDDF25FC1946ED1D90CF20A1FD7AF2165
+https://prod.liveshare.vsengsaas.visualstudio.com/join?609CCB76F6C3092404D3C597BED634FC3071
 
 ## RESUME EPISODE PRECEDENT
 
