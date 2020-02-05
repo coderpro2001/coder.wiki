@@ -127,6 +127,23 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?609CCB76F6C3092404D3C597B
 
 
 
+    jour6
+    ├── index.php
+    ├── contact.php      
+    ├── services.php      
+    ├── assets
+    │   ├── css
+    │   │   └── style.css
+    │   └── img
+    │       └── fleur.jpg
+    ├── php
+    │   └── view
+    │       ├── footer.php
+    │       ├── header.php
+    │       ├── section-contact.php
+    │       ├── section-index.php
+    │       └── section-services.php
+
 
 
 
