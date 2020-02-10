@@ -394,7 +394,51 @@
         projet/jour7/
 
 
+### ARBORESCENCE POUR SITE ONEPAGE
 
+    onepage
+    ├── index.php
+    └── php
+        └── view
+            ├── footer.php
+            ├── header.php
+            └── section-cv.php
+
+### ARBORESCENCE POUR SITE VITRINE
+
+    vitrine
+    ├── index.php
+    ├── produits.php       
+    ├── contact.php       
+    ├── php
+    │   └── view
+    │       ├── footer.php
+    │       ├── header.php
+    │       ├── section-index.php
+    │       ├── section-produits.php
+    │       └── section-contact.php
+    ├── assets
+    │   └── css
+    │       └── style.css 
+
+
+
+### POUR AVOIR DES URLS PLUS COURTES
+
+    ON PEUT DEMARRER UN SERVEUR WEB AVEC PHP (SANS APACHE)
+
+    OUVRIR UN TERMINAL DANS LE DOSSIER DU PROJET 
+    PAR EXEMPLE onepage/
+    ET LANCER LA LIGNE DE COMMANDE
+
+    sudo php -S localhost:84
+
+    CELA VA DEMARRER UN SERVEUR WEB 
+    QUI VA ASSOCIER LE DOSSIER onepage/
+    AVEC L'URL http://localhost:84/
+
+    CHANGER DE PORT SI ON VEUT LANCER PLUSIEURS SERVEURS WEBS
+    EN MEME TEMPS
 
 
 
