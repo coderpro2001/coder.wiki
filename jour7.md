@@ -3,222 +3,375 @@
 ## LIEN LIVESHARE DU LUNDI 
 
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?918BAA35FDE14CA86095B3BBFA146DD19EEF
+    https://prod.liveshare.vsengsaas.visualstudio.com/join?918BAA35FDE14CA86095B3BBFA146DD19EEF
 
 ## PHP LANGAGE DE PROGRAMMATION
 
-* FRONT (NAVIGATEUR)
-HTML        LANGAGES DECLARATIFS
-CSS         LANGAGES DECLARATIFS
-(JS)        LANGAGE DE PROGRAMMATION
+    * FRONT (NAVIGATEUR)
+    HTML        LANGAGES DECLARATIFS
+    CSS         LANGAGES DECLARATIFS
+    (JS)        LANGAGE DE PROGRAMMATION
 
-* BACK (SERVEUR WEB)
-PHP         LANGAGE DE PROGRAMMATION
-(SQL)       LANGAGE DE REQUETE
-            (Structured Query Langage)
+    * BACK (SERVEUR WEB)
+    PHP         LANGAGE DE PROGRAMMATION
+    (SQL)       LANGAGE DE REQUETE
+                (Structured Query Langage)
 
-LANGAGE DECLARATIF: 
-    JE CODE LE RESULTAT ATTENDU
-    ET C'EST L'ORDINATEUR QUI SE DEBROUILLE POUR FAIRE LE TRAVAIL
-    => PLUTOT FACILE
-    exemple: text-align:center;
+    LANGAGE DECLARATIF: 
+        JE CODE LE RESULTAT ATTENDU
+        ET C'EST L'ORDINATEUR QUI SE DEBROUILLE POUR FAIRE LE TRAVAIL
+        => PLUTOT FACILE
+        exemple: text-align:center;
 
-LANGAGE PROGRAMMATION:
-    JE CODE LES INSTRUCTIONS ETAPES PAR ETAPES
-    ET L'ORDINATEUR SE CONTENTE DE SUIVRE MES INSTRUCTIONS
-    => LA RESPONSABILITE REVIENT AU DEVELOPPEUR
-    => PLUTOT DIFFICILE
-    => LE DEVELOPPEUR DOIR SAVOIR OU IL VEUT ARRIVER COMME OBJECTIF
+    LANGAGE PROGRAMMATION:
+        JE CODE LES INSTRUCTIONS ETAPES PAR ETAPES
+        ET L'ORDINATEUR SE CONTENTE DE SUIVRE MES INSTRUCTIONS
+        => LA RESPONSABILITE REVIENT AU DEVELOPPEUR
+        => PLUTOT DIFFICILE
+        => LE DEVELOPPEUR DOIR SAVOIR OU IL VEUT ARRIVER COMME OBJECTIF
 
 
 ## EXERCICES PRATIQUES
 
-* JE CODE DE ZERO
+    * JE CODE DE ZERO
 
-ONEPAGE
-VITRINE
-BLOG    (WEB LOG => JOURNAL INTIME MAIS PUBLIC)
-CMS     (Content Management System => WORDPRESS)
-SITE ANNONCES OU MARKETPLACE
+    ONEPAGE
+    VITRINE
+    BLOG    (WEB LOG => JOURNAL INTIME MAIS PUBLIC)
+    CMS     (Content Management System => WORDPRESS)
+    SITE ANNONCES OU MARKETPLACE
 
-* J'UTILISE DES OUTILS EXISTANTS
+    * J'UTILISE DES OUTILS EXISTANTS
 
-+ WORDPRESS
-+ LARAVEL   (FRAMEWORK)
+    + WORDPRESS
+    + LARAVEL   (FRAMEWORK)
 
-=> OBJECTIF CONSTRUIRE VOTRE PORTFOLIO
+    => OBJECTIF CONSTRUIRE VOTRE PORTFOLIO
 
-* JE CODE DE ZERO => LENT ET DIFFICILE
-* BIBLIOTHEQUE DE CODE (LIBRARY)
-* FRAMEWORK = BIBLIOTHEQUE + ORGANISATION SPECIFIQUE POUR L'UTILISER (DOSSIERS ET FICHIERS)
-* CMS = FRAMEWORK + BACK-OFFICE (PARTIE ADMINISTRATION)
+    * JE CODE DE ZERO => LENT ET DIFFICILE
+    * BIBLIOTHEQUE DE CODE (LIBRARY)
+    * FRAMEWORK = BIBLIOTHEQUE + ORGANISATION SPECIFIQUE POUR L'UTILISER (DOSSIERS ET FICHIERS)
+    * CMS = FRAMEWORK + BACK-OFFICE (PARTIE ADMINISTRATION)
 
 ## PHP BASES DE LANGAGES DE PROGRAMMATION
 
-(CE SERA AUSSI VALABLE POUR JS... COOL...)
+    (CE SERA AUSSI VALABLE POUR JS... COOL...)
 
-DOCUMENTATION DE REFERENCE POUR PHP
-(EN FRANCAIS MAIS AUSSI TRADUIT EN D'AUTRES LANGUES...)
-https://www.php.net/manual/fr/
+    DOCUMENTATION DE REFERENCE POUR PHP
+    (EN FRANCAIS MAIS AUSSI TRADUIT EN D'AUTRES LANGUES...)
+    https://www.php.net/manual/fr/
 
-A LIRE UN JOUR OU L'AUTRE...
-https://www.php.net/manual/fr/langref.php
+    A LIRE UN JOUR OU L'AUTRE...
+    https://www.php.net/manual/fr/langref.php
 
 
 ### VARIABLES ET VALEURS
 
 
-EN PHP, ON VA DONNER DES NOMS AUX VARIABLES POUR LES DISTINGUER
-EN PHP, LES NOMS DE VARIABLES COMMENCENT PAR $
-ET ENSUITE, ON PEUT UTILISER DE LETTRES ET DES CHIFFRES
-COMME CONVENTION, ON VA UTILISER LE camelCase
+    EN PHP, ON VA DONNER DES NOMS AUX VARIABLES POUR LES DISTINGUER
+    EN PHP, LES NOMS DE VARIABLES COMMENCENT PAR $
+    ET ENSUITE, ON PEUT UTILISER DE LETTRES ET DES CHIFFRES
+    COMME CONVENTION, ON VA UTILISER LE camelCase
 
-$nomPage
-$ageUtilisateur
+    $nomPage
+    $ageUtilisateur
 
-A QUOI CA SERT UNE VARIABLE ?
-UNE VARIABLE SERT A MEMORISER UNE INFORMATION
+    A QUOI CA SERT UNE VARIABLE ?
+    UNE VARIABLE SERT A MEMORISER UNE INFORMATION
 
-// EXEMPLE: JE VEUX MEMORISER 2 INFORMATIONS DANS 2 VARIABLES
-$nomVisiteur = "georges";
-$dateVisite  = "10/02/2020";
+    // EXEMPLE: JE VEUX MEMORISER 2 INFORMATIONS DANS 2 VARIABLES
+    $nomVisiteur = "georges";
+    $dateVisite  = "10/02/2020";
 
-// EXEMPLE2: PANIER D'ACHATS
-$produitCommande = "jeu";
-$prixProduit     = 10;
-$quantite        = 5;
+    // EXEMPLE2: PANIER D'ACHATS
+    $produitCommande = "jeu";
+    $prixProduit     = 10;
+    $quantite        = 5;
 
-DANS LES VARIABLES, ON VA STOCKER DES INFORMATIONS
-=> ON APPELLE CES INFORMATIONS DES VALEURS
+    DANS LES VARIABLES, ON VA STOCKER DES INFORMATIONS
+    => ON APPELLE CES INFORMATIONS DES VALEURS
 
-= OPERATEUR D'AFFECTATION
+    = OPERATEUR D'AFFECTATION
 
-$quantite        = 5;
-// DANS LA VARIABLE $quantite JE MEMORISE LA VALEUR 5
+    $quantite        = 5;
+    // DANS LA VARIABLE $quantite JE MEMORISE LA VALEUR 5
 
 ## VALEURS DIFFERENTES ET TYPAGE DES VALEURS
 
 ### VALEUR TEXTE
 
-ON VA UTILISER PHP POUR CREER DU CODE HTML
-=> LE CODE HTML EST DU TEXTE
-=> ON VA MANIPULER BEAUCOUP DE TEXTE AVEC PHP
+    ON VA UTILISER PHP POUR CREER DU CODE HTML
+    => LE CODE HTML EST DU TEXTE
+    => ON VA MANIPULER BEAUCOUP DE TEXTE AVEC PHP
 
-LES TEXTES SONT DES VALEURS QUI S'ECRIVENT ENTRE DES "" OU ''
-$nom   = "julie d'avignon";
-$ville = 'marseille';
+    LES TEXTES SONT DES VALEURS QUI S'ECRIVENT ENTRE DES "" OU ''
+    $nom   = "julie d'avignon";
+    $ville = 'marseille';
 
-// EN HTML, JE VAIS AVOIR BESOIN DE ""
-// ET DONC EN PHP C'EST MIEUX DE DELIMITER LE TEXTE AVEC DES ''
-$balise = '<h1 class="titre1">titre de ma page</h1>';
+    // EN HTML, JE VAIS AVOIR BESOIN DE ""
+    // ET DONC EN PHP C'EST MIEUX DE DELIMITER LE TEXTE AVEC DES ''
+    $balise = '<h1 class="titre1">titre de ma page</h1>';
 
-// IL Y ENCORE PLEIN D'AUTRES POSSIBILITES
-// MAIS JE LAISSE CA POUR PLUS TARD
+    // IL Y ENCORE PLEIN D'AUTRES POSSIBILITES
+    // MAIS JE LAISSE CA POUR PLUS TARD
 
 ### VALEURS NOMBRES
 
-// POUR UN NOMBRE, ON N'A PAS BESOIN DE DELIMITER AVEC DES "" OU ''
-$quantite       = 10;
-$prixUnitaire   =  3.99;    // LE POINT SERT DE VIRGULE
+    // POUR UN NOMBRE, ON N'A PAS BESOIN DE DELIMITER AVEC DES "" OU ''
+    $quantite       = 10;
+    $prixUnitaire   =  3.99;    // LE POINT SERT DE VIRGULE
 
-$nombre = "10";     // ATTENTION: LA VALEUR EST UN TEXTE POUR PHP
-// LA PLUPART DU TEMPS, PHP VA CONVERTIR COMME IL FAUT
-// MAIS IL Y A DES SITUATIONS OU CA VA MAL SE PASSER...
+    $nombre = "10";     // ATTENTION: LA VALEUR EST UN TEXTE POUR PHP
+    // LA PLUPART DU TEMPS, PHP VA CONVERTIR COMME IL FAUT
+    // MAIS IL Y A DES SITUATIONS OU CA VA MAL SE PASSER...
 
 
 ### AFFCIHAGE DES VALEURS 
 
-AVEC PHP, POUR AFFICHER UNE VALEUR ON VA UTILISER echo
+    AVEC PHP, POUR AFFICHER UNE VALEUR ON VA UTILISER echo
 
-<?php
-$nom = "paul";
-$age = 20;
+    <?php
+    $nom = "paul";
+    $age = 20;
 
-?>
+    ?>
 
-SI ON VEUT AFFICHER CES INFORMATIONS DANS UNE PAGE
+    SI ON VEUT AFFICHER CES INFORMATIONS DANS UNE PAGE
+    => ON PEUT DEFINIR DES VARIABLES ET DES VALEURS DANS UN FICHIER
+        ET LES UTILISER DANS UN AUTRE FICHIER
 
-<article>
-    <h3>LE NOM EST <?php echo $nom ?></h3>
-    <h4>SON AGE EST <?php echo $age ?></h4>
-</article>
+    <article>
+        <h3>LE NOM EST <?php echo $nom ?></h3>
+        <h4>SON AGE EST <?php echo $age ?></h4>
+    </article>
 
 ### COMMENTAIRES EN PHP
 
-<?php
+    <?php
 
-// LIGNE DE COMMENTAIRE
-/*
-    BLOC DE COMMENTAIRE
-    SUR PLUSIEURS LIGNES
-*/
+    // LIGNE DE COMMENTAIRE
+    /*
+        BLOC DE COMMENTAIRE
+        SUR PLUSIEURS LIGNES
+    */
 
-?>
+    ?>
 
 ### COMMENTAIRES EN HTML
 
-<!-- LIGNE DE COMMENTAIRE -->
-<!--
-    BLOC DE COMMENTAIRE SUR PLUSIEURS LIGNES
--->
+    <!-- LIGNE DE COMMENTAIRE -->
+    <!--
+        BLOC DE COMMENTAIRE SUR PLUSIEURS LIGNES
+    -->
 
 ## COMMENTRAIRES EN CSS
 
-/* LIGNE DE COMMENTAIRE CSS */
-/*
-    BLOC DE COMMENTAIRE CSS
-*/
+    /* LIGNE DE COMMENTAIRE CSS */
+    /*
+        BLOC DE COMMENTAIRE CSS
+    */
 
 
 ## OPERATIONS SUR LES NOMBRES
 
-A LA BASE, UN ORDINATEUR EST UNE CALCULATRICE
+    A LA BASE, UN ORDINATEUR EST UNE CALCULATRICE
 
-ON A BESOIN DE FAIRE DES OPERATIONS
+    ON A BESOIN DE FAIRE DES OPERATIONS
 
-* ADDITION              +
-* SOUSTRACTION          -
-* MULTIPLICATION        *
-* DIVISION              /
-* RESTE DE LA DIVISION  %
-    (MODULO)
+    * ADDITION              +
+    * SOUSTRACTION          -
+    * MULTIPLICATION        *
+    * DIVISION              /
+    * RESTE DE LA DIVISION  %
+        (MODULO)
 
-* COMPARAISON
-* EGALITE                   ==
-* INFERIEUR OU EGAL         <=
-* INFERIEUR STRICT          <
-* SUPERIEUR OU EGAL         >=
-* SUPERIEUR STRICT          >
 
-$somme          = 10 + 20;       // 30
-$quantite       = 5;
-$prixUnitaire   = 4;
+    $somme          = 10 + 20;       // 30
+    $quantite       = 5;
+    $prixUnitaire   = 4;
 
-// ON FAIT LA MULTIPLICATION ENTRE LA VALEUR DES VARIABLES
-$prixTotal      = $quantite * $prixUnitaire;    // 20
+    // ON FAIT LA MULTIPLICATION ENTRE LA VALEUR DES VARIABLES
+    $prixTotal      = $quantite * $prixUnitaire;    // 20
 
-$tauxTVA    = 20;
-$prixHT     = 100;
-// FORMULE DE CALCUL
-$prixTTC    = $prixHT * ( 1 + $tauxTVA / 100);
-// 120      = 100 * (1 + 20 / 100);
+    $tauxTVA    = 20;
+    $prixHT     = 100;
+    // FORMULE DE CALCUL
+    $prixTTC    = $prixHT * ( 1 + $tauxTVA / 100);
+    // 120      = 100 * (1 + 20 / 100);
 
-// FORMULE EQUIVALENTE
-$prixTTC    = $prixHT + $prixHT * $tauxTVA / 100;
-// 120      = 100 + 100 * 20 / 100;
+    // FORMULE EQUIVALENTE
+    $prixTTC    = $prixHT + $prixHT * $tauxTVA / 100;
+    // 120      = 100 + 100 * 20 / 100;
 
 
 
+    // EXEMPLE DE MODULO (RESTE DE LA DIVISION)
+    $montant = 101;
+    $billet   = 5;
 
-// EXEMPLE AVEC BOOLEENS
-$a = true;
-$b = false;
-$test = ($a == $b);
+    // 101 = 5 * 20 + 1;
+    $nombreBillet   = $montant / $billet;
+    // SI ON VEUT CONNAITRE LE RESTE DE LA DIVISION
+    $reste          = $montant % 5;    // 1
+
+
+### VALEURS BOOLEENNES
+
+
+    UNE VALEUR BOOLEENNE EST true OU false
+    ON A BESOIN DES BOOLEENS CAR CE SONT LES RESULTATS DES OPERATEURS DE COMPARAISON
+
+
+    * COMPARAISON
+    * EGALITE                   ==
+    * DIFFERENCE                !=
+    * INFERIEUR OU EGAL         <=
+    * INFERIEUR STRICT          <
+    * SUPERIEUR OU EGAL         >=
+    * SUPERIEUR STRICT          >
+
+### COMPARER DES TEXTES
+
+
+    $nom1 = "georges";
+    $nom2 = "julie";
+
+    // ATTENTION A NE PAS SE MELANGER LES PINCEAUX ENTRE = ET ==
+    $resultatBooleen = ($nom1 == $nom2);    // false
+
+    $nombre1 = 123;
+    $nombre2 = 456;
+    $resultatBooleen = ($nombre1 <= $nombre2);  // true
+
+
+### NEGATION D'UN BOOLEEN !
+
+    $test1 = true;
+    $test2 = ! $test1;      // false
+
+
+### OPERATEUR LOGIQUES AND et OR
+
+
+    $test1 = true;
+    $test2 = false;
+
+    // SI UN DES 2 EST true ALORS LE RESULTAT EST true
+    $ou   = $test1 OR $test2;   // true
+
+    // IL FAUT QUE LES 2 SOIENT true POUR QUE LE RESULTAT SOIT true
+    $et   = $test1 AND $test2; // false
+
+
+    TABLE DE VERITE     AND
+
+                    $A
+                    false       true
+    -------------------------------------                
+    $B   false   |    false       false
+        true    |    false       true
 
 
 
+    TABLE DE VERITE     OR
+
+                    A
+                    false       true
+    B   false       false       true
+        true        true        true
+
+    // EXEMPLE AVEC BOOLEENS
+    $a = true;
+    $b = false;
+    $test = ($a == $b);
 
 
+## STRUCTURES DE CONTROLE: CONDITIONS
+
+    <?php
+
+
+    // NORMALEMENT PHP LIT LES INSTRUCTIONS LIGNE PAR LIGNE
+    // ligne1
+    // ligne2
+    // ligne3
+
+    // ON PEUT FAIRE PLUS COMPLIQUE
+
+    // ligne1
+    // ligne2
+
+    // ON NE NA EXECUTER QUE UNE DES 2 LIGNES
+    // SOIT ligne3 SOIT ligne4
+    // MAIS JAMAIS LES 2
+    if ($test == true)
+    {
+        // ligne3
+    }
+    else
+    {
+        // ligne4
+    }
+
+    // else EST OPTIONNEL
+    // SI ON N'A PAS DE CODE A EXECUTER DANS else
+    // ON PEUT NE PAS LE METTRE
+
+
+    if ($test == true)
+    {
+        // instructions si $test est vrai
+    }
+    // sinon, on ne fait rien
+
+    if ($test1 == true)
+    {
+
+    }
+    elseif ($test2 == true)
+    {
+
+    }
+    elseif ($test3 == true)
+    {
+
+    }
+    else
+    {
+
+    }
+
+
+
+    // IMPORTANT
+    // L'INTELLIGENCE DES PROGRAMMES REPOSE SUR if else
+
+
+    ?>
+
+
+### CONVENTIONS DE NOMMAGE
+
+    camelCase   => ON SEPARE LES MOTS AVEC UNE MAJUSCULE    *
+                    (bosse du chameau)
+    DromelCase  => UNE MAJUSCULE AU DEBUT                   
+                    (bosses du dromadaire)
+
+    snake_case  => ON SEPARE LES MOTS AVEC UN SOULIGNE _    
+                    (serpent qui rampe)
+
+    kebab-case  => ON SEPARE LES MOTS AVEC UN TRAIT D'UNION - 
+                    (brochette-de-viande)
+                    exemple CSS: font-size
+
+    => EN PHP - VEUT DIRE SOUSTRACTION
+    kebab-case  => PHP COMPREND FAIRE UNE SOUSTRACTION
+
+
+    // ATTENTION: PHP FAIT LA DIFFERENCE ENTRE MAJUSCULES ET MINUSCULES
+    // ON A 2 VARIABLES DIFFERENTES
+    $villeresidence = "marseille";
+    $villeResidence = "marseille";
 
 
 
