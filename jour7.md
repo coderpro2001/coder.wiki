@@ -441,6 +441,88 @@
     EN MEME TEMPS
 
 
+## CSS 
+
+hover RACCOURCI POUR HANDLE OVER
+HANDLE 
+=> CURSEUR DE LA SOURIS
+
+HANDLE OVER 
+=> QUAND LE CURSEUR DE LA SOURIS EST AU DESSUS DE LA BALISE
+
+## CSS height
+
+ON PEUT UTILISER PLUSIEURS UNITES DIFFERENTES
+
+px      PIXELS
+%       RELATIF AU PARENT
+rem     Root EM => PAR RAPPORT A LA TAILLE DE POLICE RACINE
+vh      HAUTEUR DE L'ECRAN
+vw      LARGEUR DE L'ECRAN
+vmin    LE PLUS PETIT ENTRE vh ET vw
+vmax    LE PLUS GRAND ENTRE vh ET vw
+...
+
+    EXEMPLE:
+
+    section {
+        min-height:100vh; /* vh HAUTEUR DE L'ECRAN 100vh => 100% */
+        padding-top: 80px;
+    }
+
+## CSS position fixed
+
+    PERMET DE GARDER UN ELEMENT TOUT LE TEMPS VISIBLE A L'ECRAN
+    header {
+        /* NE PAS OUBLIER LES COORDONNEES top ET left */
+        position:fixed; 
+        top:0;
+        left:0;
+    } 
+
+
+## CSS PSEUDO SELECTEUR :hover
+
+
+    ON PEUT RAJOUTER UN CODE CSS QUI NE S'ACTIVE QUE SI LA SOURIS PASSE SUR LA BALISE
+
+
+## CSS transition
+
+    SI ON VEUT UNE ANIMATION ENTRE LES 2 BLOCS DE REGLES CSS
+
+
+## CSS transform
+
+    ON PEUT CREER DES TRANSFORMATIONS (rotation, zoom, etc...)
+
+## CSS border, padding et margin
+
+
+    padding     => espace entre le texte et la bordure
+    margin      => espace entre la bordure et les autres balises
+
+
+    margin
+    border ----------------
+    padding
+        texte interieur de la balise
+
+
+    border-radius   POUR ARRONDIR LES ANGLES DES BORDURES
+
+
+## CSS BACKGROUND 
+
+    ON PEUT AJOUTER UNE COULEUR DE FOND
+    background-color
+
+    ET ON PEUT AJOUTER UNE IMAGE DE FOND
+    background-image
+
+    #s1 {
+        background-image: url('assets/img/bureau.jpg');
+    }
 
 
 
