@@ -375,8 +375,23 @@
 
 
 
+## EXERCICES PRATIQUES POUR CET APRES-MIDI
 
 
+    * CETTE SEMAINE: TRAVAILLER SUR LES 2 SITES EN PHP
+        ONEPAGE         
+        VITRINE
+
+        DECOUPER SON CODE EN PLUSIEURS FICHIERS .php
+        ET CREER DES VARIABLES AVEC DES VALEURS
+        ET LES AFFICHER DANS LE HTML
+
+    * CREER UN SOUS-DOSSIER 
+        projet/onepage/
+        projet/vitrine/
+        
+        ET SI BESOIN POUR LE CODE D'AUJOURD'HUI...
+        projet/jour7/
 
 
 
