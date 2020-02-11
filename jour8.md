@@ -204,6 +204,123 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?6B19962B0C41AA48CEF09EF4E
     // LE VISITEUR CHANGE D'AVIS ET CHANGE DE PRODUIT
     //$panier = [ "produit1", "produit3" ];
 
+## SI ON VEUT AJOUTER UN ELEMENT EN PLUS DANS LE TABLEAU
+
+
+    // EXEMPLE: LE CLIENT VA AJOUTER UN NOUVEL PRODUIT DANS LE PANIER
+    $panier[] = "produit4";
+    // ON NE DONNE PAS D'INDICE
+    // => PHP COMPREND QU'IL FAUT AJOUTER UN NOUVEL ELEMENT A LA FIN
+
+## FONCTIONS SUR LES TABLEAUX
+
+    IL Y A DES DIZAINES DE FONCTIONS POUR MANIPULER LES TABLEAUX...
+
+    https://www.php.net/manual/fr/ref.array.php
+
+
+## STRUCTURES DE CONTROLE: BOUCLES 
+
+DRY
+Don't Repeat Yourself
+
+
+echo "<h3>coucou</h3>";
+echo "<h3>coucou</h3>";
+echo "<h3>coucou</h3>";
+echo "<h3>coucou</h3>";
+echo "<h3>coucou</h3>";
+echo "<h3>coucou</h3>";
+
+## BOUCLE WHILE
+
+LE PLUS PARAMETRABLE, MAIS LE PLUS COMPLIQUE
+
+<?php
+
+// POINT DE DEPART
+$compteur = 1;
+// POINT D'ARRIVEE
+while ($compteur <= 60)
+{
+    echo "<h3>coucou</h3>";
+    // CHAQUE PAS POUR AVANCER
+    $compteur = $compteur + 1;
+}
+
+?>
+
+
+## BOUCLE FOR
+
+MOINS PARAMETRABLE QUE WHILE, MAIS PLUS SIMPLE
+
+<?php
+
+// ORDRE OBLIGATOIRE: POINT DE DEPART, POINT D'ARRIVEE, PAS POUR AVANCER
+for ($compteur=0; $compteur < 60; $compteur = $compteur + 1)
+{
+    echo "<h3>coucou</h3>";
+}
+
+?>
+
+## BOUCLE FOREACH
+
+MOINS PARAMETRABLE QUE FOR MAIS C'EST LE PLUS SIMPLE
+=> LA PLUPART DU TEMPS, ON SERA CONTENT AVEC foreach ;-p
+
+LE FOREACH S'UTILISE AVEC UN TABLEAU
+=> PERMET DE PARCOURIR LES ELEMENTS DU TABLEAU DE PREMIER AU DERNIER
+
+<?php
+
+$panier = [ "produit1", "produit2", "produit3" ];
+foreach($panier as $produit)
+{
+    echo "<h4>$produit</h4>";
+}
+
+
+?>
+
+LES BOUCLES PERMETTENT D'UTILISER LA PUISSANCE DU PROCESSEUR
+
+EXEMPLE
+UN ECRAN FULL HD => 1920x1080 pixels
+=> 2 MILLIONS DE PIXELS
+=> CHAQUE PIXEL EST COMPOSE DE 3 COULEURS (RGB)
+=> CHAQUE SECONDE L'ORDINATEUR RAFRAICHIT 60 IMAGES PAR SECONDE (60FPS)
+=> BOUCLES
+
+
+## EXERCICE POUR CET APRES-MIDI
+
+    CREER UNE SECTION AVEC UNE GALERIE D'IMAGES
+    * ETAPE1 : COMMENCER EN HTML ET CSS
+    * ETAPE2:   REMPLACER LE CODE HTML AVEC DU PHP
+                POUR OBTENIR LA MEME CHOSE
+
+    BONUS:
+    * CREER PLUSIEURS SECTIONS EN UTILISANT DES BOUCLES DIFFERENTES
+        * while
+        * for
+        * foreach
+
+
+## EMMET RACCOURCI CODE
+
+    POUR ECRIRE DU HTML PLUS RAPIDEMENT
+
+    https://docs.emmet.io/cheat-sheet/
+
+    https://docs.emmet.io/cheatsheet-a5.pdf
+
+
+
+
+
+
 
 
 
