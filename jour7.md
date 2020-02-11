@@ -398,6 +398,12 @@
 
     onepage
     ├── index.php
+    ├── assets
+    │   └── img
+            ├── photo1.jpg
+    │       └── photo2.jpg 
+    │   └── css
+    │       └── style.css 
     └── php
         └── view
             ├── footer.php
