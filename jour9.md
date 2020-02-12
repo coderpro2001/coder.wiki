@@ -2,7 +2,7 @@
 
 ## LIEN LIVE SHARE MERCREDI
 
-NOUVEAU LIEN POUR CET APRES-MIDI
+    NOUVEAU LIEN POUR CET APRES-MIDI
 
 https://prod.liveshare.vsengsaas.visualstudio.com/join?A2CBA5C6F293CEE7346EAE8BEB18D143E185
 
@@ -10,64 +10,64 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?A2CBA5C6F293CEE7346EAE8BE
 ## RESUME EPISODE PRECEDENT
 
 
-PHP COMME LANGAGE DE PROGRAMMATION
-=> SITE DYNAMIQUE
-=> PHP VA CREER LE CODE HTML EN S'ADAPTANT AU CONTENU
+    PHP COMME LANGAGE DE PROGRAMMATION
+    => SITE DYNAMIQUE
+    => PHP VA CREER LE CODE HTML EN S'ADAPTANT AU CONTENU
 
-VARIABLES 
-VALEURS
-OPERATEURS
-STRUCTURES DE CONTROLE : CONDITIONS if...else...
-STRUCTURES DE CONTROLE : BOUCLES while for foreach
+    VARIABLES 
+    VALEURS
+    OPERATEURS
+    STRUCTURES DE CONTROLE : CONDITIONS if...else...
+    STRUCTURES DE CONTROLE : BOUCLES while for foreach
 
 ## TABLEAUX ASSOCIATIFS
 
 
-HIER ON A VU LES TABLEAUX AVEC DES INDICES
-=> TABLEAUX ORDONNES
+    HIER ON A VU LES TABLEAUX AVEC DES INDICES
+    => TABLEAUX ORDONNES
 
-// TABLEAU ORDONNE AVEC DES INDICES
-// ATTENTION: LES INDICES COMMENCENT A 0
-$panier = [ "produit1", "produit2", "produit3" ];
+    // TABLEAU ORDONNE AVEC DES INDICES
+    // ATTENTION: LES INDICES COMMENCENT A 0
+    $panier = [ "produit1", "produit2", "produit3" ];
 
-DANS PHP (PAS DANS JS...)
-ON A AUSSI DES TABLEAUX ASSOCIATIFS
-ON VA POUVOIR RANGER DES PAIRES D'INFORMATIONS
+    DANS PHP (PAS DANS JS...)
+    ON A AUSSI DES TABLEAUX ASSOCIATIFS
+    ON VA POUVOIR RANGER DES PAIRES D'INFORMATIONS
 
-$tableauAssociatif = [
-    // "cle"    => "valeur"
-    "produit1" => 2, 
-    "produit2" => 5, 
-    "produit3" => 8
+    $tableauAssociatif = [
+        // "cle"    => "valeur"
+        "produit1" => 2, 
+        "produit2" => 5, 
+        "produit3" => 8
+        ];
+
+
+    $panierLegume  =
+    [
+        "potiron"           => "1kg",
+        "pomme de terres"   => "3kg",
     ];
 
+    LES CLES SONT DES TEXTES ET DOIVENT ETRE UNIQUES
+    => CAR LES CLES SERVENT A DISTINGUER LES ELEMENTS
+    LES VALEURS ON PEUT UTILISER CE QU'ON VEUT...
 
-$panierLegume  =
-[
-    "potiron"           => "1kg",
-    "pomme de terres"   => "3kg",
-];
+    $utilisateur = [
+        "nom"           => "robert",
+        "prenom"        => "david",
+        "mot-de-passe"  => "1234",
+        "age"           => 30,
+        "payant"        => true,
+    ];
 
-LES CLES SONT DES TEXTES ET DOIVENT ETRE UNIQUES
-=> CAR LES CLES SERVENT A DISTINGUER LES ELEMENTS
-LES VALEURS ON PEUT UTILISER CE QU'ON VEUT...
+    // NOTE: ON UTILISE , POUR SEPARER LES VALEURS
+    // ET ON UTILISE ; POUR SEPARER LES INSTRUCTIONS
 
-$utilisateur = [
-    "nom"           => "robert",
-    "prenom"        => "david",
-    "mot-de-passe"  => "1234",
-    "age"           => 30,
-    "payant"        => true,
-];
+    SI ON AVAIT UTILISE UN TABLEAU ORDONNE
+    ON AURAIT PERDU DE L'INFORMATION UTILE
 
-// NOTE: ON UTILISE , POUR SEPARER LES VALEURS
-// ET ON UTILISE ; POUR SEPARER LES INSTRUCTIONS
-
-SI ON AVAIT UTILISE UN TABLEAU ORDONNE
-ON AURAIT PERDU DE L'INFORMATION UTILE
-
-$tableauOrdonne = [ "robert", "david", "1234", 30, true ];
-           // INDICE  0         1       2       3   4
+    $tableauOrdonne = [ "robert", "david", "1234", 30, true ];
+            // INDICE  0         1       2       3   4
 
 
 ## COMMENT ON ACCEDE A UN ELEMENT DANS LE TABLEAU ASSOCIATIF
@@ -139,16 +139,16 @@ $tableauOrdonne = [ "robert", "david", "1234", 30, true ];
 
 ## ORGANISATION DU CODE EN MVC
 
-COMME ON VA AVOIR DE PLUS EN PLUS DE CODE PHP
-ON VA L'ORGANISER SUIVANT LA RECOMMENDATION MVC
-Model
-View
-Controller
+    COMME ON VA AVOIR DE PLUS EN PLUS DE CODE PHP
+    ON VA L'ORGANISER SUIVANT LA RECOMMENDATION MVC
+    Model
+    View
+    Controller
 
-C'EST POUR CA QU'ON VA 3 SOUS DOSSIERS DANS php
-    php/model/
-    php/view/
-    php/controller/
+    C'EST POUR CA QU'ON VA 3 SOUS DOSSIERS DANS php
+        php/model/
+        php/view/
+        php/controller/
 
 
 ## SUR LINUX: PROBLEME DE DROIT D'ECRITURE
