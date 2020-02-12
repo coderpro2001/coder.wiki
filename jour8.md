@@ -24,7 +24,7 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?6B19962B0C41AA48CEF09EF4E
     level1      onepage                         1 page
     level2      vitrine                         10 pages
     level3      blog                            100 pages
-                    = vitrine + page actus/news/blog
+                    blog = vitrine + page actus/news/blog
     level4      cms                             1.000 pages
     level5      marketplace / site d'annonces   10.000 pages
 
