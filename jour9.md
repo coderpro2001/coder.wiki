@@ -135,6 +135,19 @@ $tableauOrdonne = [ "robert", "david", "1234", 30, true ];
 
 
 
+## ORGANISATION DU CODE EN MVC
+
+COMME ON VA AVOIR DE PLUS EN PLUS DE CODE PHP
+ON VA L'ORGANISER SUIVANT LA RECOMMENDATION MVC
+Model
+View
+Controller
+
+C'EST POUR CA QU'ON VA 3 SOUS DOSSIERS DANS php
+    php/model/
+    php/view/
+    php/controller/
+
 
 
 
