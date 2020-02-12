@@ -151,6 +151,59 @@ C'EST POUR CA QU'ON VA 3 SOUS DOSSIERS DANS php
     php/controller/
 
 
+## SUR LINUX: PROBLEME DE DROIT D'ECRITURE
+
+    IL FAUT CREER LE DOSSIER php/model/
+        ET IL FAUT ENSUITE CREER LE FICHIER contact.txt
+
+    ET ENFIN IL FAUT CHANGER LES DROITS SUR LE FICHER 
+
+        php/model/contact.txt    
+
+    * SOIT VOUS PASSEZ PAR L'EXPLORATEUR...
+    * SOIT VOUS LE FAITES EN LIGNE DE COMMANDE
+
+        CLIQUER SUR LE DOSSIER model/
+        ET OUVRIR LE TERMINAL
+
+        ENTREZ LA LIGNE DE COMMANDE
+
+        chmod 0666 contact.txt
+
+    * => DONNE LES DROITS D'ECRITURE SUR LE FICHIER A TOUT LE MONDE
+
+
+## POUR CET APRES-MIDI 
+
+    ABOUTIR LE SITE ONEPAGE POUR QU'IL SOIT PRESENTABLE A UNE PERSONNE EXTERIEURE
+    EN AJOUTANT LE FORMULAIRE DE CONTACT EN PHP
+    (ON L'AMELIORERA PROGRESSIVEMENT...)
+
+    ET ENSUITE DE CONSTRUIRE LE SITE VITRINE AVEC CE QU'ON A VU EN PHP
+
+    onepage
+    ├── index.php
+    ├── php
+    │   ├── controller
+    │   │   └── traitement-contact.php
+    │   ├── model
+    │   │   └── contact.txt
+    │   └── view
+    │       ├── footer.php
+    │       ├── header.php
+    │       └── section-cv.php
+    ├── assets
+    │   └── img
+    │       ├── bureau.jpg
+    │       ├── photo1.jpg
+    │       ├── photo2.jpg
+    │       ├── photo3.jpg
+    │       ├── photo4.jpg
+    │       ├── photo5.jpg
+    │       └── photo6.gif
+
+
+
 
 
 
