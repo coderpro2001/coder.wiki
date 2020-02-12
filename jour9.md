@@ -2,7 +2,9 @@
 
 ## LIEN LIVE SHARE MERCREDI
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?A5BB72B70DF979171A40F998CA7EA05253E8
+NOUVEAU LIEN POUR CET APRES-MIDI
+
+https://prod.liveshare.vsengsaas.visualstudio.com/join?A2CBA5C6F293CEE7346EAE8BEB18D143E185
 
 
 ## RESUME EPISODE PRECEDENT
