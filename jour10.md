@@ -63,11 +63,8 @@ Par exemple :
 
 `echo "Le nom de l'utilisateur est {$user['username]}";`
 
-## LIENS VERS OPQUAST
-[C'est quoi OPQUAST ?](https://www.opquast.com/)
 
-[Glossaire OPQUAST](https://www.opquast.com/certification/glossaire/)
-
+***
 
 
 ## LES FONCTIONS - C'EST QUOI ET COMMENT ÇA MARCHE ?
@@ -117,7 +114,9 @@ greet("John");
 ### CONTRUISEZ VOTRE PROPRE GÉNÉRATEUR ALEATOIRE DE TERMES OPQUAST
 
 Lien vers le site OPQUAST pour en savoir plus : [https://www.opquast.com/](https://www.opquast.com/)
+
 Lien vers le glossaire : [https://www.opquast.com/certification/glossaire/](https://www.opquast.com/certification/glossaire/)
+
 Lien vers les bonnes pratiques : [https://checklists.opquast.com/fr/qualiteweb/](https://checklists.opquast.com/fr/qualiteweb/)
 
 ### STEPS
