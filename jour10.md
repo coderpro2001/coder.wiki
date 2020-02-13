@@ -76,7 +76,7 @@ Une fonction est la description d'une liste d'actions à exécuter. Ces instruct
 Pour déclarer une fonction, on utilise le mot clé **function** suivi du nom de la fonction, puis des **()** qui contiendront les **paramètres** s'il y en a, et enfin une paire d'**{}**.
 C'est entre les accolades, dans le corps de la fonction, que se trouvera le code à exécuter.
 
-`
+```
 // déclaration d'une fonction sans paramètres
 
 function greet() {
@@ -96,10 +96,10 @@ echo "Hello $name";
 // invocation de la  fonction
 
 greet("John");
-`  
+```  
 On peut rendre un paramètre optionnel en lui affectant une valeur par défaut dans la déclaration de la fonction
 
-`
+```
 function greet($name = "World") {
 echo "Hello $name";
 }
@@ -113,7 +113,7 @@ greet();
 
 greet("John");
 // affichera Hello John
-`
+```
 
 ## MISE EN PRATIQUE
 
@@ -126,30 +126,51 @@ Lien vers le glossaire : [https://www.opquast.com/certification/glossaire/](http
 Lien vers les bonnes pratiques : [https://checklists.opquast.com/fr/qualiteweb/](https://checklists.opquast.com/fr/qualiteweb/)
 
 ### STEPS
-1- 
-    onepage
+1. Préparer la structure des dossiers et fichiers de votre projet
+ 
+```
+    dossier_racine
+    │
     ├── index.php
+    │
     ├── php
     │   ├── controller
-    │   │   └── traitement-contact.php
+    │   │  
     │   ├── model
-    │   │   └── contact.txt
+    │   │   └── glossaire.php
     │   └── view
     │       ├── footer.php
     │       ├── header.php
-    │       └── section-cv.php
+    │       └── main.php
     ├── assets
-    │   └── img
-    │       ├── bureau.jpg
-    │       ├── photo1.jpg
-    │       ├── photo2.jpg
-    │       ├── photo3.jpg
-    │       ├── photo4.jpg
-    │       ├── photo5.jpg
-    │       └── photo6.gif
+    │   └── css
+    │   │   └── style.css
+    ├── │
+        └── js
+            └── app.js  
+```     
 
+2. Stocker le tableau fourni dans une variable à l'intérieur du fichier **glossaire.php**
 
+3. Importer ce fichier dans votre index.php pour avoir accès à la variable **$glossaire** contenant le tableau
 
+4. Dans votre fichier index.php, créer une fonction **displayRandomTerm** qui prendra en paramètre un tableau
+
+5. Dans cette fonction, calculer la longueur du tableau et la stocker dans une variable appelée par exemple **$length**
+
+Lien vers la doc pour la fonction count() : [https://www.php.net/manual/fr/function.count.php](https://www.php.net/manual/fr/function.count.php)
+
+6. Générer un nombre aléatoire entre 0 (indice de départ du tableau) et sa longueur max stockée dans la variable $length
+
+Lien vers la doc pour la fonction mt_rand() : [https://www.php.net/manual/fr/function.mt-rand](https://www.php.net/manual/fr/function.mt-rand)
+
+7. Afficher un terme et sa définition choisis au hasard en utilisant l'index qu'on vient de générer
+
+8. Créer un bouton permettant de recharger la page pour générer un nouveau terme aléatoire
+
+9. Mettre un peu de style là dedans parce que franchement c'est trop laid :joy: 
+
+10. #Enjoy
 
 
 
