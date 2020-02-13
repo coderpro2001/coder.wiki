@@ -170,7 +170,7 @@ Lien vers la doc pour la fonction mt_rand() : [https://www.php.net/manual/fr/fun
 
 9. Mettre un peu de style là dedans parce que franchement c'est trop laid :joy: 
 
-#Enjoy
+# Enjoy
 
 
 
