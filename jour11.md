@@ -11,7 +11,8 @@
 
 ## RESUME EPISODE PRECEDENT
 1. Variables VS constantes  
-2. Fonctions  
+2. Interpolation de variables    
+2. Fonctions et paramètres   
 3. Mise en pratique  
 
 ## VARIABLES VS CONSTANTES
