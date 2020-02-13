@@ -32,9 +32,11 @@ Par ex : identifiants de connexion à une base de données, clé d'API, variable
 ### DEFINITION D'UNE CONSTANTE
 
 En utilisant la fonction define('NOM_DE_LA_CONSTANTE', 'VALEUR') :
+
 `define('DOMAIN_NAME', 'example.com');`
 
 En utilisant le mot clé **const** (depuis PHP 5.3) :
+
 `const DOMAIN_NAME = 'example.com';`
 
 Une ressource ici sur les différences entre les 2 méthodes : [https://www.tutorialspoint.com/compare-define-vs-const-in-php](https://www.tutorialspoint.com/compare-define-vs-const-in-php)
