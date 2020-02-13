@@ -4,7 +4,7 @@
 
     NOUVEAU LIEN POUR CET APRES-MIDI
 
-[https://prod.liveshare.vsengsaas.visualstudio.com/join?22998CBA09F0BE4403F3F68AF2CF89E8847D](https://prod.liveshare.vsengsaas.visualstudio.com/join?22998CBA09F0BE4403F3F68AF2CF89E8847D)
+[https://prod.liveshare.vsengsaas.visualstudio.com/join?451BFC72B2B0DEFE6EF4E63EFAB0005D1836](https://prod.liveshare.vsengsaas.visualstudio.com/join?451BFC72B2B0DEFE6EF4E63EFAB0005D1836)
 
 
 
