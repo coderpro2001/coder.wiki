@@ -78,19 +78,23 @@ C'est entre les accolades, dans le corps de la fonction, que se trouvera le code
 
 `
 // déclaration d'une fonction sans paramètres
+
 function greet() {
  echo "Hello World !";
 }
 
 // invocation de la fonction
+
 greet();
 
 // déclaration d'une fonction avec paramètres
+
 function greet($name) {
 echo "Hello $name";
 }
 
 // invocation de la  fonction
+
 greet("John");
 `  
 On peut rendre un paramètre optionnel en lui affectant une valeur par défaut dans la déclaration de la fonction
@@ -101,10 +105,12 @@ echo "Hello $name";
 }
 
 // invocation de la fonction sans lui passer de paramètre
+
 greet();
 // affichera Hello World
 
 // invocation de la fonction avec paramètre
+
 greet("John");
 // affichera Hello John
 `
