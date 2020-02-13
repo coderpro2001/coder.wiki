@@ -11,6 +11,10 @@
 
 
     
+## LIENS VERS OPQUAST
+[C'est quoi OPQUAST ?](https://www.opquast.com/)
+
+[Glossaire OPQUAST](https://www.opquast.com/certification/glossaire/)
 
 ## TABLEAUX ASSOCIATIFS
 
