@@ -2,7 +2,9 @@
 
 ## LIEN LIVE SHARE VENDREDI
 
-    NOUVEAU LIEN POUR CE MATIN : [https://prod.liveshare.vsengsaas.visualstudio.com/join?0148EB5026E2B60B9C26CD8C7F9449EE5A84](https://prod.liveshare.vsengsaas.visualstudio.com/join?0148EB5026E2B60B9C26CD8C7F9449EE5A84)
+    NOUVEAU LIEN POUR CE MATIN : 
+
+[https://prod.liveshare.vsengsaas.visualstudio.com/join?0148EB5026E2B60B9C26CD8C7F9449EE5A84](https://prod.liveshare.vsengsaas.visualstudio.com/join?0148EB5026E2B60B9C26CD8C7F9449EE5A84)
 
 
 
