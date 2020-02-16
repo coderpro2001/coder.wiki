@@ -2,260 +2,253 @@
 
 ## LIEN LIVE SHARE LUNDI
 
-    NOUVEAU LIEN POUR AUJOURD'HUI : 
-
-
-
-
-
-
-
+    NOUVEAU LIEN POUR AUJOURD'HUI :
 
 ## RESUME EPISODE PRECEDENT
-1. Comment s'articulent les différents langages du web  
-2. La réusabilité    
-2. Les niveaux de validation des données   
-3. Introduction aux classes en POO
-4. Les principes d'un routing en PHP
 
-## RECAP SUR LES LANGAGES DU WEB
+1. Comment s'articulent les différents langages du web
+2. La réusabilité
+3. Les niveaux de validation des données
+4. Introduction aux classes en POO
+5. Les principes d'un routing en PHP
 
-### COTE CLIENT (NAVIGATEUR)
+## JAVASCRIPT BASICS
 
-- HTML
-La structure de votre page (ou site) web. Le HTML est un langage descriptif composé de balises qui seront interprétées et utilisées par les navigateurs pour structurer l'affichage du contenu
+Comme on l'a déjà vu lors de l'épisode précédent, Javascript est un langage de programmation utilisé côté **client** pour gérer des inteactions entre l'utilisateur et une page ou application web.
 
-- CSS
-Le look, l'esthétique de votre application. Le CSS permet de d'appliquer des styles aux balises HTML. On l'inclut dans un fichier HTML en utilisant une balise **<link />**
+On y retrouve les 4 concepts de base de la programmation :
 
-- JAVASCRIPT
-Javascript est un langage de script permettant de réagir à des **événements** qui ont lieu au sein du navigateur et d'ajouter ainsi des interactions entre l'utilisateur et l'application web. JS permet de manipuler le **DOM** (la structure du document web) et les propriétés CSS.
+- les variables
+- les boucles
+- les conditions
+- les fonctions
 
-### COTÉ SERVEUR
-- PHP
-PHP est un langage de programmation qui est interprété et exécuté côté serveur. Le serveur (Apache, Nginx, ...) intercepte les requêtes en provenance du navigateur et PHP construit la réponse (HTML) qui va être renvoyée. Du code PHP ne peut pas être exécuté dans un navigateur.
-PHP a accès au système de fichiers du serveur et permet également d'interagir avec des bases de données.
+Il est lu et interprété par le navigateur avant d'être exécuté.
 
-## VALIDATION DE FORMULAIRES : 3 NIVEAUX
+> NB : depuis 2009, javascript est aussi utilisé comme langage backend suite à la création par **Ryan Dahl** de Node.js, un environnement de développement basé sur javascript.
+>
+> Plus d'infos ici : [https://fr.wikipedia.org/wiki/Node.js](https://fr.wikipedia.org/wiki/Node.js)
 
-:warning: **Principe de base : soyez paranoïaques et ne faites jamais confiance aux utilisateurs !**
+### COMMENT L'UTILISER ?
 
-### HTML
-Il est possible de spécifier au niveau des balises **input** certains attributs permettant de contrôler en partie la validité des données attendues. En cas d'erreur, le navigateur appliquera une mise en forme spécifique sur les inputs afin d'informer l'utilisateur d'erreurs éventuelles.
+- de la même manière que vous liez une feuille de style à un document HTML, vous pouvez aussi lier un ou plusieurs scripts en utilisant la balise **script**
 
-Les attributs HTML de validation des inputs ici :
+- vous pouvez aussi écrire et exécuter un script js directement dans la console (outils de développement) de votre navigateur
 
-[https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire) 
+La balise **script** peut s'uttiliser de 2 manières :
 
-### JAVASCRIPT
-
-On intercepte l'événement **submit** lors de la soumission du formulaire et on contrôle la valeur des inputs.En cas d'erreur on informe l'utilisateur et on bloque l'envoi des données vers le serveur.
-
-### BACKEND (PHP)
-
-C'est la dernière étape de la validation et la plus importante car c'est côté serveur que vous allez interagir avec vos bases de données. Les valeurs reçues en **GET** ou en **POST** doivent absolument être contrôlées et traitées avant d'être utilisées.
-
-PHP fournit des méthodes permettant ce type de traitement :
-
-`trim($str) // permet de supprimer les espaces avant et après une chaîne de caractères`
-
-[https://www.php.net/manual/fr/function.trim.php](https://www.php.net/manual/fr/function.trim.php)
-
-`htmlspecialchars($str) // permet de transformer les caractères spéciaux **&, ", ', <, > ** en entités HTML tout en conservant leur signification`
-
-[https://www.php.net/manual/fr/function.htmlspecialchars](https://www.php.net/manual/fr/function.htmlspecialchars)
-
-`stripslashes($str) // permet de supprimer les antislashs d'une chaîne de caractères`
-
-[https://www.php.net/manual/fr/function.stripslashes](https://www.php.net/manual/fr/function.stripslashes)
-
-`filter_var($str, FILTRE) // permet de filtrer une variable en fonction d'un filtre spécifique`
-
-[https://www.php.net/manual/fr/function.filter-var](https://www.php.net/manual/fr/function.filter-var)
-
-:bulb: Il est possible d'imbriquer les fonctions car chacune retourne une chaîne de caractères qui sera utilisée comme paramètre.
-
-Par ex : `stripslashes(htmlspecialchars(trim($str)));`
-
-Dans cet exemple, **trim()** retourne une nouvelle chaîne de caratères dont les espaces de début et de fin ont été supprimés. Cette **string** est le paramètre que va utiliser **htmlspecialchars()** qui va elle même retourner une string dont les caractères spéciaux sont convertis en entités HTML. A nouveau cette **string** est le paramètre de **stripslashes()**.
-
-## LE PRINCIPE DRY (Don't Repeat Yourself) ET LA REUSABILITÉ
-
-Si vous êtes amenés à réécrire plusieurs fois le même code pour faire les mêmes actions à plusieurs endroits dans vos scripts (par exemple la validation d'inputs dans un formulaire ou le debug d'une variable comme on l'a vu précédemment) vous avez tout intérêt à extraire ce code dans une fonction que vous pourrez invoquer quand vous en aurez besoin et autant de fois que nécessaire. C'est le principe **DRY**.
-
-Pour en savoir plus : [https://fr.wikipedia.org/wiki/Ne_vous_r%C3%A9p%C3%A9tez_pas](https://fr.wikipedia.org/wiki/Ne_vous_r%C3%A9p%C3%A9tez_pas)
-
-### LES AVANTAGES
-
-* Eviter la duplication de code : un code dupliqué est source d'erreurs
-
-* Faciliter la maintenance : si vous devez modifier du code ou le débugger vous n'aurez à le faire qu'à un seul endroit
-
-* Réusabilité : une fois votre fonction créée, vous pourrez l'invoquer partout où vous en aurez besoin.
-
-* Lisibilité : votre code sera plus léger et lisible, en particulier si vous nommez correctement vos fonctions et vos variables.
-
-:bulb: Le nom d'une fonction devrait être ou au moins contenir un verbe, puisqu'une fonction représente une **action**
-
-Par ex :
-
-`function addNumbers ($nb1, $nb2) {
-return $nb1 + $nb2;
-}`
-
-
-### CAS D'UTILISATION
-
-Dans le cas du projet **fom_validation**, vous avez créé 2 fonctions **validateInput()** et **comparePwd()** dans un fichier **validator.php** que vous pouvez **require** quand vous en avez besoin. Si vous regardez votre script de validation du formulaire il est beaucoup plus lisible et si vous deviez modifier vos conditions de validation, vous n'auriez qu'à modifier votre fonction dans le fichier validator.php. 
-
-## INTRODUCTION A LA POO (Programmation Orientée Objet, ou OOP en anglais)
-
-Votre fichier **validator.php** contient 2 fonctions qui sont chargées de valider des données.
-
-On pourrait très facilement convertir ce fichier en **classe** PHP.
-
-### UNE CLASSE C'EST QUOI ?
-
-C'est une fabrique à objets. Elle décrit quelles sont les caractéristiques ou **propriétés** de l'objet à créer, ainsi que les actions ou **méthodes** qu'il peut faire. On appelle **méthode** une fonction dans une classe.
-
-Une classe va vous permettre de créer autant de fois que nécessaire un objet dont vous pourrez personnaliser les propriétés. Les objets créés sont appelés des **instances** de la classe.
-
-Dans notre cas, vous avez créé une classe **Validator** qui a 2 méthodes :
-
-* validateInput()
-* comparePwd()
-
-### LA SYNTAXE
-
-Pour créer une classe on utilise le mot clé **class** suivi de son nom (par convention le nom d'une classe commence par une **majuscule**) et d'une paire d'accolades qui est le corps de la classe.
-
-Dans notre cas la classe **Validator** ressemblait à ça : 
+- en écrivant votre script directement entre les balises ouvrantes et fermantes :
 
 ```
-class Validator {
-
-public function validateInput() {
-// code à exécuter
-}
-
-public function comparePwd() {
-// code à exécuter
-}
-
-}
+<script>
+    console.log("Hello bros !");
+</script>
 ```
 
-### COMMENT CRÉER UN OBJET À PARTIR D'UNE CLASSE ?
-
-Pour ça, on crée une nouvelle **instance** de l'objet qu'on stocke dans une variable. Une fois l'objet créé, on aura accès à ses **propriétés** et ses **méthodes** .
-
-Par ex : `$user = new User(); // crée une nouvelle instance de la classe User et la stocke dans une variable`
-
-Supposons que la classe User ait une propriété **name** et une méthode **sayHello()**, on y accéder avec l'operateur d'objet **->**
-
-Par ex : 
-
-`echo $user->name; // affiche la valeur de la propriété name de l'objet $user`
-
-`$user->sayHello(); // invoque la méthode sayHello() de l'objet $user`
-
-Une ressource ici sur les classes et leur utilisation : [https://www.php.net/manual/fr/language.oop5.php](https://www.php.net/manual/fr/language.oop5.php)
-
-Une autre ressource ici by Pierre Giraud : [https://www.pierre-giraud.com/php-mysql-apprendre-coder-cours/introduction-programmation-orientee-objet/](https://www.pierre-giraud.com/php-mysql-apprendre-coder-cours/introduction-programmation-orientee-objet/)
-
-## CREATION D'UN SYSTEME DE ROUTING ET DE TEMPLATES BASIQUE
-
-### LE CONCEPT
-
-La page **index.php** va intercepter les **routes** (les chemins) reçu dans l'url et afficher dans le body le template correspondant. Si par exemple on reçoit la route **about** on va faire un **require** du template **about.php** correspondant et l'afficher.
-
-Si aucune route ne correspond, on affichera le template **404.php** .
-
-### COMMENT ?
-
-Si on doit récupérer des infos dans l'url, elles seront transmises en **GET**. On peut donc les récupérer grâce aux superglobales **$_REQUEST** (qui contient **$_GET** , **$_POST** , et **$_COOKIE** ) ou tout simplement **$_GET** .
-
-Un paramètre passé dans l'url est une ensemble **clé** , **valeur** (comme pour les tableaux associatifs).
-On a d'abord la clé (le nom du paramètre) puis sa valeur.
-
-Par ex : `id=1, reponse=42, page=home, ...`
-
-Si on veut récupérer la valeur d'un paramètre page au niveau d'index.php, on aura une url qui ressemble à ça : 
-
-`localhost:/mon_projet/index.php?page=nom_de_la_page`
-
-Le premier paramètre est séparé du nom de fichier par le délimiteur **?** . Les paramètres suivants s'il y en a seront séparés par des **&** :
-
-`localhost:/mon_projet/index.php?page=nom_de_la_page&article=slug_article`
-
-On doit ensuite construire le nom de fichier à partir de la valeur du paramètre **page** qui a été reçu en utilisant le **.** qui est l'opérateur de **concaténation** en PHP
-
-Par ex : `$template = $_REQUEST['page'] . '.php';`
-
-Ressource sur les opérateurs de concaténation : [https://www.php.net/manual/fr/language.operators.string.php](https://www.php.net/manual/fr/language.operators.string.php)
-
-Il faut ensuite vérifier si on a bien ce nom de fichier dans la liste de nos templates. Pour connaître la liste des dossiers et fichiers contenus dans un dossier, on peut utiliser en autre les fonctions de PHP :
-
-`scandir($folder)` : [https://www.php.net/manual/fr/function.scandir.php](https://www.php.net/manual/fr/function.scandir.php)
-
-`glob($pattern)` : [https://www.php.net/manual/fr/function.glob.php](https://www.php.net/manual/fr/function.glob.php)
-
-qui vont retourner un tableau contenant la liste des dossiers et fichiers présents.
-
-On peut ensuite utiliser la fonction **in_array()** qui va retourner **true** si une valeur existe  dans un tableau, **false** sinon.
-
-`in_array($valeur, $tableau)` : [https://www.php.net/manual/fr/function.in-array](https://www.php.net/manual/fr/function.in-array)
-
-Si **in_array()** renvoie **true** on fait un **require** du template, sinon on fait un require du template 404.php
-
-:warning: lorsqu'on arrive sur la page pour la première fois, aucun paramètre n'est passé en GET. PHP affichera donc une notice. Pour éviter ça, on n'exécutera le code que si la clé **$_REQUEST['page']** est définie en utilisant la fonction **isset()** .
+- en lui passant le **chemin** d'un script externe grâce à l'attribut **src**
 
 ```
-if (isset($_REQUEST['page'])) {
-// code à exécuter
+<script type="text/javascript" src="chemin_vers_le_script"></script>
+```
+
+> NB : à noter que dans le cas d'un script externe, le corps de la balise est vide. L'attribut **type** peut être omis car le navigateur est capable de déduire le type du script
+
+### OU POSITIONNER LES BALISES SCRIPT ?
+
+- entre les balises **\<head>\</head>**
+- entre les balises **\<body>\</body>**
+
+> Rappel : Lorsqu'un utilisateur visite une page web, le navigateur lit le code source y compris les ressources externes nécessaires à l'affichage (on dit qu'il le **parse**) de manière séquentielle (de haut en bas).
+>
+> Le fait d'insérer une balise script dans le head du document peut donc augmenter considérablement le temps de chargement d'une page
+
+Une bonne pratique est de positionner vos balises script juste avant la balise fermante **\</body>**
+
+Autre possibilité, positionner vos scripts dans le **\<head>\</head>** et utiliser les attributs **defer** et/ou **async**
+
+Plus d'infos ici sur ces attributs : [https://developer.mozilla.org/fr/docs/Web/HTML/Element/script](https://developer.mozilla.org/fr/docs/Web/HTML/Element/script)
+
+### 2 PRINCIPES DE BASE
+
+- Javascript est basé sur des événements qui ont lieu à l'intérieur du navigateur :
+
+  1. l'utilisateur interagit avec la page web (click, scroll, survol d'un élément HTML, ...)
+  2. le navigateur génère un événement
+  3. on intercepte l'événement en js et on fait une action
+
+- En js, tout est **objet**
+  , et les objets ont des propriétés et méthodes auxquelles on peut accéder
+
+## LET'S DIVE IN !
+
+### LES VARIABLES
+
+Les variables permettent de stocker différents types de données : chaînes de caractères, nombres, booléens, tableaux, objets, ...
+
+En savoir plus sur les types de données ici : [https://developer.mozilla.org/fr/docs/Web/JavaScript/Structures_de_donn%C3%A9es#Les_valeurs_primitives](https://developer.mozilla.org/fr/docs/Web/JavaScript/Structures_de_donn%C3%A9es#Les_valeurs_primitives)
+
+Comme en PHP, il existe 2 types de variables :
+
+- celles dont le contenu peut être modifié
+
+Pour déclarer ce type de variable on fait précéder son nom du mot clé **var**
+
+`var name = "Brian";`
+
+A noter que vous pouvez déclarer une variable et lui affecter une valeur plus tard
+
+```
+var name;
+name = "Brian";
+```
+
+> depuis l'évolution **ES6** de js on peut aussi utiliser **let**
+
+`let name = "Brian";`
+
+- celles dont le contenu ne peut pas être modifié (les constantes)
+
+`const DOMAIN = "example.com";`
+
+### LES BOUCLES
+
+On retrouve en js les boucles que vous connaissez en PHP :
+
+- `for(){}`
+
+```
+    for(var i = 0; i < 100; i++) {
+        // code à exécuter
+    }
+```
+
+- `forEach(){}`
+
+```
+    myArray.forEach(function(element) {
+        // code à exécuter
+    })
+```
+
+- `while()`
+
+```
+    while(var i < 100) {
+        // code à exécuter
+
+        i++;
+    }
+```
+
+- d'autres encore moins utilisées et qui ont des applications plus spécifiques
+
+### LES CONDITIONS
+
+On retrouve là aussi les mêmes conditions qu'en PHP.
+
+A noter qu'il est possible d'imbriquer les conditions.
+
+- `if()`
+
+```
+    if(condition === true) {
+        // code à exécuter si la condition est vraie
+    }
+```
+
+- `if() ... else()`
+
+```
+    if(condition === true) {
+        // code à exécuter si la condition est vraie
+    } else {
+        // code à exécuter si la condition est fausse
+    }
+```
+
+- `if() ... else if() ... else()`
+
+```
+    if(condition1 === true) {
+        // code à exécuter si la condition 1 est vraie
+    } else if (condition2 === true){
+        // sinon code à exécuter si la condition 2 est vraie
+    } else {
+        // code à exécuter sinon
+    }
+```
+
+- `switch()`
+
+```
+    switch (expression) {
+        case choix1:
+            exécuter ce code
+            break;
+
+        case choix2:
+            exécuter ce code à la place
+            break;
+
+        // incorporez autant de case que vous le souhaitez
+
+        default:
+            sinon, exécutez juste ce code
 }
 ```
 
-### LE MENU
+### LES FONCTIONS
 
-Il ne reste plus qu'à créer dans index.php un menu permettant de naviguer entre les différentes pages en passant à chaque lien un attribut **href** sous la forme :
+On déclare une fonction en utilisant le mot clé **function**
 
-`href='index.php?page=nom_de_la_page'`
+Une fonction peut être :
 
-### TEST && BUILD
-Il ne vous reste plus qu'à tester votre **router** et à l'améliorer
+- nommée
+
+```
+    function myFunction() {
+        // code à exécuter
+    }
+```
+
+- anonyme
+
+```
+var myFunction = function() {
+    // code à exécuter
+}
+
+```
+
+Comme en PHP, une fonction peut accepter plusieurs paramètres qui seront passés entre les **()**
+
+```
+    function myFunction(param1, param2) {
+        // code à exécuter
+    }
+
+    // paramètre avec valeur par défaut
+    function myFunction(name, place = "Hello") {
+        // code à exécuter
+        console.log(name + " is in the " + place);
+    }
+```
+
+Pour invoquer une fonction il suffit de l'appeler
+
+```
+    myFunction();
+
+    // avec paramètres
+    myFunction("Brian", "kitchen");
+```
+
+### DEBUG
+
+Pour debugger des variables en js, vous pouvez utiliser l'objet **console**
+
+`console.log(myVar);` affichera le type et la valeur de la variable dans la console de votre navigateur
+
+En savoir plus sur la console : [https://developer.mozilla.org/fr/docs/Web/API/Console](https://developer.mozilla.org/fr/docs/Web/API/Console)
 
 # Enjoy
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
