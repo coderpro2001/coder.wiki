@@ -130,7 +130,7 @@ Pour créer une classe on utilise le mot clé **class** suivi de son nom (par co
 
 Dans notre cas la classe **Validator** ressemblait à ça : 
 
-`
+```
 class Validator {
 
 public function validateInput() {
@@ -142,7 +142,7 @@ public function comparePwd() {
 }
 
 }
-`
+```
 
 ### COMMENT CRÉER UN OBJET À PARTIR D'UNE CLASSE ?
 
