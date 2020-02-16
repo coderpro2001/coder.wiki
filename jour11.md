@@ -162,136 +162,67 @@ Une ressource ici sur les classes et leur utilisation : [https://www.php.net/man
 
 Une autre ressource ici by Pierre Giraud : [https://www.pierre-giraud.com/php-mysql-apprendre-coder-cours/introduction-programmation-orientee-objet/](https://www.pierre-giraud.com/php-mysql-apprendre-coder-cours/introduction-programmation-orientee-objet/)
 
-## INTERPOLATION DES VARIABLES
+## CREATION D'UN SYSTEME DE ROUTING ET DE TEMPLATES BASIQUE
 
-Pour afficher la valeur d'une variable dans une chaîne de caractères on a 2 possibilités :
+### LE CONCEPT
 
-### GUILLEMETS SIMPLES ET CONCATENATION
-`$maVariable = 'un coup';
-echo 'Je vais aller boire' . $maVariable . ' et dormir...';`
+La page **index.php** va intercepter les **routes** (les chemins) reçu dans l'url et afficher dans le body le template correspondant. Si par exemple on reçoit la route **about** on va faire un **require** du template **about.php** correspondant et l'afficher.
 
-### GUILLEMETS DOUBLES
-`$maVariable = 'sous les tropiques';
-echo "Et si j'allais bronzer $maVariable ?";`
+Si aucune route ne correspond, on affichera le template **404.php** .
 
-Si on utilise des **""**, la variable est interprétée par PHP qui affiche alors sa valeur.
-Avec des **''** PHP traitera le nom de la variable comme une chaîne de caractères.
+### COMMENT ?
 
-`echo "Et si j'allais bronzer $maVariable ?";
-affichera : Et si j'allais bronzer $maVariable ?`
+Si on doit récupérer des infos dans l'url, elles seront transmises en **GET**. On peut donc les récupérer grâce aux superglobales **$_REQUEST** (qui contient **$_GET** , **$_POST** , et **$_COOKIE** ) ou tout simplement **$_GET** .
 
-:warning: dans le cas d'une variable faisant référence à un élément de tableau, la variable doit être entourée d' **{}**
+Un paramètre passé dans l'url est une ensemble **clé** , **valeur** (comme pour les tableaux associatifs).
+On a d'abord la clé (le nom du paramètre) puis sa valeur.
 
-Par exemple :
+Par ex : `id=1, reponse=42, page=home, ...`
 
-`echo "Le nom de l'utilisateur est {$user['username]}";`
+Si on veut récupérer la valeur d'un paramètre page au niveau d'index.php, on aura une url qui ressemble à ça : 
 
+`localhost:/mon_projet/index.php?page=nom_de_la_page`
 
-***
+Le premier paramètre est séparé du nom de fichier par le délimiteur **?** . Les paramètres suivants s'il y en a seront séparés par des **&** :
 
+`localhost:/mon_projet/index.php?page=nom_de_la_page&article=slug_article`
 
-## LES FONCTIONS - C'EST QUOI ET COMMENT ÇA MARCHE ?
+On doit ensuite construire le nom de fichier à partir de la valeur du paramètre **page** qui a été reçu en utilisant le **.** qui est l'opérateur de **concaténation** en PHP
 
-Tout sur les fonctions en PHP (mais pas que) ici : [https://www.php.net/manual/fr/language.functions.php](https://www.php.net/manual/fr/language.functions.php)
+Par ex : `$template = $_REQUEST['page'] . '.php';`
 
-Une fonction est la description d'une liste d'actions à exécuter. Ces instructions ne seront exécutées que si la fonction est **invoquée**.
+Ressource sur les opérateurs de concaténation : [https://www.php.net/manual/fr/language.operators.string.php](https://www.php.net/manual/fr/language.operators.string.php)
 
-Pour déclarer une fonction, on utilise le mot clé **function** suivi du nom de la fonction, puis des **()** qui contiendront les **paramètres** s'il y en a, et enfin une paire d'**{}**.
-C'est entre les accolades, dans le corps de la fonction, que se trouvera le code à exécuter.
+Il faut ensuite vérifier si on a bien ce nom de fichier dans la liste de nos templates. Pour connaître la liste des dossiers et fichiers contenus dans un dossier, on peut utiliser en autre les fonctions de PHP :
+
+`scandir($folder)` : [https://www.php.net/manual/fr/function.scandir.php](https://www.php.net/manual/fr/function.scandir.php)
+
+`glob($pattern)` : [https://www.php.net/manual/fr/function.glob.php](https://www.php.net/manual/fr/function.glob.php)
+
+qui vont retourner un tableau contenant la liste des dossiers et fichiers présents.
+
+On peut ensuite utiliser la fonction **in_array()** qui va retourner **true** si une valeur existe  dans un tableau, **false** sinon.
+
+`in_array($valeur, $tableau)` : [https://www.php.net/manual/fr/function.in-array](https://www.php.net/manual/fr/function.in-array)
+
+Si **in_array()** renvoie **true** on fait un **require** du template, sinon on fait un require du template 404.php
+
+:warning: lorsqu'on arrive sur la page pour la première fois, aucun paramètre n'est passé en GET. PHP affichera donc une notice. Pour éviter ça, on n'exécutera le code que si la clé **$_REQUEST['page']** est définie en utilisant la fonction **isset()** .
 
 ```
-// déclaration d'une fonction sans paramètres
-
-function greet() {
- echo "Hello World !";
+if (isset($_REQUEST['page'])) {
+// code à exécuter
 }
-
-// invocation de la fonction
-
-greet();
-
-// déclaration d'une fonction avec paramètres
-
-function greet($name) {
-echo "Hello $name";
-}
-
-// invocation de la  fonction
-
-greet("John");
-```  
-On peut rendre un paramètre optionnel en lui affectant une valeur par défaut dans la déclaration de la fonction
-
-```
-function greet($name = "World") {
-echo "Hello $name";
-}
-
-// invocation de la fonction sans lui passer de paramètre
-
-greet();
-// affichera Hello World
-
-// invocation de la fonction avec paramètre
-
-greet("John");
-// affichera Hello John
 ```
 
-## MISE EN PRATIQUE
+### LE MENU
 
-### CONTRUISEZ VOTRE PROPRE GÉNÉRATEUR ALEATOIRE DE TERMES OPQUAST
+Il ne reste plus qu'à créer dans index.php un menu permettant de naviguer entre les différentes pages en passant à chaque lien un attribut **href** sous la forme :
 
-Lien vers le site OPQUAST pour en savoir plus : [https://www.opquast.com/](https://www.opquast.com/)
+`href='index.php?page=nom_de_la_page'`
 
-Lien vers le glossaire : [https://www.opquast.com/certification/glossaire/](https://www.opquast.com/certification/glossaire/)
-
-Lien vers les bonnes pratiques : [https://checklists.opquast.com/fr/qualiteweb/](https://checklists.opquast.com/fr/qualiteweb/)
-
-### STEPS
-1. Préparer la structure des dossiers et fichiers de votre projet
- 
-```
-    dossier_racine
-    │
-    ├── index.php
-    │
-    ├── php
-    │   ├── controller
-    │   │  
-    │   ├── model
-    │   │   └── glossaire.php
-    │   └── view
-    │       ├── footer.php
-    │       ├── header.php
-    │       └── main.php
-    ├── assets
-    │   └── css
-    │   │   └── style.css
-    ├── │
-        └── js
-            └── app.js  
-```     
-
-2. Stocker le tableau fourni dans une variable à l'intérieur du fichier **glossaire.php**
-
-3. Importer ce fichier dans votre index.php pour avoir accès à la variable **$glossaire** contenant le tableau
-
-4. Dans votre fichier index.php, créer une fonction **displayRandomTerm** qui prendra en paramètre un tableau
-
-5. Dans cette fonction, calculer la longueur du tableau et la stocker dans une variable appelée par exemple **$length**
-
-Lien vers la doc pour la fonction count() : [https://www.php.net/manual/fr/function.count.php](https://www.php.net/manual/fr/function.count.php)
-
-6. Générer un nombre aléatoire entre 0 (indice de départ du tableau) et sa longueur max stockée dans la variable $length
-
-Lien vers la doc pour la fonction mt_rand() : [https://www.php.net/manual/fr/function.mt-rand](https://www.php.net/manual/fr/function.mt-rand)
-
-7. Afficher un terme et sa définition choisis au hasard en utilisant l'index qu'on vient de générer
-
-8. Créer un bouton permettant de recharger la page pour générer un nouveau terme aléatoire
-
-9. Mettre un peu de style là dedans parce que franchement c'est trop laid :joy: 
+### TEST && BUILD
+Il ne vous reste plus qu'à tester votre **router** et à l'améliorer
 
 # Enjoy
 
