@@ -17,25 +17,110 @@
 2. Fonctions et paramètres   
 3. Mise en pratique  
 
-## VARIABLES VS CONSTANTES
+## RECAP SUR LES LANGAGES DU WEB
 
-Lien vers la doc PHP.net : [https://www.php.net/manual/fr/language.constants.php](https://www.php.net/manual/fr/language.constants.php)
+### COTE CLIENT (NAVIGATEUR)
 
-Une constante est une variable particulière dont la valeur une fois définie ne peut pas être modifiée.
-Si vous essayer d'affecter une nouvelle valeur à une constante existante, PHP vous affichera un message d'erreur et provoquera l'arrêt de votre script.
+- HTML
+La structure de votre page (ou site) web. Le HTML est un langage descriptif composé de balises qui seront interprétées et utilisées par les navigateurs pour structurer l'affichage du contenu
 
-Contrairement aux variables classiques, les constantes ne sont pas précédées d'un **$**, et par convention elles s'écrivent en majuscules :
+- CSS
+Le look, l'esthétique de votre application. Le CSS permet de d'appliquer des styles aux balises HTML. On l'inclut dans un fichier HTML en utilisant une balise **<link />**
 
-Par exemple : USER_NAME, API_KEY, ENDPOINT, ...
+- JAVASCRIPT
+Javascript est un langage de script permettant de réagir à des **événements** qui ont lieu au sein du navigateur et d'ajouter ainsi des interactions entre l'utilisateur et l'application web. JS permet de manipuler le **DOM** (la structure du document web) et les propriétés CSS.
 
-Le nom d'une constante ne peut commencer que par un **_** ou une lettre
+### COTÉ SERVEUR
+- PHP
+PHP est un langage de programmation qui est interprété et exécuté côté serveur. Le serveur (Apache, Nginx, ...) intercepte les requêtes en provenance du navigateur et PHP construit la réponse (HTML) qui va être renvoyée. Du code PHP ne peut pas être exécuté dans un navigateur.
+PHP a accès au système de fichiers du serveur et permet également d'interagir avec des bases de données.
+
+## VALIDATION DE FORMULAIRES : 3 NIVEAUX
+
+:warning: **Principe de base : soyez paranoïaques et ne faites jamais confiance aux utilisateurs !**
+
+### HTML
+Il est possible de spécifier au niveau des balises **input** certains attributs permettant de contrôler en partie la validité des données attendues. En cas d'erreur, le navigateur appliquera une mise en forme spécifique sur les inputs afin d'informer l'utilisateur d'erreurs éventuelles.
+
+Les attributs HTML de validation des inputs ici :
+
+[https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire](https://developer.mozilla.org/fr/docs/Web/Guide/HTML/Formulaires/Validation_donnees_formulaire) 
+
+### JAVASCRIPT
+
+On intercepte l'événement **submit** lors de la soumission du formulaire et on contrôle la valeur des inputs.En cas d'erreur on informe l'utilisateur et on bloque l'envoi des données vers le serveur.
+
+### BACKEND (PHP)
+
+C'est la dernière étape de la validation et la plus importante car c'est côté serveur que vous allez interagir avec vos bases de données. Les valeurs reçues en **GET** ou en **POST** doivent absolument être contrôlées et traitées avant d'être utilisées.
+
+PHP fournit des méthodes permettant ce type de traitement :
+
+`trim($str) // permet de supprimer les espaces avant et après une chaîne de caractères`
+
+[https://www.php.net/manual/fr/function.trim.php](https://www.php.net/manual/fr/function.trim.php)
+
+`htmlspecialchars($str) // permet de transformer les caractères spéciaux **&, ", ', <, > **en entités HTML tout en conservant leur signification`
+
+[https://www.php.net/manual/fr/function.htmlspecialchars](https://www.php.net/manual/fr/function.htmlspecialchars)
+
+`stripslashes($str) // permet de supprimer les antislashs d'une chaîne de caractères`
+
+[https://www.php.net/manual/fr/function.stripslashes](https://www.php.net/manual/fr/function.stripslashes)
+
+`filter_var($str, FILTRE) // permet de filtrer une variable en fonction d'un filtre spécifique`
+
+[https://www.php.net/manual/fr/function.filter-var](https://www.php.net/manual/fr/function.filter-var)
+
+:bulb: Il est possible d'imbriquer les fonctions car chacune retourne une chaîne de caractères qui sera utilisée comme paramètre.
+
+Par ex : `stripslashes(htmlspecialchars(trim($str)));`
+
+Dans cet exemple, **trim()** retourne une nouvelle chaîne de caratères dont les espaces de début et de fin ont été supprimés. Cette **string** est le paramètre que va utiliser **htmlspecialchars()** qui va elle même retourner une string dont les caractères spéciaux sont convertis en entités HTML. A nouveau cette **string** est le paramètre de **stripslashes()**.
+
+## LE PRINCIPE DRY (Don't Repeat Yourself) ET LA REUSABILITÉ
+
+Si vous êtes amenés à réécrire plusieurs fois le même code pour faire les mêmes actions à plusieurs endroits dans vos scripts (par exemple la validation d'inputs dans un formulaire ou le debug d'une variable comme on l'a vu précédemment) vous avez tout intérêt à extraire ce code dans une fonction que vous pourrez invoquer quand vous en aurez besoin et autant de fois que nécessaire. C'est le principe **DRY**.
+
+Pour en savoir plus : [https://fr.wikipedia.org/wiki/Ne_vous_r%C3%A9p%C3%A9tez_pas](https://fr.wikipedia.org/wiki/Ne_vous_r%C3%A9p%C3%A9tez_pas)
+
+### LES AVANTAGES
+
+* Eviter la duplication de code : un code dupliqué est source d'erreurs
+
+* Faciliter la maintenance : si vous devez modifier du code ou le débugger vous n'aurez à le faire qu'à un seul endroit
+
+* Réusabilité : une fois votre fonction créée, vous pourrez l'invoquer partout où vous en aurez besoin.
+
+* Lisibilité : votre code sera plus léger et lisible, en particulier si vous nommez correctement vos fonctions et vos variables.
+
+:bulb: Le nom d'une fonction devrait être ou au moins contenir un verbe, puisqu'une fonction représente une **action**
+
+Par ex :
+
+`function addNumbers ($nb1, $nb2) {
+return $nb1 + $nb2;
+}`
+
 
 ### CAS D'UTILISATION
-On utilise des constantes lorsqu'on sait que certaines valeurs seront fixées une fois pour toute et ne seront pas modifiées **pendant l'exécution du script**.
 
-Par ex : identifiants de connexion à une base de données, clé d'API, variables globales d'exécution d'un script, ...
+Dans le cas du projet **fom_validation**, vous avez créé 2 fonctions **validateInput()** et **comparePwd()** dans un fichier **validator.php** que vous pouvez **require** quand vous en avez besoin. Si vous regardez votre script de validation du formulaire il est beaucoup plus lisible et si vous deviez modifier vos conditions de validation, vous n'auriez qu'à modifier votre fonction dans le fichier validator.php. 
 
-### DEFINITION D'UNE CONSTANTE
+## INTRODUCTION A LA POO (Programmation Orientée Objet, ou OOP en anglais)
+
+Votre fichier **validator.php** contient 2 fonctions qui sont chargées de valider des données.
+
+On pourrait très facilement convertir ce fichier en **classe** PHP.
+
+### UNE CLASSE C'EST QUOI ?
+
+C'est une fabrique à objets. Elle décrit quelles sont les caractéristiques ou **propriétés** de l'objet à créer, ainsi que les actions ou **méthodes** qu'il peut faire. On appelle **méthode** une fonction dans une classe.
+
+Dans notre cas, vous avez créé une classe **Validator** qui a 2 méthodes :
+
+* validateInput()
+* comparePwd()
 
 En utilisant la fonction define('NOM_DE_LA_CONSTANTE', 'VALEUR') :
 `define('DOMAIN_NAME', 'example.com');`
