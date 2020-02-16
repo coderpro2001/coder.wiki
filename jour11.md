@@ -60,7 +60,7 @@ PHP fournit des méthodes permettant ce type de traitement :
 
 [https://www.php.net/manual/fr/function.trim.php](https://www.php.net/manual/fr/function.trim.php)
 
-`htmlspecialchars($str) // permet de transformer les caractères spéciaux **&, ", ', <, > **en entités HTML tout en conservant leur signification`
+`htmlspecialchars($str) // permet de transformer les caractères spéciaux **&, ", ', <, > ** en entités HTML tout en conservant leur signification`
 
 [https://www.php.net/manual/fr/function.htmlspecialchars](https://www.php.net/manual/fr/function.htmlspecialchars)
 
@@ -117,18 +117,50 @@ On pourrait très facilement convertir ce fichier en **classe** PHP.
 
 C'est une fabrique à objets. Elle décrit quelles sont les caractéristiques ou **propriétés** de l'objet à créer, ainsi que les actions ou **méthodes** qu'il peut faire. On appelle **méthode** une fonction dans une classe.
 
+Une classe va vous permettre de créer autant de fois que nécessaire un objet dont vous pourrez personnaliser les propriétés. Les objets créés sont appelés des **instances** de la classe.
+
 Dans notre cas, vous avez créé une classe **Validator** qui a 2 méthodes :
 
 * validateInput()
 * comparePwd()
 
-En utilisant la fonction define('NOM_DE_LA_CONSTANTE', 'VALEUR') :
-`define('DOMAIN_NAME', 'example.com');`
+### LA SYNTAXE
 
-En utilisant le mot clé **const** (depuis PHP 5.3) :
-`const DOMAIN_NAME = 'example.com';`
+Pour créer une classe on utilise le mot clé **class** suivi de son nom (par convention le nom d'une classe commence par une **majuscule**) et d'une paire d'accolades qui est le corps de la classe.
 
-Une ressource ici sur les différences entre les 2 méthodes : [https://www.tutorialspoint.com/compare-define-vs-const-in-php](https://www.tutorialspoint.com/compare-define-vs-const-in-php)
+Dans notre cas la classe **Validator** ressemblait à ça : 
+
+`
+class Validator {
+
+public function validateInput() {
+// code à exécuter
+}
+
+public function comparePwd() {
+// code à exécuter
+}
+
+}
+`
+
+### COMMENT CRÉER UN OBJET À PARTIR D'UNE CLASSE ?
+
+Pour ça, on crée une nouvelle **instance** de l'objet qu'on stocke dans une variable. Une fois l'objet créé, on aura accès à ses **propriétés** et ses **méthodes** .
+
+Par ex : `$user = new User(); // crée une nouvelle instance de la classe User et la stocke dans une variable`
+
+Supposons que la classe User ait une propriété **name** et une méthode **sayHello()**, on y accéder avec l'operateur d'objet **->**
+
+Par ex : 
+
+`echo $user->name; // affiche la valeur de la propriété name de l'objet $user`
+
+`$user->sayHello(); // invoque la méthode sayHello() de l'objet $user`
+
+Une ressource ici sur les classes et leur utilisation : [https://www.php.net/manual/fr/language.oop5.php](https://www.php.net/manual/fr/language.oop5.php)
+
+Une autre ressource ici by Pierre Giraud : [https://www.pierre-giraud.com/php-mysql-apprendre-coder-cours/introduction-programmation-orientee-objet/](https://www.pierre-giraud.com/php-mysql-apprendre-coder-cours/introduction-programmation-orientee-objet/)
 
 ## INTERPOLATION DES VARIABLES
 
