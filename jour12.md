@@ -253,4 +253,35 @@ Pour debugger des variables en js, vous pouvez utiliser l'objet **console**
 
 En savoir plus sur la console : [https://developer.mozilla.org/fr/docs/Web/API/Console](https://developer.mozilla.org/fr/docs/Web/API/Console)
 
+## PROJETS JS
+
+### POPUP
+#### ZE PITCH
+
+Créer un script JS qui provoque l'affichage d'un popup lorsque l'utilisateur quitte la fenêtre active
+
+Vous aurez besoin :
+* de capter un événement lié à la souris (mouse)
+* de modifier les propriétés css d'un élément HTML (votre popup) pour en modifier le display
+
+Contraintes :
+* votre balise script doit être correctement placée dans votre code HTML
+* votre script doit faire appel à une ressource externe (un fichier)
+* votre code JS doit être correctement indenté et commenté
+
+### MENU SLIDER
+#### ZE PITCH
+
+Créer un menu qui va s'afficher en glissant horizontalement quand l'utilisateur va cliquer sur un bouton
+
+Vous aurez besoin :
+* de capter un événement lié au click
+* de modifier les propriétés css d'un élément HTML (votre popup) pour en modifier le display
+
+Contraintes :
+* votre balise script doit être correctement placée dans votre code HTML
+* votre script doit faire appel à une ressource externe (un fichier)
+* votre code JS doit être correctement indenté et commenté
+
+
 # Enjoy
