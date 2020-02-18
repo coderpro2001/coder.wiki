@@ -1,0 +1,15 @@
+## JOUR 12
+
+## LIEN LIVE SHARE LUNDI
+
+    NOUVEAU LIEN POUR CE MATIN :
+
+https://prod.liveshare.vsengsaas.visualstudio.com/join?FC3BC98876BA320E8C3D10465561E82AAEA2
+
+## RESUME EPISODE PRECEDENT
+
+
+
+
+
+# Enjoy
