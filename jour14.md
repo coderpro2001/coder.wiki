@@ -6,6 +6,8 @@
 
 Les objets en Javascrip by Mozilla : [https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Utiliser_les_objets](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Utiliser_les_objets)
 
+Génération d'un nombre aléatoire en JS : [https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Math/random](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/Math/random)
+
 ## LES OBJETS JS
 
 ### PROJET : SELECTION ALEATOIRE D'UN USER DANS UN TABLEAU D'OBJETS AU CLIC SUR UN BOUTON
