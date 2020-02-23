@@ -71,6 +71,15 @@ const user2 = new User("Bob", "Smith", 29, "bob.smith@gmail.com);
 ```
 :warning: attention à l'ordre des valeurs que vous passez lors de la création d'un objet. Les valeurs doivent être passées dans le même ordre que celui des propriétés dans le constructeur
 
+#### CRÉER UNE NOUVELLE INSTANCE DE LA CLASSE **Object**
+
+On peut aussi créer une nouvelle instance de la classe **Object** :
+
+```
+const newUser = new Object(); // on crée un nouvel objet vide
+newUser.name = "Bob Smith" // on lui ajoute une nouvelle propriété **name** qui a la valeur **Bob Smith**
+```
+
 ### ACCÉDER AUX PROPRIÉTÉS D'UN OBJET
 
 On peut utiliser 2 notations pour accéder aux propriétés d'un objet :
@@ -94,7 +103,41 @@ On peut aussi créer une nouvelle propriété pour un objet existant et lui affe
 - `user.company = "Google" // ou`
 - `user["company"] = "Google`
 
+### BOUCLER SUR LES PROPRIÉTÉS ET VALEURS D'UN OBJET
 
+- boucle `for ... in` :
+
+```
+for(property in user1) {
+console.log("Le nom de la propriété est " + property};
+}
+```
+Ressource sur l'utilisation de for ... in : [https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Instructions/for...in](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Instructions/for...in)
+
+On peut aussi afficher les noms et valeurs des propriétés :
+
+```
+for(property in user1) {
+console.log("Le nom de la propriété est " + property + " et sa valeur est " + user1[property]};
+// ici on utilise la notation **[]** pour accéder à la valeur de chaque propriété
+}
+```
+
+- méthodes de la classe **Object**
+
+```
+const properties = Object.keys(user1);
+console.log(properties) // affichera en console un tableau contenant la liste des propriétés de l'objet
+
+const values = Object.values(user1) // même chose mais pour les valeurs
+
+const data = Object.entries(user1) // affichera un tableau de tableaux contenant chacun la paire **clé** / **valeur** (l'équivalent d'un tableau associatif en PHP)
+```
+
+Ressources : 
+
+- Mieux comprendre les objets en JS [en] : [https://www.digitalocean.com/community/tutorials/understanding-objects-in-javascript](https://www.digitalocean.com/community/tutorials/understanding-objects-in-javascript)
+- Comment utiliser les méthodes de la classe **Object** [en] : [https://www.digitalocean.com/community/tutorials/how-to-use-object-methods-in-javascript](https://www.digitalocean.com/community/tutorials/how-to-use-object-methods-in-javascript)
 
 ### PROJET : SELECTION ALEATOIRE D'UN USER DANS UN TABLEAU D'OBJETS AU CLIC SUR UN BOUTON
 
