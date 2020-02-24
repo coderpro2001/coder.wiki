@@ -23,6 +23,14 @@
 - Syntaxe
 - Utilisation
 
+## SQL
+
+### REQUÊTES SIMPLES
+
+### APPROFONDISSEMENT REQUÊTES [PRATIQUE]
+
+Ressource : [https://sqlbolt.com/](https://sqlbolt.com/)
+
 ### EXEMPLES PRATIQUES
 
 ### PROJETS
