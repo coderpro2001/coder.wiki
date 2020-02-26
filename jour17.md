@@ -1,6 +1,6 @@
 # LIEN POUR LE LIVESHARE
 
-[https://prod.liveshare.vsengsaas.visualstudio.com/join?60C1C841AEA8098F823A02519B142A707207](https://prod.liveshare.vsengsaas.visualstudio.com/join?60C1C841AEA8098F823A02519B142A707207)
+[https://prod.liveshare.vsengsaas.visualstudio.com/join?F41FBF3456F7EF3F587A34E85D78255AE9C3](https://prod.liveshare.vsengsaas.visualstudio.com/join?F41FBF3456F7EF3F587A34E85D78255AE9C3)
 
 ## RESUME DE L'EPISODE PRECEDENT
 
