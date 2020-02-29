@@ -40,7 +40,7 @@ PHP propose 2 extensions permettant de se connecter et d'interagir avec des base
 
 #### mysqli (remplace l'extension mysql obsolète)
 
-Usage (POO) :
+Syntaxe (POO) :
 
 ```
 $conn = new mysqli("ADRESSE_SERVEUR_BDD","NOM_UTILISATEUR_BDD","MDP_UTILISATEUR_BDD","NOM_BDD");
@@ -64,29 +64,98 @@ Lors de la création de l'instance, on passe au **constructeur** (méthode __con
 
 Le DSN est composé des éléments suivants :
 
-** le **driver** : le type de BDD à laquelle on se connecte (ex: **mysql**)
--- le **host** : l'adresse du serveur de BDD
--- le **dbname** : le nom de la BDD
--- le **charset** : l'encodage de caractères à utiliser (ex: **utf8**)
+1.  le **driver** : le type de BDD à laquelle on se connecte (ex: **mysql**)
+2. le **host** : l'adresse du serveur de BDD
+3. le **dbname** : le nom de la BDD
+4. le **charset** : l'encodage de caractères à utiliser (ex: **utf8**)
+5. le **port** [optionnel]: si le serveur de BDD tourne sur un port spécifique
 
 - le nom d'utilisateur de la BDD [string]
 - le mot de passe correspondant à l'utilisateur [string]
 - [optionnel] un tableau associatif d'options [array]
 
+Ressources :
+
+- la méthode __contruct() de la classe PDO [fr] : [https://www.php.net/manual/fr/pdo.construct.php](https://www.php.net/manual/fr/pdo.construct.php)
+
+Syntaxe :
+
+```
+$conn = new PDO("mysql:host=127.0.0.1;dbname=blog;charset=utf8", "root", "");
+// si la connection ne nécessite pas de mot de passe, on passe en paramètre une chaîne vide
+// grâce à l'objet PDO qu'on vient d'instancier, on a accès aux méthodes de la classe PDO
+```
+
+:warning: si la connexion réussi on crée une instance de la classe PDO, sinon une **exception** (erreur) sera émise et il faudra la traiter
+
 - Utilisation
 
-## SQL
+Pour intercepter et traiter les erreurs éventuelles, on va utiliser un bloc **try{} ... catch{}**.
+
+Les instructions du bloc try sont exécutées, et en cas d'erreur l'exécution du script s'arrête et on passe dans le bloc catch dans lequel on récupère un objet erreur
+
+```
+try {
+// code à exécuter si tout est ok
+} catch {
+// code à exécuter si erreur
+}
+```
+
+Exemple de connexion en utilisant le bloc **try{} ... catch{}** :²
+
+```
+try {
+    // on crée une nouvelle instance de la classe PDO et on passe les paramètres de connexion au constructeur (méthode __construct())
+    
+    $pdo = new PDO('mysql:host=localhost;dbname=blog;charset=utf8', 'root', '');
+
+    // DEBUG : on fait un echo d'un message pour vérifier que la connexion est ok
+    echo 'Succesfully connected to database';
+
+    // en cas de problème, on utilise la classe PDOException qu'on passe en paramètre au bloc catch
+    // on stocke la nouvelle instance de PDOException dans une variable qui nous donne accès aux méthodes (fonctions) de cette classe
+} catch (PDOException $error) {
+    // on utilise la méthode getMessage() de la classe PDOException pour afficher le message d'erreur
+    echo 'Failed connecting to database : '.$error->getMessage();
+}
+
+// si tout s'est bien passé, on est maintenant connecté à la BDD et on peut commencer à faire nos requêtes
+
+```
+
+Ressources :
+* utilisation du bloc try ... catch : [https://stackify.com/php-try-catch-php-exception-tutorial/](https://stackify.com/php-try-catch-php-exception-tutorial/)
+
+
+## LE LANGAGE SQL
+
+Le SQL (Structured Query Language) est un langage permettant de communiquer avec une base de données.
+
+Il permet de créer des requêtes permettant d'effectuer entre autres des opérations CRUD (**C**reate, **R**ead, **U**pdate, **D**elete) sur les données
 
 ### REQUÊTES SIMPLES
+
+:warning: toutes les requêtes SQL se terminent obligatoirement par un **;**
+
+- lecture des données : **SELECT**
+
+Ex : `SELECT * FROM users; // sélectionne tous les enregistrements de la table users`
+
+- écriture des données : **INSERT**
+
+Ex : `INSERT INTO users SET firstname, lastname, email VALUES("John", "Doe", "john.doe@gmail.com");`
+
+- mise à jour des données : **UPDATE**
+
+Ex : `UPDATE users set email="j.doe@gmail.com" WHERE id=1; // met à jour la valeur du champ email pour l'enregistrement dont l'id = 1`
+
+- suppression des données : **DELETE**
+
+Ex : `DELETE FROM users WHERE id=1; // supprime l'enregistrement dans la table users où l'ID = 1`
 
 ### APPROFONDISSEMENT REQUÊTES [PRATIQUE]
 
 Ressource : [https://sqlbolt.com/](https://sqlbolt.com/)
-
-### EXEMPLES PRATIQUES
-
-### PROJETS
-
-
 
 # Enjoy
