@@ -64,7 +64,7 @@ Lors de la création de l'instance, on passe au **constructeur** (méthode __con
 
 Le DSN est composé des éléments suivants :
 
--- le **driver** : le type de BDD à laquelle on se connecte (ex: **mysql**)
+** le **driver** : le type de BDD à laquelle on se connecte (ex: **mysql**)
 -- le **host** : l'adresse du serveur de BDD
 -- le **dbname** : le nom de la BDD
 -- le **charset** : l'encodage de caractères à utiliser (ex: **utf8**)
