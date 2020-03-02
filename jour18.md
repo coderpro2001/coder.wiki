@@ -94,7 +94,7 @@
 
     https://developer.mozilla.org/fr/docs/Web/API/Element/setAttribute
 
-    
+
 ## BACK 
 
     PHP     FONCTIONS   CLASSES/OO => A FAIRE
@@ -110,6 +110,13 @@
     LEVEL4  CMS
     LEVEL5  MARKETPLACE
 
+
+## DECOUPER UN CHEMIN EN MORCEAUX
+
+    PHP PROPOSE LA FONCTION pathinfo
+    POUR EXTRAIRE LES ELEMENTS D'UN CHEMIN DE FICHIER/DOSSIER
+    
+    https://www.php.net/manual/fr/function.pathinfo.php
 
 
 
