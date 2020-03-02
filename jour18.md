@@ -72,6 +72,29 @@
     CSS     MEDIA QUERIES => A FAIRE
     JS      ORIENTE OBJET + AJAX+JSON => A FAIRE
 
+
+    TRES UTILE EN JS
+
+    * POUR SELECTIONNER UNE/DES BALISES HTML AVEC UN SELECTEUR CSS
+
+    document.querySelector
+    document.querySelectorAll
+
+    * POUR LIRE/ECRIRE DES ATTRIBUTS HTML
+
+    <balise>.addEventListener
+    <balise>.getAttribute
+    <balise>.setAttribute
+
+    https://developer.mozilla.org/fr/docs/Web/API/Document/querySelector
+
+    https://developer.mozilla.org/fr/docs/Web/API/Document/querySelectorAll
+
+    https://developer.mozilla.org/fr/docs/Web/API/Element/getAttribute
+
+    https://developer.mozilla.org/fr/docs/Web/API/Element/setAttribute
+
+    
 ## BACK 
 
     PHP     FONCTIONS   CLASSES/OO => A FAIRE
