@@ -116,6 +116,81 @@
     => CONTROLE DES INFORMATIONS RECUES DE L'EXTERIEUR
     => CONTROLLER
 
+## EXPORTER UNE DATABASE AVEC PHPMYADMIN
+
+    ON PEUT EXPORTER EN CODE SQL 
+    LE SCHEMA DE LA BASE DE DONNEES
+    ET AUSSI LES LIGNES DANS LES TABLES
+
+
+## CRUD 
+
+POUR CHAQUE TABLE SQL, ON A BESOIN D'EFFECTUER CES TACHES...
+
+Create      EN SQL => INSERT INTO .. POUR AJOUTER DES LIGNES
+Read        EN SQL => SELECT ... POUR LIRE DES LIGNES
+Update      EN SQL => UPDATE ... POUR MODIFIER DES LIGNES
+Delete      EN SQL => DELETE ... POUR SUPPRIMER DES LIGNES
+
+=> BEAUCOUP DE TRAVAIL REPETITIF...
+=> ESSAYER DE CREER UN CODE REUTILISABLE POUR AVOIR MOINS DE CODE
+
+=> VOTRE VIE DE DEVELOPPEUR WEB
+
+
+## DANS LE PROJET BLOG
+
+
+READ => LA PAGE news.php QUI AFFICHE LES ARTICLES
+
+
+## EXERCICE POUR CET APRES-MIDI
+
+    SCENARIO READ:
+
+    CREER LA BASE DU BLOG POUR AFFICHER LES ARTICLES STOCKES DANS UNE TABLE SQL
+
+
+    BONUS: SCENARIO CREATE
+
+    CREER LA PAGE admin.php
+    QUI PERMETTRA DE CREER DES NOUVEAUX ARTICLES.
+
+
+
+    blog
+    ├── README.md
+    ├── assets
+    │   ├── css
+    │   │   └── style.css      
+    │   ├── img
+    │   │   ├── photo-foot.jpg 
+    │   │   ├── photo-pol.jpg  
+    │   │   ├── photo-virus.jpg
+    │   │   └── photo1.jpg
+    │   └── js
+    │       └── app.js
+    ├── contact.php
+    ├── index.php
+    ├── news.php
+    └── php
+        ├── controller
+        ├── model
+        │   └── blog.sql
+        └── view
+            ├── footer.php
+            ├── header.php
+            ├── section-contact.php
+            ├── section-index.php
+            └── section-news.php
+
+
+
+
+
+
+
+
 
 
 
