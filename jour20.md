@@ -203,6 +203,25 @@ CODEHTML;
 ```
 
 
+## PB SQL EN DOUBLE
+
+
+    DANS LE TERMINAL
+
+    sudo service mysql stop
+    (donner le mot de passe utilisateur linux)
+
+    sudo /opt/lampp/manager-linux-x64.run
+    (...OUVRIR LA FENETRE DE XAMPP... 
+    ...ET ALLER SUR L'ONGLET "Manage Servers"
+    ..ET FAIRE start SUR LE SERVEUR MySQL...)
+
+
+    
+
+
+
+
 
 
 
