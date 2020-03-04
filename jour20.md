@@ -168,7 +168,39 @@ $pdoStatement->execute($tabAssoColonneValeur);
     https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/4237816-preparez-votre-environnement-de-travail#/id/r-4443743
 
 
+## EXTRACT POUR CREER DES VARIABLES
 
+
+```
+<?php
+
+foreach($tabLigne as $tabAsso)
+{
+    /*
+    $id         = $tabAsso["id"];
+    $titre      = $tabAsso["titre"];
+    $contenu    = $tabAsso["contenu"];
+    $image      = $tabAsso["image"];
+    $categorie  = $tabAsso["categorie"];
+    */
+    // SIMPLIFICATION
+    // https://www.php.net/manual/fr/function.extract.php
+    // extract CREE DES VARIABLES A PARTIR DES CLES DU TABLEAU ASSOCIATIF
+    extract($tabAsso); 
+
+    echo
+<<<CODEHTML
+
+    <article class="$categorie">
+        <img src="$image" alt="photo1">
+        <h3>$titre</h3>
+        <p>$contenu</p>
+    </article>
+
+CODEHTML;
+}
+
+```
 
 
 
