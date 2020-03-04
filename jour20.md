@@ -58,6 +58,37 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?B6D324813793996000D86B005
     ...
 
 
+## SECURITE: ATTAQUE PAR INJECTION SQL
+
+CHEVAL DE TROIE
+=> CADEAU EMPOISOINNE
+
+POUR CONSTRUIRE NOTRE REQUETE SQL
+ON CONCATENE DES TEXTES QUI VIENNENT DE L'EXTERIEUR
+
+SCENARIO NORMAL:
+CODE1 EXTERIEUR CODE2
+
+SCENARIO HACKE: ON AJOUTE UN ELEMENT DANGEREUX NON PREVU
+
+CODE1 EXTERIEUR CODE2 DANGER CODE1 EXTERIEUR CODE2
+
+
+## SCENARIO NORMAL
+
+INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie')
+
+## SCENARIO HACKE
+
+INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie');
+
+DELETE FROM articles;
+
+INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie');
+
+
+
+
 
 
 
