@@ -137,6 +137,37 @@ $pdoStatement->execute($tabAssoColonneValeur);
 ```
 
 
+## EXERCICE POUR CET APRES-MIDI
+
+
+    SUR LE SITE blog
+    AJOUTER LE CREATE ET VERIFIER QUE LE READ FONCTIONNE TOUJOURS
+    * METTRE A JOUR LE CODE AVEC prepare ET execute
+        POUR SE PROTEGER CONTRE LES INJECTIONS SQL
+
+
+    BONUS:
+    ESSAYER DE CODER LE SCENARIO 
+
+    * DELETE 
+
+    * ET UPDATE   (LE PLUS COMPLIQUE...)
+
+        EXEMPLE:
+        UPDATE `articles` 
+        SET `titre` = 'modif' 
+        WHERE 
+        `articles`.`id` = 11;
+
+
+
+
+
+
+
+
+
+
 
 
 
