@@ -77,9 +77,15 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?B6D324813793996000D86B005
 
 ## SCENARIO NORMAL
 
+    LE DEVELOPPEUR A PREVU DE CONSTRUIRE UNE SEULE REQUETE
+
+
     INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie')
 
 ## SCENARIO HACKE
+
+    ... MAIS LE HACKER DETOURNE LE CODE EN 3 REQUETES
+    ... (ET INJECTE UNE REQUETE DANGEREUSE AU MILIEU)
 
     INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie');
 
@@ -87,6 +93,48 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?B6D324813793996000D86B005
 
     INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie');
 
+
+## REQUETES PREPAREES SQL
+
+EXEMPLE AVEC UN SCENARIO CREATE
+
+```php
+
+    $tabAssoColonneValeur = [
+        "titre"            => $_REQUEST["titre"],
+        "contenu"          => $_REQUEST["contenu"],
+        "image"            => $_REQUEST["image"],
+        "datePublication"  => $_REQUEST["datePublication"],
+        "categorie"        => $_REQUEST["categorie"],
+    ];
+
+    // ETAPE2: ON VA CONSTRUIRE LA REQUETE SQL INSERT
+    // POUR SE PROTEGER, ON NE VA PAS CONCATENER AVEC DES ELEMENTS EXTERIEURS
+    $requeteSQL   =
+<<<CODESQL
+
+INSERT INTO articles
+( titre, contenu, image, datePublication, categorie)
+VALUES
+( :titre, :contenu, :image, :datePublication, :categorie) 
+
+CODESQL;
+
+```
+
+```php
+<?php
+// ETAPE1: CONNECTER PHP A SQL
+$pdo = new PDO("mysql:host=localhost;dbname=blog;charset=utf8;", "root", "");
+
+// ETAPE2a: ON ENVOIE LA REQUETE PREPAREE
+// PDOStatement EST UN CONTAINER QUI ENGLOBE LES RESULTATS DE LA REQUETE SQL
+$pdoStatement = $pdo->prepare($requeteSQL);
+
+// ETAPE2b: ON FOURNIT LES DONNEES EXTERIEURES A PART
+$pdoStatement->execute($tabAssoColonneValeur);
+
+```
 
 
 
