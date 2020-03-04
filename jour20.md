@@ -79,13 +79,18 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?B6D324813793996000D86B005
 
     LE DEVELOPPEUR A PREVU DE CONSTRUIRE UNE SEULE REQUETE
 
+```sql
 
     INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie')
 
-## SCENARIO HACKE
+```
+
+## SCENARIO HACKER
 
     ... MAIS LE HACKER DETOURNE LE CODE EN 3 REQUETES
     ... (ET INJECTE UNE REQUETE DANGEREUSE AU MILIEU)
+
+```sql
 
     INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie');
 
@@ -93,6 +98,7 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?B6D324813793996000D86B005
 
     INSERT INTO articles ( titre, contenu, image, datePublication, categorie) VALUES ( 'titre', 'contenu', 'assets/img/photo1.jpg', '2020-03-04 11:51:58', 'categorie');
 
+```
 
 ## REQUETES PREPAREES SQL
 
