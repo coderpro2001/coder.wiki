@@ -161,6 +161,12 @@ $pdoStatement->execute($tabAssoColonneValeur);
 
 
 
+## INSTALLATION LAMP LINUX
+
+    POUR INSTALLER UN SERVEUR WEB SUR SON ORDINATEUR
+
+    https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/4237816-preparez-votre-environnement-de-travail#/id/r-4443743
+
 
 
 
