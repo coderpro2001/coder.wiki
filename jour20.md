@@ -206,7 +206,10 @@ CODEHTML;
 ## PB SQL EN DOUBLE
 
 
-    DANS LE TERMINAL
+    sudo systemctl disable mysql
+
+
+    A LA MAIN, DANS LE TERMINAL
 
     sudo service mysql stop
     (donner le mot de passe utilisateur linux)
@@ -217,7 +220,7 @@ CODEHTML;
     ..ET FAIRE start SUR LE SERVEUR MySQL...)
 
 
-    
+
 
 
 
