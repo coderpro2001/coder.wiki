@@ -221,25 +221,85 @@
     // EXEMPLE 4
     // CREER UNE FONCTION QUI RENVOIE LE PLUS PETIT NOMBRE DANS UN TABLEAU
 
+    // ETAPE1: DECLARATION DE LA FONCTION
     function renvoyerMin ($tabNombre)
     {
         // QUEL SERAIT LE CODE POUR OBTENIR CE RESULTAT ?
+        // SI JE VEUX PRENDRE CHAQUE ELEMENT D'UN TABLEAU
+        // => BOUCLE
+        // IL FAUT DONNER UNE VALEUR A $plusPetit
+        $plusPetit = $tabNombre[0]; // ON PREND LA PREMIERE VALEUR
+        foreach($tabNombre as $nombre)
+        {
+            // SI JE COMPARE DES VALEURS => CONDITION
+            if ($nombre < $plusPetit)
+            {
+                // $nombre EST PLUS PLUS PETIT QUE $plusPetit
+                // DONC $nombre DEVIENT LE PLUS PETIT
+                $plusPetit = $nombre;
+            }
+        } 
+
+        return $plusPetit;
+    }
+
+    // ETAPE2: APPELER LA FONCTION AVEC DES VALEURS
+    // CONSEIL: COMMENT VOUS FAITES AVEC VOTRE CERVEAU HUMAIN ?
+    $min = renvoyerMin([ 20, 6, 50, 8, 47, 0 ]);
+    // ON LIT DE GAUCHE A DROITE
+    // ET ON COMPARE LE PLUS PETIT AVEC LE NOUVEAU NOMBRE
+    // => ALGORITHMIQUE
+    // => ENSEMBLE DES ETAPES POUR RESOUDRE UN PROBLEME
+    // =>TRAVAIL DU DEVELOPPEUR: TRADUIRE CES ETAPES EN CODE
 
 
-        return $resultat;
+## BATTLEDEV POUR S'ENTRAINER A L'ALGORITHMIQUE
+
+    https://www.isograd.com/FR/solutionconcours.php
+
+
+## EXERCICE DE FONCTIONS
+
+    // CREER UNE FONCTION POUR CALCULER LE PRIC TTC
+    // EN PARAMETRE, ON DONNE LE PRIXHT ET LE TAUX DE TVA
+
+    // ETAPE1: DECLARER LA FONCTION
+    function calculerPrixTTC ($prixHT, $tva)
+    {
+        $prixTTC = $prixHT * 1 + $prixHT * ( $tva / 100 );
+
+        // factorisation
+        // $prixTTC = $prixHT * (1 + $tva / 100);
+
+        return $prixTTC;
     }
 
 
+    // ETAPE2: APPEL DE LA FONCTION
+    $prixTTC = calculerPrixTTC(100, 20);    
+    // RESULTAT ATTENDU = 120
 
 
 
 
+    // CREER UNE FONCTION 
+    // QUI CALCULE LA SURFACE DES 4 MURS D'UNE PIECE
+    // EN PARAMETRE, ON DONNERA LA LONGUEUR, LA LARGEUR ET LA HAUTEUR
+    function calculerSurface ($longueur, $largeur, $hauteur)
+    {
+        $surfaceMurs = $longueur * $hauteur * 2 + $largeur * hauteur * 2;
+        // facorisation
+        $surfaceMurs = 2 * $hauteur * ($longueur + $largeur);
+
+        return $surfaceMurs;
+    }
 
 
+    // ETAPE 2
+    $surfaceMurs = calculserSurface(5, 4, 3);
+    // => RESULTAT = 120
 
-
-
-
+    // CREER UNE FONCTION LE VOLUME D'UNE PIECE
 
 
 
