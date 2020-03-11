@@ -302,6 +302,264 @@
     // CREER UNE FONCTION LE VOLUME D'UNE PIECE
 
 
+## EXERCICES: CREER DES FONCTIONS
+
+    ENONCE: CREER UN FICHIER PAR FONCTION
+
+    ET DANS CHAQUE FICHIER DEFINIR LA FONCTION DEMANDEE
+    ET ENSUITE APPELER LA FONCTION 2 FOIS AVEC DES PARAMETRES DIFFERENTS
+    POUR VERIFIER QU'ON OBTIENT LES BONS RESULTATS
+
+    BONUS: ECRIRE LES MEMES FONCTIONS EN JS
+
+    ASTUCE: VOUS DEMANDER COMMENT VOTRE CERVEAU HUMAIN PROCEDE... ;-p
+
+    * exo1: CREER UNE FONCTION QUI RENVOIE LE PLUS PETIT ENTRE 2 NOMBRES
+
+        CREER LE FICHIER exo1.php
+        ET DANS CE FICHIER AJOUTER LE CODE
+        ETAPE1: DECLARATION DE LA FONCTION
+        ETAPE2: APPELER LA FONCTION 2 FOIS AVEC DES VALEURS DIFFERENTES POUR LES PARAMETRES
+
+    * exo2: CREER UNE FONCTION QUI RENVOIE LE PLUS PETIT 
+        ENTRE 3 NOMBRES RECUS EN PARAMETRES
+
+        NOTE: VOUS POUVEZ AVOIR BESOIN DES OPERATEURS LOGIQUES: 
+            ET:      &&      AND 
+            OU:      ||      OR
+        
+        https://www.php.net/manual/fr/language.operators.logical.php
+
+        // LA MEILLEURE FACON: UTILISER LA FONCTION min DE PHP
+        // https://www.php.net/manual/fr/function.min.php
+
+    * exo3: CREER UNE FONCTION QUI RENVOIE LE PLUS PETIT NOMBRE 
+                DANS UN TABLEAU (FOURNI EN PARAMETRE)
+
+    * exo4: CREER UNE FONCTION QUI RENVOIE LE PRIX TTC 
+        A PARTIR DU PRIX HT ET DU TAUX TVA
+
+    * exo5: CREER UNE FONCTION QUI RENVOIE LA SURFACE DES 4 MURS 
+        SI ON DONNE EN PARAMETRES: HAUTEUR, LARGEUR ET LONGUEUR
+
+    * exo6: CREER UNE FONCTION QUI RENVOIE LA SOMME DES NOMBRES 
+        DANS UN TABLEAU EN PARAMETRE
+
+    * exo7: CREER UNE FONCTION QUI COMPTE LE NOMBRE DE NOMBRES PAIRS 
+        DANS UN TABLEAU RECU EN PARAMETRE
+
+    * exo8: CREER UNE FONCTION concatenerTexte 
+        QUI CONCATENE LES LETTRES DANS UN TABLEAU (EN PARAMETRE)
+        ET QUI AJOUTE UNE VIRGULE ENTRE LES LETTRES
+        (ATTENTION: PAS DE VIRGULE AU DEBUT, NI A LA FIN)
+
+        concatenerTexte([ 'a', 'b', 'c', 'd' ]);
+        // RESULTAT UN TEXTE "a,b,c,d"
+
+        concatenerTexte([ 'i', 'j', 'k' ]);
+        // RESULTAT UN TEXTE "i,j,k"
+
+    * exo9: CREER UNE FONCTION calculerPrixTotal 
+        QUI PREND EN PARAMETRES 2 TABLEAUX
+        $tabQuantite
+        $tabPrixUnitaire
+        ET QUI RENVOIE LE PRIX TOTAL DU PANIER
+
+        NOTE: L'ORDRE DES VALEURS DANS LES 2 TABLEAUX EST CORRECTEMENT FOURNI
+
+    * exo10: CREER UNE FONCTION creerDeleteSQL  
+        LA FONCTION PREND 2 PARAMETRES: $nomTable ET $id
+        ET RENVOIE LE CODE SQL POUR UN DELETE
+        
+        ET SI ON APPELLE LA FONCTION
+        creerDeleteSQL("contact", 5);
+
+        DEVRA RENVOYER LE TEXTE CONCATENE SUIVANT:
+
+        DELETE FROM contact
+        WHERE id = 5
+
+    * exo11: CREER UNE FONCTION creerInsertSQL 
+        LA FONCTION PREND 2 PARAMETRES
+        LE NOM DE LA TABLE SQL:     $nomTable
+        UN TABLEAU ASSOCIATIF:      $tabAssoColVal
+
+        ET SI ON APPELLE LA FONCTION
+
+            $requeteSQLPreparee = creerInsertSQL(
+                                        "newsletter", 
+                                        [ "nom" => "julie", "email" => "julie@nomail.me" ]);
+
+            echo "<pre>$requeteSQLPreparee</pre>";
+
+        /*
+            ON DEVRAIT OBTENIR LE TEXTE CONCATENE
+
+            INSERT INTO newsletter
+            ( nom, email )
+            VALUES
+            ( :nom, :email )
+
+        */
+
+        // ATTENTION: 
+        // LES VALEURS DU TABLEAU ASSOCIATIF NE SONT PAS UTILISEES
+        // ON MET DES JETONS (TOKENS) A LA PLACE DES VALEURS
+        // SEULS LES CLES DU TABLEAU ASSOCIATIF SERVENT...
+
+
+    * exo12: CREER UNE FONCTION creerUpdateSQL 
+        LA FONCTION PREND 3 PARAMETRES
+        LE NOM DE LA TABLE SQL:     $nomTable
+        UN TABLEAU ASSOCIATIF:      $tabAssoColVal
+
+        EXEMPLE D'UTILISATION:
+
+        $requeteSQLPreparee = creerUpdateSQL(
+                                "newsletter", 
+                                [ "nom" => "julie", "email" => "julie@nomail.me" ]);
+
+        echo "<pre>$requeteSQLPreparee</pre>";
+
+        /*
+        ON DEVRAIT OBTENIR LE TEXTE CONCATENE
+
+        UPDATE newsletter
+        SET
+        nom = :nom,
+        email = :email
+        WHERE 
+        id = :id
+
+        */
+        // ATTENTION: 
+        // LES VALEURS DU TABLEAU ASSOCIATIF NE SONT PAS UTILISEES
+        // ON MET DES JETONS (TOKENS) A LA PLACE DES VALEURS
+        // SEULS LES CLES DU TABLEAU ASSOCIATIF SERVENT...
+
+
+    * exo13: DESSINER UN DAMIER dessinerDamier
+        EN PARAMETRE, ON DONNE LE NOMBRE DE CASES PAR COTE
+
+        NOTE: ON POURRA UTILISER 
+                "\n" POUR LE RETOUR A LA LIGNE 
+                OU BIEN "<br>" EN HTML
+
+        SI ON APPELLE LA FONCTION
+
+        dessinerDamier(3);
+
+        ON DEVRAIT OBTENIR LE TEXTE SUIVANT
+
+        X0X
+        0X0
+        X0X
+
+        SI ON APPELLE LA FONCTION
+
+        dessinerDamier(4);
+
+        ON DEVRAIT OBTENIR LE TEXTE SUIVANT
+
+        X0X0
+        0X0X
+        X0X0
+        0X0X
+
+
+    * exo14: CREER UNE FONCTION distribuerBillet 
+        QUI DISTRIBUE LES BILLETS
+        EN PARAMETRE, ON FOURNIT LE MONTANT DEMANDE
+
+        // ON PRENDRA COMME BILLETS DISPONIBLES
+        // 200, 100, 50, 20, 10, 5
+
+        distribuerBillet(435);
+
+        ON DEVRAIT OBTENIR LE TEXTE SUIVANT
+
+        2x200, 1x20, 1x10, 1x5
+
+
+## INSTALLER UN WORDPRESS
+
+    SITE OFFICIEL
+    https://wordpress.org/
+
+
+    PAGE DE TELECHARGEMENT
+    https://wordpress.org/download/
+
+
+    LIEN DIRECT POUR AVOIR LA DERNIERE VERSION
+    https://wordpress.org/latest.zip
+
+
+    TELECHARGER LE FICHIER .zip
+    LE DEZIPPER 
+    ET ENSUITE COPIER LE DOSSIER wordpress
+    DANS LE DOSSIER simplon/
+
+    NORMALEMENT AVEC VOTRE NAVIGATEUR, POUR VOIR LA PAGE,
+    IL FAUT ALLER SUR L'URL
+    http://localhost/simplon/wordpress/
+
+
+    WORDPRESS DEMANDE UNE BASE DE DONNEES
+    => ON VA CREER DANS PHPMYADMIN UNE BASE DE DONNEES POUR WORDPRESS
+    DANS UN NOUVEL ONGLET, ALLER SUR 
+    http://localhost/phpmyadmin/
+    ET CREER LA BASE DE DONNEES
+    NOM DE LA BASE DE DONNEES:  wordpress
+    CHARSET:                    utf8mb4_general_ci
+
+
+## WORDPRESS.COM vs WORDPRESS.ORG
+
+    LE CREATEUR DE WORDPRESS EST MATT MULLENWEG
+    => ET IL A CREE UNE ENTREPRISE AUTOMATTIC
+    => WORDPRESS EST OPEN SOURCE ET GRATUIT
+    => WORDPRESS.ORG
+    => ON PEUT EN FAIRE CE QU'ON VEUT
+    => ET AUTOMATTIC UTILISE WORDPRESS.ORG 
+        POUR SA PLATEFORME WORDPRESS.COM
+
+    https://techcrunch.com/2019/09/19/automattic-raises-300-million-at-3-billion-valuation-from-salesforce-ventures/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
