@@ -561,6 +561,15 @@
     36 MINUTES => 40%   => FONCTIONS
 
 
+## CERTIFICATION OPQUAST
+
+    QUALITE WEB
+    https://www.opquast.com/
+
+    QCM A PREPARER...
+
+
+    
 
 
 
