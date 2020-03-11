@@ -540,6 +540,12 @@
     CHARSET:                    utf8mb4_general_ci
 
 
+    AVEC WORDPRESS, ON VIENT DE PRENDRE PLUS D'1 MILLION DE LIGNES DE CODE !!!
+    => PLUS DE 3 SIECLES DE TRAVAIL POUR UNE PERSONNE...
+
+    https://www.openhub.net/p/wordpress
+
+
 ## WORDPRESS.COM vs WORDPRESS.ORG
 
     LE CREATEUR DE WORDPRESS EST MATT MULLENWEG
