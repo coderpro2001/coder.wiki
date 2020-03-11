@@ -386,11 +386,11 @@
 
         ET SI ON APPELLE LA FONCTION
 
-            $requeteSQLPreparee = creerInsertSQL(
-                                        "newsletter", 
-                                        [ "nom" => "julie", "email" => "julie@nomail.me" ]);
+        $requeteSQLPreparee = creerInsertSQL(
+                                    "newsletter", 
+                                    [ "nom" => "julie", "email" => "julie@nomail.me" ]);
 
-            echo "<pre>$requeteSQLPreparee</pre>";
+        echo "<pre>$requeteSQLPreparee</pre>";
 
         /*
             ON DEVRAIT OBTENIR LE TEXTE CONCATENE
