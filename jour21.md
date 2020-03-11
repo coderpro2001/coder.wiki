@@ -527,6 +527,45 @@
     https://techcrunch.com/2019/09/19/automattic-raises-300-million-at-3-billion-valuation-from-salesforce-ventures/
 
 
+## METHODE 1234 POUR MULTITACHES
+
+    METHODE FACILE POUR REALISER PLUSIEURS TACHES
+
+    10% + 20% + 30% + 40% = 100%
+
+    PAR EXEMPLE:
+    SI ON A UNE HEURE = 60 MINUTES
+
+    10% = 6 MINUTES
+    20% = 12 MINUTES
+    30% = 18 MINUTES
+    40% = 24 MINUTES
+
+    A REPARTIR ENTRE LES DIFFERENTES TACHES
+
+    EXEMPLE:
+    ON A UNE HEURE ET DEMI DISPONIBLE
+    => 90 MINUTES
+    IL FAUT ESSAYER DE TRAVAILLER SUR PLUSIEURS SUJETS DANS CES 90 MINUTES
+
+    WORDPRESS
+    FONCTIONS
+    CSS
+    PROJET CV
+
+    90 MINUTES => 100%
+
+    9 MINUTES  => 10%   => WORDPRESS
+    18 MINUTES => 20%   => PROJET CV
+    27 MINUTES => 30%   => CSS
+    36 MINUTES => 40%   => FONCTIONS
+
+
+
+
+
+
+
 
 
 
