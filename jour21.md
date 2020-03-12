@@ -402,7 +402,7 @@
             {
                 // PAIR
                 // SI LE NOMBRE EST PAIR ALORS ON AUGMENTE LE COMPTEUR DE 1
-                // EN PROGRAMMATION => 
+                // EN PROGRAMMATION => VARIABLE POUR MEMORISER UNE VALEUR NOMBRE
                 // $compteur++;
                 $compteur = $compteur + 1;
             }
