@@ -522,7 +522,7 @@
     EXEMPLE:
     $tabQuantite     = [ 1,  2,  3,  4 ];
     $tabPrixUnitaire = [ 10, 20, 30, 40 ];
-    $prixTotal       = calculerPrixTotal($tabQuantite, $PrixUnitaire);    
+    $prixTotal       = calculerPrixTotal($tabQuantite, $tabPrixUnitaire);    
     // $prixTotal => 300 EUROS 
 
 
