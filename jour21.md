@@ -519,6 +519,13 @@
 
         NOTE: L'ORDRE DES VALEURS DANS LES 2 TABLEAUX EST CORRECTEMENT FOURNI
 
+    EXEMPLE:
+    $tabQuantite     = [ 1,  2,  3,  4 ];
+    $tabPrixUnitaire = [ 10, 20, 30, 40 ];
+    $prixTotal       = calculerPrixTotal($tabQuantite, $PrixUnitaire);    
+    // $prixTotal => 300 EUROS 
+
+
 ### EXO10
 
     * exo10: CREER UNE FONCTION creerDeleteSQL  
