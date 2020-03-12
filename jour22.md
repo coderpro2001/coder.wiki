@@ -39,58 +39,62 @@ DANS L'APRES MIDI, ON A INSTALLE WORDPRESS SUR NOTRE ORDINATEUR
 
 ## POUR AUJOURD'HUI, QUEL CHEMIN ON VISITE ?
 
-* WORDPRESS
-* BLOG DE ZERO (CREATE, READ, IL MANQUE LE UPDATE ET DELETE)
-* => FONCTIONS (EN PHP, EN JS)
+    * WORDPRESS
+    * BLOG DE ZERO (CREATE, READ, IL MANQUE LE UPDATE ET DELETE)
+    * => FONCTIONS (EN PHP, EN JS)
 
 
-// DECLARER / DEFINIR DES FONCTIONS
-// CODE EN ATTENTE
-// ON PEUT DONNER UNE VALEUR PAR DEFAUT AUX PARAMETRES
-// UN PARAMETRE EST UNE VARIABLE "LOCALE"
-function effacer ($entree1, $entree2, $entree3 = "valeur par défaut")
-{
-    // ICI LE DEV ECRIT SON CODE
+    // DECLARER / DEFINIR DES FONCTIONS
+    // CODE EN ATTENTE
+    // ON PEUT DONNER UNE VALEUR PAR DEFAUT AUX PARAMETRES
+    // UN PARAMETRE EST UNE VARIABLE "LOCALE"
+    function effacer ($entree1, $entree2, $entree3 = "valeur par défaut")
+    {
+        // ICI LE DEV ECRIT SON CODE
 
-    return $valeurSortie;
-}
+        return $valeurSortie;
+    }
 
-// APPELER LA FONCTION
-// => LE CODE A L'INTERIEUR DE LA FONCTION EST ACTIVE
-effacer("valeur1", "valeur2");
-// PHP VA FAIRE $entree1 = "valeur1" ET $entree2 = "valeur2"
-// COMME JE N'AI PAS FOURNI DE VALEUR A $entree3 ALORS PHP GARDE LA VALEUR PAR DEFAUT
-// $entree3 = "valeur par défaut"
+    // APPELER LA FONCTION
+    // => LE CODE A L'INTERIEUR DE LA FONCTION EST ACTIVE
+    effacer("valeur1", "valeur2");
+    // PHP VA FAIRE $entree1 = "valeur1" ET $entree2 = "valeur2"
+    // COMME JE N'AI PAS FOURNI DE VALEUR A $entree3 ALORS PHP GARDE LA VALEUR PAR DEFAUT
+    // $entree3 = "valeur par défaut"
 
 
-effacer("valeur1", "valeur2", "valeur3");
-// DANS CE CAS, PHP N'UTILISE PAS LA VALEUR PAR DEFAUT 
-// MAIS LA VALEUR FOURNIE A L'APPEL
+    effacer("valeur1", "valeur2", "valeur3");
+    // DANS CE CAS, PHP N'UTILISE PAS LA VALEUR PAR DEFAUT 
+    // MAIS LA VALEUR FOURNIE A L'APPEL
 
 
 ## EXO SUR LES FONCTIONS
 
-CREER UNE FONCTION QUI PREND EN PARAMETRE UN TABLEAU DE NOMBRE
-ET QUI RENVOIE COMME RESULTAT LA SOMME DE TOUS LES NOMBRES
+    CREER UNE FONCTION QUI PREND EN PARAMETRE UN TABLEAU DE NOMBRE
+    ET QUI RENVOIE COMME RESULTAT LA SOMME DE TOUS LES NOMBRES
 
-// DEFINITION DE LA FONCTION
-function additionner ($tabNombre)
-{
-    // ICI IL FAUT AJOUTER VOTRE CODE POUR REALISER LE TRAVAIL...
-    $resultat = 0;
-    // ON PARCOURT CHAQUE NOMBRE DANS LE TABLEAU
-    foreach($tabNombre as $nombre)
+    // DEFINITION DE LA FONCTION
+    function additionner ($tabNombre)
     {
-        $resultat += $nombre;
+        // ICI IL FAUT AJOUTER VOTRE CODE POUR REALISER LE TRAVAIL...
+        $resultat = 0;
+        // ON PARCOURT CHAQUE NOMBRE DANS LE TABLEAU
+        foreach($tabNombre as $nombre)
+        {
+            $resultat += $nombre;
+        }
+
+        return $resultat;
     }
 
-    return $resultat;
-}
+    // APPEL DE LA FONCTION
+    $somme = additionner([ 3, 6, 7, 8 ]);   // 24
 
-// APPEL DE LA FONCTION
-$somme = additionner([ 3, 6, 7, 8 ]);   // 24
+    echo "<h1>LE RESULTAT EST $somme</h1>";
 
-echo "<h1>LE RESULTAT EST $somme</h1>";
+
+    // CREER UNE FONCTION QUI RENVOIE LE PRODUIT DES NOMBRES DANS UN TABLEAU
+
 
 
 
