@@ -363,6 +363,20 @@
     * exo7: CREER UNE FONCTION QUI COMPTE LE NOMBRE DE VALEURS PAIRS 
         DANS UN TABLEAU RECU EN PARAMETRE
 
+    $resultat = compterPair([ 1, 2, 17, 25]);
+    // $resultat = 1
+    // PAIR     => 2
+    // IMPAIR   => 1, 17, 25
+
+    // PAIR OU IMPAIR => DIVISIBLE PAR 2 OU PAS
+    // ASTUCE   => MODULO % => RESTE DE LA DIVISION
+    // PAIR     => RESTE DE LA DIVISION PAR 2 EST 0
+    // IMPAIR   => RESTE DE LA DIVISION PAR 2 EST 1
+
+    // RESTE DE LA DIVISION
+    // 7 MODULO 2 = 1
+    // 6 MODULO 2 = 0
+
 ### EXO8
 
     * exo8: CREER UNE FONCTION concatenerTexte 
