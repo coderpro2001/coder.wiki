@@ -98,6 +98,28 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?DFD165DEF672D55B8A4D696F9
     (et aussi possibilité de le faire en JS...)
 
 
+## TEST ZOOM
+
+
+Participer à la réunion Zoom
+https://zoom.us/j/774068087?pwd=MXBZcnl3YUpuN01uRm44ckVZQURTUT09
+
+ID de réunion : 774 068 087
+Mot de passe : 232374
+
+Une seule touche sur l’appareil mobile
+,,774068087# États-Unis d’Amérique Numéro payant
+
+Composez un numéro en fonction de votre emplacement
+     États-Unis d’Amérique Numéro payant
+        
+ID de réunion : 774 068 087
+Trouvez votre numéro local : https://zoom.us/u/adhKCSdzzL
+
+
+
+
+
 
 
 
