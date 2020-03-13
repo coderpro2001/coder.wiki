@@ -57,7 +57,33 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?DFD165DEF672D55B8A4D696F9
         (C'EST LA FETE DU IF...)
 
 
+## AFFICHAGE DE LA LISTE DES ARTICLES DANS LA PAGE admin.php
 
+
+    ON VA UTILISER LES BALISES HTML table
+
+    table
+        thead
+            tr
+                td
+        tbody
+            tr
+                td
+
+    ON CREE UN FORMULAIRE DE DELETE 
+    QUI DEMANDE L'id DE LA LIGNE A SUPPRIMER    
+
+    ET ENSUITE ON AJOUTE UN BOUTON "SUPPRIMER" SUR CHAQUE LIGNE
+    QUI VA COPIER L'id DE LA LIGNE DANS LE FORMULAIRE
+    ET DECLENCHER L'ENVOI DU FORMULAIRE
+    (INTERACTION => CODE JS...)
+
+    querySelectorAll
+    forEach
+    addEventListener
+    querySelector
+    getAttribute
+    .value
 
 
 
