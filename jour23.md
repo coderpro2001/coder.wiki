@@ -69,9 +69,11 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?DFD165DEF672D55B8A4D696F9
             tr
                 td
 
+    ETAPE1:
     ON CREE UN FORMULAIRE DE DELETE 
     QUI DEMANDE L'id DE LA LIGNE A SUPPRIMER    
 
+    ETAPE2:
     ET ENSUITE ON AJOUTE UN BOUTON "SUPPRIMER" SUR CHAQUE LIGNE
     QUI VA COPIER L'id DE LA LIGNE DANS LE FORMULAIRE
     ET DECLENCHER L'ENVOI DU FORMULAIRE
@@ -87,6 +89,7 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?DFD165DEF672D55B8A4D696F9
 
 ## POUR CET APRES-MIDI...
 
+    EN AUTONOMIE POUR CET APRES-MIDI...
 
     SUR LE BLOG, ESSAYER DE FAIRE LE CRUD DANS LA PAGE admin.php
     (PHP + SQL et aussi JS...)
