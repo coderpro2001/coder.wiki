@@ -86,7 +86,16 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?DFD165DEF672D55B8A4D696F9
     .value
 
 
+## POUR CET APRES-MIDI...
 
+
+    SUR LE BLOG, ESSAYER DE FAIRE LE CRUD DANS LA PAGE admin.php
+    (PHP + SQL et aussi JS...)
+
+    EXERCICES SUR LES FONCTIONS PHP
+    (et aussi possibilité de le faire en JS...)
+
+    
 
 
 
