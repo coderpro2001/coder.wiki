@@ -68,6 +68,47 @@ ET VOUS ALLEZ DEVOIR CREER DES CODES CRUD SUR CHAQUE TABLE SQL
     WHERE 
     id = :id;
 
+## SI VOUS VOULEZ CREER D'AUTRES CRUD
+
+
+    SUR LA PAGE contact.php
+
+    ON PEUT AJOUTER UN FORMULAIRE DE CONTACT
+    => TABLE SQL contact
+        id          INT         INDEX=primary   A_I
+        nom         VARCHAR(160)
+        email       VARCHAR(160)
+        message     TEXT
+
+    => CODER UN CRUD SUR LA TABLE contact
+
+
+    SI ON PROPOSE UNE INSCRIPTION OU UNE GESTION D'UTILISATEUR
+    => TABLE SQL user
+        id          INT         INDEX=primary   A_I
+        login       VARCHAR(160)
+        email       VARCHAR(160)
+        password    VARCHAR(160)
+        level       INT
+
+    => CODER UN CRUD SUR LA TABLE user
+
+    ...
+
+## ET IL Y A TOUJOURS DES EXERCICES EN PHP (ET FAISABLES AUSSI EN JS...)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
