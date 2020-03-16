@@ -11,5 +11,68 @@ https://zoom.us/j/632282264?pwd=WStCWUxzR1VVbnpzMmlCOHlJbWREZz09
 
 ## RESUME EPISODE PRECEDENT
 
+LA SEMAINE DERNIERE, ON A AVANCE SUR LE PROJET blog
+
+ON AVANCE SUR LE CRUD
+Create
+Read
+Delete
+=> Update
+
+ET ON A AUSSI TRAVAILLE SUR LES FONCTIONS EN PHP...
+
+ON FAIT LA PAUSE A 11H...
+
+ET LE REPAS DU MIDI A 12H30 - 13H30
+
+
+## MODELISATION
+
+VOUS ALLEZ CREER DIFFERENTES TABLES SQL
+ET VOUS ALLEZ DEVOIR CREER DES CODES CRUD SUR CHAQUE TABLE SQL
+=> C'EST VOTRE VIE DE DEVELOPPEUR
+
+
+## SQL UPDATE
+
+    https://sql.sh/cours/update
+
+
+    UPDATE client
+    SET rue = '49 Rue Ameline',
+    ville = 'Saint-Eustache-la-Forêt',
+    code_postal = '76210'
+    WHERE id = 2
+
+    POUR NOTRE TABLE articles
+
+    UPDATE `articles` 
+    SET 
+    `titre` = 'modif titre' 
+    WHERE 
+    `articles`.`id` = 23;
+
+    VERSION SIMPLIFIEE
+
+    UPDATE articles 
+    SET 
+    titre = 'modif titre' 
+    WHERE 
+    id = 23;
+
+    POUR SE PROTEGER DES INJECTIONS SQL, ON VA UTILISER DES TOKENS POUR MARQUER LES EMPLACEMENTS DE VALEURS
+
+    UPDATE articles 
+    SET 
+    titre = :titre 
+    WHERE 
+    id = :id;
+
+
+
+
+
+
+
 
 
