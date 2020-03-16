@@ -169,6 +169,18 @@ ET VOUS ALLEZ DEVOIR CREER DES CODES CRUD SUR CHAQUE TABLE SQL
 
 
 
+## OPERATEUR COALESCENT
+
+
+    https://www.php.net/manual/fr/migration70.new-features.php
+
+    L'opérateur Null coalescent 
+    L'opérateur Null coalescent (??) a été ajouté comme un sucre syntaxique pour les cas de besoin le plus commun d'utiliser une troisième conjonction avec la fonction isset(). Il retourne le premier opérande s'il existe et n'a pas une valeur NULL; et retourne le second opérande sinon.
+
+    // ON RECUPERE L'INFO ENVOYEE PAR LE NAVIGATEUR
+    // MAIS SI LE NAVIGATEUR N'A PAS ENVOYE CETTE INFO
+    // ALORS ON PREND LA VALEUR PAR DEFAUT "" (TEXTE VIDE) 
+    $nom = $_REQUEST["nom"] ?? "";
 
 
 
