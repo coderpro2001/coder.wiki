@@ -107,8 +107,9 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?46DBB2EDD0B1E55218DD278A2
 
     attestation.php
 
-        LOGO DE L'ETAT          => IDENTITE VISUELLE => ON EST SUR UN SITE OFFICIEL
-        MENU                    => POUR ALLER VERS LA PAGE DES DECLARATIONS D'ATTESTATION
+        HEADER
+            LOGO DE L'ETAT          => IDENTITE VISUELLE => ON EST SUR UN SITE OFFICIEL
+            MENU                    => POUR ALLER VERS LA PAGE DES DECLARATIONS D'ATTESTATION
 
         SECTION AVEC FORMULAIRE A REMPLIR PAR LES CITOYENS
         LA PERSONNE DOIT RENSEIGNER CES INFORMATIONS
@@ -136,7 +137,9 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?46DBB2EDD0B1E55218DD278A2
 
     verifier.php
 
-        LOGO DE L'ETAT          => IDENTITE VISUELLE => ON EST SUR UN SITE OFFICIEL
+        HEADER
+            LOGO DE L'ETAT          => IDENTITE VISUELLE => ON EST SUR UN SITE OFFICIEL
+            MENU                    => POUR ALLER VERS LA PAGE DES DECLARATIONS D'ATTESTATION
 
         SECTION POUR VERIFIER   => SCENARIO UN POLICIER VA VERIFIER UN NUMERO DE ATTESTATION
             FORMULAIRE DE VERIFICATION
@@ -150,7 +153,12 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?46DBB2EDD0B1E55218DD278A2
 
     admin.php
 
-        LOGO DE L'ETAT          => IDENTITE VISUELLE => ON EST SUR UN SITE OFFICIEL
+        SECURITE: (IMPORTANT) IL FAUT QUE SEULEMENT CERTAINES PERSONNES PUISSENT UTILISER CETTE PAGE...
+                => ECRAN DE LOGIN POUR ENTRER LE PASSWORD
+
+        HEADER
+            LOGO DE L'ETAT          => IDENTITE VISUELLE => ON EST SUR UN SITE OFFICIEL
+            MENU                    => POUR ALLER VERS LA PAGE DES DECLARATIONS D'ATTESTATION
 
         SECTION AVEC LA LISTE DES ATTESTATIONS
             => AVEC LE NOMBRE POTENTIEL (60 MILLIONS...)
@@ -161,7 +169,102 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?46DBB2EDD0B1E55218DD278A2
                 => ON VA EN AFFICHER SEULEMENT 100 PAR PAGE
                 => IL FAUDRA 10 PAGES POUR PARCOURIR TOUTES LES ATTESTATIONS
 
-                
+
+        FOOTER
+            LIENS VERS D'AUTRES SITES OU PAGE DE L'ETAT
 
 
+
+## ON COMMENCE A CODER
+
+
+    AVEC PHPMYADMIN, ON VA CREER LA BASE DE DONNEES
+    
+    IL FAUDRA UNE BASE DE DONNEES => 66 MILLIONS DE FRANCAIS
+    => PERMET DE GERER AUTANT D'INFORMATIONS
+    => ON VA CREER UNE DATABASE SQL     attestation
+            ON VA CREER UNE TABLE SQL       declaration
+                DANS LA TABLE, IL FAUT CREER DES COLONNES POUR MEMORISER LES INFOS DES DECLARATIONS
+                    id                  INT     INDEX=PRIMARY   A_I
+                    nom                 VARCHAR(160)    
+                    prenom              VARCHAR(160)
+                    adresse             TEXT
+                    raison              TEXT
+                    numero              VARCHAR(160)
+                    dateDeclaration     DATETIME
+                    ...
+
+    ATTENTION:
+    LE FORMAT DATETIME SQL DOIT OBLIGATOIREMENT 
+    DONNER LES INFOMATIONS AVEC CE FORMAT
+        2020-03-17 11:42:0
+    
+    ENSUITE, ON PEUT COMMENCER A CODER NOS PAGES
+    => HTML ET CSS
+
+    ON VA CREER UN DOSSIER POUR NOTRE PROJET
+    => attestation
+    ET DANS CE DOSSIER ON VA CREER UN FICHIER .php PAR PAGE
+        index.php
+        attestation.php
+        verifier.php
+        admin.php
+
+
+    ON COMMENCE A CODER LA PAGE index.php
+    EN HTML 
+    ET ON VERIFIE LE RESULTAT DANS LE NAVIGATEUR
+    (CHEZ MOI...)
+    http://localhost/simplon/coder/attestation/    
+
+
+```php
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DECLARATION DE SORTIES</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>SITE POUR DECLARER VOS SORTIES</h1>
+        <img src="assets/img/logo.svg" alt="logo">
+        <nav>
+            <a href="index.php">accueil</a>
+            <a href="attestation.php">attestation</a>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>COMMENT OBTENIR VOTRE ATTESTATION</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque quisquam libero eius illo, aperiam placeat obcaecati distinctio eaque? Sequi rerum deserunt aut minima! Dolores illo accusamus cupiditate esse rem dolorem.</p>
+        </section>
+    </main>
+    <footer>
+        <!-- POUR NOUS DEV, POUR NAVIGUER PLUS FACILEMENT ENTRE LES PAGES -->
+        <nav>
+            <a href="verifier.php">verifier</a>
+            <a href="admin.php">admin</a>
+        </nav>
+
+    </footer>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
+```
+
+    ET POUR TRAVAILLER SUR LES AUTRES PAGES 
+    ET REUTILISER LES PARTIES COMMUNES, ON PEUT DECOUPER EN TRANCHES...
+
+
+## NOTE: DANS LE CONTEXTE DES STARTUPS, ON PARLE DE LANDING PAGE
+
+    ON PEUT RAPIDEMENT CREER UNE PAGE 
+    AVEC DES MOTS CLES 
+    => MOTEURS DE RECHERCHE POUR REFERENCER LE SITE AVEC CES MOTS CLE
+    AVEC UN FORMULAIRE D'INSCRIPTION A LA NEWSLETTER
+    => COLLECTER DES EMAILS DE VISITEURS INTERESSES
 
