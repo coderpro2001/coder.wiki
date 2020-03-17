@@ -4,9 +4,9 @@ LIEN ZOOM
 
 https://zoom.us/j/706330105?pwd=Y3E4RmRKMzZLRS9JY0kvVkFlc3hOdz09
 
-NOUVEAU LIEN LIVESHARE (MARDI APRES-MIDI APRES 15H22...)
+NOUVEAU LIEN LIVESHARE (MARDI APRES-MIDI APRES 15H50...)
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?B947B0E6E0608EC1D9845389F567769C0AF7
+https://prod.liveshare.vsengsaas.visualstudio.com/join?D3F298A0F65152B8EEDADD79F3F4A3ED80FB
 
 
 
