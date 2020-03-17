@@ -268,3 +268,97 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?4123AACD6168E74AFF03D552D
     AVEC UN FORMULAIRE D'INSCRIPTION A LA NEWSLETTER
     => COLLECTER DES EMAILS DE VISITEURS INTERESSES
 
+
+## SUR LES FORMULAIRES: CHOIX EXCLUSIFS, MULTIPLES, etc...
+
+
+BALISES HTML
+    select
+        option
+        option
+
+    input type="radio"
+
+    input type="checkbox"
+
+## PAGE attestation.php
+
+
+    AJOUTER LE CODE HTML ET CSS POUR LE FORMULAIRE
+
+```php
+
+        <section>
+            <h2>FORMULAIRE DE DECLARATION POUR ATTESTATION</h2>
+            <form action="" method="POST">
+                <input type="text" name="nom" required placeholder="votre nom">
+                <input type="text" name="prenom" required placeholder="votre prenom">
+                <textarea name="adresse" cols="60" rows="6" required placeholder="votre adresse"></textarea>
+                <h3>cocher la raison de votre déplacement</h3>
+
+                <label>
+                    <input type="radio" name="raison" required value="courses alimentaires">
+                    <span>courses alimentaires</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="raison" required value="travail">
+                    <span>travail</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="raison" required value="aide aux proches">
+                    <span>aide aux proches</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="raison" required value="necessité médicale">
+                    <span>nécessité médicale</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="raison" required value="necessité familiale">
+                    <span>necessité familiale</span>
+                </label>
+
+                <label>
+                    <input type="radio" name="raison" required value="sortie sport individuel">
+                    <span>sortie sport individuel</span>
+                </label>
+
+                <button type="submit">enregistrer ma déclaration</button>
+            </form>
+        </section>
+
+
+```
+
+
+        
+## TRAITEMENT EN PHP DU FORMULAIRE
+
+    QUAND LE VISITEUR VA CLIQUER SUR LE BOUTON
+    LE NAVIGATEUR VA ENVOYER LES INFORMATIONS
+    => LE SERVEUR EN PHP 
+
+    DOIT RECUPERER LES INFOS
+    DOIT VERIFIER ET VALIDER LES INFOS
+    DOIT ENREGISTRER DANS LA TABLE SQL
+
+
+## SQL POUR INSERT
+
+    INSERT INTO `declaration` 
+    (`id`, `nom`, `prenom`, `adresse`, `raison`, `numero`, `dateDeclaration`) 
+    VALUES 
+    (NULL, 'test1', 'test2', 'test3', 'test4', 'test5', '2020-03-17 00:00:00');
+
+
+    VERSION SIMPLIFIEE AVEC TOKENS 
+    (JETONS POUR MARQUER LES EMPLACEMENTS OU ON DOIT REMPLACER PAR LES VALEURS)
+
+
+    INSERT INTO declaration
+    (nom, prenom, adresse, raison, numero, dateDeclaration) 
+    VALUES 
+    (:nom, :prenom, :adresse, :raison, :numero, :dateDeclaration) 
