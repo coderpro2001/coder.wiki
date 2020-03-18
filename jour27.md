@@ -1,1 +1,8 @@
-Lien
+# JOUR 27
+
+LIEN LIVESHARE DU JEUDI 19
+
+
+
+# LIEN ZOOM
+
