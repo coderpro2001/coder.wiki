@@ -26,10 +26,12 @@ Créer un formulaire d'upload d'images en PHP
 
 Fields :
 
-- id
-- name
-- path
-- createdAt
+- id: INT AUTO_INCREMENT NOT NULL PRIMARY KEY
+- name: varchar(255)
+- path: varchar(255)
+- createdAt DATETIME default CURRENT_TIMESTAMP
+
+### Create a folder for your project
 
 ### Setup HTML view
 
@@ -41,14 +43,16 @@ Since we are going to upload files, we must add an `enctype` property to our for
 
 Ex : `enctype="multipart/form-data"`
 
+> Resource : [Les attributs de formulaires HTML](https://developer.mozilla.org/fr/docs/Web/HTML/Element/Form)
+
 Inside our form, we need at least :
 
 1. an input of type `file`
-2. a `submit` button (or input)
+2. a `submit` button (or input of type submit)
 
-### Create an `uploads` folder where submitted images will be saved
+### Create an `uploads` folder where submitted images will be saved at the root of the project
 
-### Create a lib folder
+### Create a lib folder that will contain our functions
 
 ### Inside the `lib` folder create a file to store our functions
 
@@ -70,6 +74,19 @@ ex : `PDO("mysql:host=localhost;dbname=nom_table;charset=utf8", "root", "root");
 
 We can pass a 4th argument which is an array of options
 
+Ex :
+
+```
+
+    $options = [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ];
+
+    PDO("mysql:host=localhost;dbname=nom_table;charset=utf8", "root", "root", $options);
+```
+
 ### Inside our `functions.php` file create a function to handle database connection
 
 If everything works fine, our function will establish the connection with the database and `return` a PDO object that we will use to query the database, if not, it will `throw` a `PDOException` and the error message.
@@ -80,41 +97,51 @@ It will use our credentials, so we MUST require `config.php` at the top of our `
 
 ### Since we are going to use our `functions.php` file, we need to require it at the top of our `index.php`.
 
-### We need to create another function in `functions.php` to get the file sumitted through the form
+### We need to create another function in `functions.php` to handle the form submission
 
-Our function will take a `request` as parameter and will `return` an array containing the file informations
+Our function will take a `request` as parameter and will be in charge of several operations :
 
-Since we are dealing with files, we will use the `$_FILES` superglobal
+1.  receive the submitted informations
+2.  perform check on values
+3.  format values
+4.  connect to database
+5.  save informations in database
+
+- Since we are dealing with files, we will use the `$_FILES` superglobal
+
+> Resource : [\$\_FILES superglobal](https://www.php.net/manual/fr/features.file-upload.post-method.php)
 
 The `$_FILES` superglobal stores an associative array with keys :
 
 1.  name
 2.  type
 3.  tmp_name
-4.  error
+4.  errorhttps://www.php.net/manual/fr/features.file-upload.post-method.php
 5.  size
 
-In our function we first have to check if the form was submitted before executing some code
+- In our function we first have to check if the form was submitted before executing some code
 
-Then, since we are going to use the values in this array, we can `extract` them to be easily accessible
+- Then, since we are going to use the values in this array, we can `extract` them to be easily accessible
 
-We have to check for any `error` before proceeding to the next steps. If we have an error we must prevent form submission
+- We have to check for any `error` before proceeding to the next steps. If we have an error we must prevent form submission
 
-Next we will check that the mime type is correct and that it matches the file extensions we allow for upload
+- Next we will check that the mime type is correct and that it matches the file extensions we allow for upload
 
-If we have no error, we then need to replace any space in the file name with `-` or `_`
+> [Mime Types](https://developer.mozilla.org/fr/docs/Web/HTTP/Basics_of_HTTP/MIME_types)
+
+- If we have no error, we then need to format our file name and replace any space in with `-` or `_`
 
 We can now proceed to file upload
 
-The file will first be saved to a local directory under a unique name to avoid rewriting existing file
+The file will first be saved to a local directory under a `unique` name to avoid rewriting existing file
 
-We must create a unique name for the file
+- We must create a unique name for the file
 
-We must specify in which folder images will be saved. In our case it's in the `uploads` folder
+> Resource : [The uniqid() function](https://www.php.net/manual/fr/function.uniqid.php)
 
-If upload is ok, we can save the informations to the database :
+- We now must specify in which folder images will be saved. In our case it's in the `uploads` folder
+
+- If upload is ok, we can save the informations to the database :
 
 1.  name
 2.  path
-
-
