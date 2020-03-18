@@ -1,8 +1,8 @@
 ## JOUR 26
 
-    LIEN LIVESHARE DU MERCREDI 18 DE 14H55
+    LIEN LIVESHARE DU MERCREDI 18 DE 16H52
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?FB59C2D327BF641187CD505AE99E3287E6B9
+https://prod.liveshare.vsengsaas.visualstudio.com/join?1345019257D2DEFC9928030213CD59B4DAD2
 
 
     LIEN ZOOM
@@ -236,7 +236,7 @@ https://zoom.us/j/662435120?pwd=VXNmemhGcmtlTUJ0Y0czYnVhT1hiZz09
     UN DOSSIER montheme
     ET 2 FICHIERS index.php ET style.css
 
-    
+
 
 
 
