@@ -2,7 +2,7 @@
 
 ### LIEN LIVESHARE DU JEUDI 19
 
-[https://prod.liveshare.vsengsaas.visualstudio.com/join?30C8C9F25AA5E8AC2F3C61588EC21D2D8565](https://prod.liveshare.vsengsaas.visualstudio.com/join?30C8C9F25AA5E8AC2F3C61588EC21D2D8565)
+[https://prod.liveshare.vsengsaas.visualstudio.com/join?94CFBF911694A51A9E7AC5133A220B5461C5](https://prod.liveshare.vsengsaas.visualstudio.com/join?94CFBF911694A51A9E7AC5133A220B5461C5)
 
 ### LIEN ZOOM
 
