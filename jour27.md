@@ -118,7 +118,7 @@ The `$_FILES` superglobal stores an associative array with keys :
 1.  name
 2.  type
 3.  tmp_name
-4.  errorhttps://www.php.net/manual/fr/features.file-upload.post-method.php
+4.  error
 5.  size
 
 - In our function we first have to check if the form was submitted before executing some code
