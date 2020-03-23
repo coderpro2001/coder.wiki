@@ -255,6 +255,12 @@ register_nav_menus( $locations );
     ON APPELLE wp_nav_menu AVEC COMME PARAMETRE theme_location POUR SAVOIR QUEL MENU AFFICHER
     https://developer.wordpress.org/reference/functions/wp_nav_menu/
 
+```php
+        <nav>
+            <!-- ON UTILISE LA CLE DU TABLEAU ASSOCIATIF POUR IDENTIFIER LE FORMULAIRE A AFFICHER -->
+            <?php wp_nav_menu(["theme_location" => "primary"]) ?>
+        </nav>
+```
 
 ## AFFICHER LE CONTENU DES PAGES DANS MON THEME
 
