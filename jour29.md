@@ -88,19 +88,40 @@ SI VOUS COMPAREZ PHP ET C++
     => DISCUTER ENTRE VOUS POUR CONSTITUER LES EQUIPES ET VOUS ME DONNEZ LA LISTE QUAND VOUS AVEZ DECIDE...
 
     * EQUIPE A
+        MOHAMED
+        JAFOR
+        PIERRE GUILLAUME
 
     * EQUIPE B
+        GUILLAUME
+        SADADINE
+        ANGE
+        ZAKARIA
 
     * EQUIPE C
+        FRANK
+        MAXIME
+        MELODIE
+        BAPTISTE
 
-    * EQUIPE D
+    * EQUIPE D: LES 4 FANTASTIQUES
+        VIRGINIE
+        HUSSEIN
+        FAHAD
+        CLAUDE
+        ISABELLE
 
     * EQUIPE E
+        NESLIHAN
+        ISMAEL
+        ISMAEL
+        MERVE
 
     * EQUIPE F
+        YVAN
+        YACINE
 
     * EQUIPE G
-
 
     OBJECTIFS:
 
@@ -122,7 +143,9 @@ SI VOUS COMPAREZ PHP ET C++
     UNE PERSONNE PAR EQUIPE VA CREER UN REPO POUR LE PROJET EN EQUIPE
     ET ENSUITE VA AJOUTER LES AUTRES MEMBRES DE L'EQUIPE EN COLLABORATEUR
     ET ENSUITE, CHACUN VA CLONER LE PROJET SUR SON ORDINATEUR
-    ET ENSUITE, CHACUN DOIT AJOUTER DU CODE ET LE SYNCHRONISER AVEC LE REPOSITORY ET LES AVEC LES AUTRES DEVELOPPEURS
+    ET ENSUITE, CHACUN DOIT AJOUTER DU CODE 
+                    ET LE SYNCHRONISER AVEC LE REPOSITORY 
+                    ET AVEC LES AUTRES DEVELOPPEURS
 
 
 ## APPROCHE AGILE
@@ -212,6 +235,87 @@ IL FAUDRAIT AJOUTER LE CODE WP POUR AFFICHER CE MENU
 => ATTENTION: LES FRAMEWORKS DONNENT DES CONVENTIONS DE NOMMAGE SUR LES NOMS DE FICHIER
             IL FAUT ABSOLUMENT RESPECTER CES NOMS DE FICHIER functions.php
             (AVEC UN u ET UN s...)
+
+```php
+<?php
+
+// JE VAIS DECLARER LES NOMBRE DE ZONES D'AFFICHAGE POUR LES MENUS
+$locations = [
+    "primary"       => "MENU PRINCIPAL DE MON THEME",
+    "secondary"     => "MENU SECONDAIRE DE MON THEME",
+];
+// FONCTION DE WORDPRESS QUI ENREGISTRE LES DECLARATION DES MENUS
+// https://developer.wordpress.org/reference/functions/register_nav_menus/
+register_nav_menus( $locations );
+
+```
+
+
+    POUR AFFICHER UN MENU DANS LA PAGE
+    ON APPELLE wp_nav_menu AVEC COMME PARAMETRE theme_location POUR SAVOIR QUEL MENU AFFICHER
+    https://developer.wordpress.org/reference/functions/wp_nav_menu/
+
+
+## AFFICHER LE CONTENU DES PAGES DANS MON THEME
+
+
+IL FAUT UTILISER UNE "BOUCLE" (EN ANGLAIS THE LOOP...)
+
+https://codex.wordpress.org/fr:La_Boucle_En_Action
+
+```php
+<?php
+
+if (have_posts()) :
+   while (have_posts()) :
+      the_post();
+      the_content();
+   endwhile;
+endif;
+
+?>
+```
+
+ON UTILISE ENCORE D'AUTRES FONCTIONS DE WORDPRESS...
+
+have_posts
+the_post
+the_title
+the_content
+
+https://developer.wordpress.org/reference/functions/have_posts/
+
+https://developer.wordpress.org/reference/functions/the_post/
+
+https://developer.wordpress.org/reference/functions/the_title/
+
+https://developer.wordpress.org/reference/functions/the_content/
+
+
+SI ON REMET DANS LE CONTEXTE DU CRUD
+=> QUEL SCENARIO ? 
+=> ON EST DANS LE SCENARIO READ
+
+
+## COMMENT AJOUTER DU CSS, DU JS ET DES IMAGES DANS MON THEME ?
+
+    NORMALEMENT, ON AJOUTE LE CODE CSS DANS style.css
+
+    NORMALEMENT, ON AJOUTE LE CODE JS DANS app.js
+
+    POUR TROUVER LA BONNE URL JUSQU'AU DOSSIER montheme
+    ON PEUT UTILISER DES FONCTIONS DE WORDPRESS
+
+    get_template_directory_uri
+
+    https://developer.wordpress.org/reference/functions/get_template_directory_uri/
+
+    <link rel="stylesheet" href="<?php echo get_template_directory_uri() ?>/style.css">
+
+    <script src="<?php echo get_template_directory_uri() ?>/app.js"></script>
+
+    <img src="<?php echo get_template_directory_uri() ?>/assets/img/photo1.jpg" alt="MON IMAGE">
+
 
 
 
