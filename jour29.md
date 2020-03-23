@@ -196,16 +196,16 @@ SI VOUS COMPAREZ PHP ET C++
 
 ## AJOUTER LE BANDEAU NOIR POUR AVOIR LES RACCOURCIS ENTRE PARTIE ADMIN ET PUBLIQUE
 
-QUEL TYPE DE CODE FAUT-IL POUR AJOUTER CE BANDEAU NOIR DANS LE NAVIGATEUR ?
-=> COTE FRONT => HTML, CSS, JS
-=> IL FAUT QUE WORDPRESS PUISSE RAJOUTER CODE HTML, CSS ET JS DANS LE CODE DE MA PAGE
+    QUEL TYPE DE CODE FAUT-IL POUR AJOUTER CE BANDEAU NOIR DANS LE NAVIGATEUR ?
+    => COTE FRONT => HTML, CSS, JS
+    => IL FAUT QUE WORDPRESS PUISSE RAJOUTER CODE HTML, CSS ET JS DANS LE CODE DE MA PAGE
 
-ON VA APPELER DES FONCTIONS DE WORDPRESS (COMME FRAMEWORK)
+    ON VA APPELER DES FONCTIONS DE WORDPRESS (COMME FRAMEWORK)
 
-wp_head
-wp_footer
+    wp_head
+    wp_footer
 
-* DOCUMENTATION TECHNIQUE DE WORDPRESS
+    * DOCUMENTATION TECHNIQUE DE WORDPRESS
 
     SITE HISTORIQUE
     https://codex.wordpress.org/
@@ -224,17 +224,17 @@ wp_footer
 
 ## AJOUTER LE MENU POUR NAVIGUER ENTRE LES PAGES
 
-ON AVAIT CONSTRUIT UN MENU POUR NAVIGUER ENTRE LES PAGES
-IL FAUDRAIT AJOUTER LE CODE WP POUR AFFICHER CE MENU
+    ON AVAIT CONSTRUIT UN MENU POUR NAVIGUER ENTRE LES PAGES
+    IL FAUDRAIT AJOUTER LE CODE WP POUR AFFICHER CE MENU
 
-2 ETAPES POUR LES MENUS AVEC UN THEME
-* LE THEME DOIT D'ABORD DECLARER COMBIEN DE ZONES D'AFFICHAGES IL PROPOSE POUR LES MENUS
+    2 ETAPES POUR LES MENUS AVEC UN THEME
+    * LE THEME DOIT D'ABORD DECLARER COMBIEN DE ZONES D'AFFICHAGES IL PROPOSE POUR LES MENUS
 
-=> DANS LE FICHIER functions.php
-=> IL FAUT CREER CE FICHIER EN PLUS DANS LE SOUS-DOSSIER montheme
-=> ATTENTION: LES FRAMEWORKS DONNENT DES CONVENTIONS DE NOMMAGE SUR LES NOMS DE FICHIER
-            IL FAUT ABSOLUMENT RESPECTER CES NOMS DE FICHIER functions.php
-            (AVEC UN u ET UN s...)
+    => DANS LE FICHIER functions.php
+    => IL FAUT CREER CE FICHIER EN PLUS DANS LE SOUS-DOSSIER montheme
+    => ATTENTION: LES FRAMEWORKS DONNENT DES CONVENTIONS DE NOMMAGE SUR LES NOMS DE FICHIER
+                IL FAUT ABSOLUMENT RESPECTER CES NOMS DE FICHIER functions.php
+                (AVEC UN u ET UN s...)
 
 ```php
 <?php
@@ -259,42 +259,42 @@ register_nav_menus( $locations );
 ## AFFICHER LE CONTENU DES PAGES DANS MON THEME
 
 
-IL FAUT UTILISER UNE "BOUCLE" (EN ANGLAIS THE LOOP...)
+    IL FAUT UTILISER UNE "BOUCLE" (EN ANGLAIS THE LOOP...)
 
-https://codex.wordpress.org/fr:La_Boucle_En_Action
+    https://codex.wordpress.org/fr:La_Boucle_En_Action
 
 ```php
 <?php
 
 if (have_posts()) :
-   while (have_posts()) :
-      the_post();
-      the_content();
-   endwhile;
+while (have_posts()) :
+    the_post();
+    the_content();
+endwhile;
 endif;
 
 ?>
 ```
 
-ON UTILISE ENCORE D'AUTRES FONCTIONS DE WORDPRESS...
+    ON UTILISE ENCORE D'AUTRES FONCTIONS DE WORDPRESS...
 
-have_posts
-the_post
-the_title
-the_content
+    have_posts
+    the_post
+    the_title
+    the_content
 
-https://developer.wordpress.org/reference/functions/have_posts/
+    https://developer.wordpress.org/reference/functions/have_posts/
 
-https://developer.wordpress.org/reference/functions/the_post/
+    https://developer.wordpress.org/reference/functions/the_post/
 
-https://developer.wordpress.org/reference/functions/the_title/
+    https://developer.wordpress.org/reference/functions/the_title/
 
-https://developer.wordpress.org/reference/functions/the_content/
+    https://developer.wordpress.org/reference/functions/the_content/
 
 
-SI ON REMET DANS LE CONTEXTE DU CRUD
-=> QUEL SCENARIO ? 
-=> ON EST DANS LE SCENARIO READ
+    SI ON REMET DANS LE CONTEXTE DU CRUD
+    => QUEL SCENARIO ? 
+    => ON EST DANS LE SCENARIO READ
 
 
 ## COMMENT AJOUTER DU CSS, DU JS ET DES IMAGES DANS MON THEME ?
