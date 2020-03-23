@@ -89,23 +89,23 @@ https://zoom.us/j/122959378?pwd=R1hVOU9SUURSeGF6T0tjbEtzRXVmZz09
 
     * EQUIPE A
         MOHAMED
-        JAFOR
+        JAFOR                       (REPOSITORY)
         PIERRE GUILLAUME
 
     * EQUIPE B
-        GUILLAUME
+        GUILLAUME                   (REPOSITORY)
         SADADINE
         ANGE
         ZAKARIA
 
     * EQUIPE C
         FRANK
-        MAXIME
+        MAXIME                      (REPOSITORY)
         MELODIE
         BAPTISTE
 
     * EQUIPE D: LES 4 FANTASTIQUES
-        VIRGINIE
+        VIRGINIE                    (REPOSITORY)
         HUSSEIN
         FAHAD
         CLAUDE
@@ -118,7 +118,7 @@ https://zoom.us/j/122959378?pwd=R1hVOU9SUURSeGF6T0tjbEtzRXVmZz09
         MERVE
 
     * EQUIPE F
-        YVAN
+        YVAN                        (REPOSITORY)
         YACINE
 
     * EQUIPE G
@@ -448,8 +448,16 @@ endif;
     	url = https://votreusernamegit:VOTREMOTDEPASSE@github.com/testlonghai/projet.git
 
 
+    code .git/config
 
 
+
+## EXTENSION POUR GIT A VSCODE
+
+    GITLENS
+
+
+    
 
 
 
