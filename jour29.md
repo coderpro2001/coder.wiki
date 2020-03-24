@@ -447,7 +447,6 @@ endif;
 
     	url = https://votreusernamegit:VOTREMOTDEPASSE@github.com/testlonghai/projet.git
 
-
     code .git/config
 
 
