@@ -33,7 +33,8 @@ https://zoom.us/j/619258395?pwd=Q0Q2UnNHK1hkaFpPVUU0bFBNTUtGZz09
 
     09H30 - 11H00   WORDPRESS
     11H15 - 12H30   COURS PHP / JS => ORIENTE OBJET
-    13H30 - 15H30   PROJET EQUIPE
+    13H30 - 15H00   PROJET EQUIPE
+    15H00 - 15H30   CHECKPOINT AVANCEMENT PROJET
     15H45 - 17H30   INDIVIDUEL
 
 ## CHOIX DES TECHNOLOGIES
@@ -166,6 +167,246 @@ https://zoom.us/j/619258395?pwd=Q0Q2UnNHK1hkaFpPVUU0bFBNTUtGZz09
     AUTOMATTIC, L'ENTREPRISE QUI ENCADRE LE DEVELOPPEMENT DE WORDPRESS
     A LEVE 300 MILLIONS DE DOLLARS FIN 2019
     https://techcrunch.com/2019/09/19/automattic-raises-300-million-at-3-billion-valuation-from-salesforce-ventures/
+
+
+
+## COURS PHP ORIENTE OBJET
+
+EN PROGRAMMATION ORIENTE OBJET, ON CREE DES CLASSES
+ET ON RANGE NOS FONCTIONS DEDANS
+    => VOCABULAIRE: 
+        UNE FONCTION RANGEE DANS UNE CLASSE EST APPELEE UNE METHODE
+
+CREER UN OBJET A PARTIR DE LA CLASSE
+=> VOCABULAIRE: INSTANCIATION
+
+ET ENSUITE ON PASSE PAR L'OBJET POUR APPELER LA METHODE
+
+<?php
+
+// ETAPE1: DECLARATION DE LA CLASSE ET DES METHODES
+class MaClasse
+{
+    // METHODES
+    function afficherTest ()
+    {
+        // C'EST ICI QUE LE DEVELOPPEUR ECRIT SON CODE
+        echo "<h1>TEST</h1>";
+    }
+}
+
+// ETAPE2: INSTANCIATION DE L'OBJET A PARTIR DE LA CLASSE
+// POURQUOI ?
+$objet = new MaClasse;
+
+
+// ETAPE3: APPELER LA METHODE AVEC L'OBJET
+$objet->afficherTest();
+
+
+### PROGRAMMATION PAR CLASSE: PLUS SIMPLE
+
+<?php
+
+// ETAPE1
+class MaClasse2
+{
+    // METHODES STATIC
+    static function afficherTestStatic ()
+    {
+               echo "<h1>TEST STATIC</h1>";
+    }
+}
+
+// ETAPE2
+MaClasse2::afficherTestStatic();
+
+## COMPARAISON AVEC LE MONDE REEL ET LA PROGRAMMATION ORIENTE OBJET
+
+    POURQUOI ON DOIT CREER UN OBJET ?
+
+    COMPARAISON SIMPLE
+    DANS LE MONDE PROFESSIONNEL
+    ON A DES METIERS                        => UNE CLASSE
+        ET CHAQUE METIER A DES COMPETENCES  => DES METHODES
+        ET UN SAVOIR FAIRE SPECIFIQUE AU METIER
+
+    Developpeur
+        ecrireCode
+        faireSite
+        analyserCode
+        ...
+
+    // METIER
+    class Developpeur
+    {
+        // METHODES
+        function ecrireCode ()
+        {
+
+        }
+
+        function faireSite ()
+        {
+            echo "(OUI CA AVANCE...)";
+        }
+
+        function analyserCode ()
+        {
+
+        }
+    }
+
+    // SI UN CLIENT A BESOIN DE CREER UN SITE
+    // IL DOIT PASSER PAR UN DEVELOPPEUR
+    $guillaume = new Developpeur;
+
+    // ET C'EST GUILLAUME QUI REALISE LE TRAVAIL
+    $guillaume->faireSite();
+
+
+    Formateur
+    Menuisier
+        raboter
+        scier
+        poncer
+        ...
+
+    class Menuisier
+    {
+        // METHODES
+        function raboter()
+        {
+
+        }
+        function scier ()
+        {
+
+        }
+        function poncer ()
+        {
+
+        }
+    }   
+
+
+    Tisserand
+    Pizzaiolo
+        fairePate
+        faireTournerPate
+        cuirePizza
+        ...
+    Avocat
+
+
+## APPROCHE PHILOSOPHIQUE DE LA PROGRAMMATION ORIENTE OBJET ;-p
+
+    AVEC LA POO, ON IMAGINE QUE NOTRE PROGRAMME EST ORGANISEE COMME UNE ENTREPRISE
+
+    DANS NOTRE CODE, ON VA AVOIR DES CLASSES (METIERS)
+    ET ON AURA DES OBJETS (EMPLOYES)
+    QUI REALISERONT LE METHODES (TRAVAIL)
+
+    CHAQUE CLASSE EST RESPONSABLE D'UNE PARTIE DE L'APPLICATION
+
+    EN TERME D'ECRITURE DE CODE
+    LA POO AJOUTE AUSSI UNE MEILLEURE LISIBLITE
+
+    PROGRAMMATION FONCTIONNELLE
+    => ON NOMME LES FONCTIONS AVEC DES VERBES
+
+    function afficherSection ($nomSection)
+    {
+        // ...
+    }
+
+    afficherSection("galerie");
+    // EN FRANCAIS => IMPERATIF (DONNER UN ORDRE)
+    // VERBE COMPLEMENT
+    // VERBE        => NOM DE LA FONCTION
+    // COMPLEMENT   => PARAMETRE
+    // (SOUVENT ON PARLE DE PROGRAMMATION IMPERATIVE POUR LE FONCTIONNEL)
+
+    AVEC LA POO
+
+    class Menuisier
+    {
+        // METHODE
+        function scier ($produit)
+        {
+            echo "(JE SCIE $produit...)";
+        }
+    }
+
+    $momo = new Menuisier;
+    $momo->scier("planche en bois");    // PHP VA FAIRE $produit = "planche en bois"
+
+    // EN FRANCAIS: ON FAIT DES PHRASES 
+    // SUJET VERBE COMPLEMENT
+    // OBJET METHODE PARAMETRE
+
+    // => LE CODE DEVIENT PLUS LISIBLE
+    // CAR PLUS PROCHE DU LANGAGE NATUREL
+
+## SI ON REPREND LES ETAPES POUR REALISER UN PROJET
+
+AU DEBUT, LE DEVELOPPEUR RENCONTRE LE CLIENT POUR RECUEILLIR LES BESOINS DU CLIENT
+=> ANALYSE DES BESOINS
+=> VA ABOUTIR AU CAHIER DES CHARGES (CONTRAT...)
+
+
+EXEMPLE:
+    JE VEUX CREER UN SITE 
+    POUR PRESENTER UN JEU QUI EST EN COURS DE REALISATION
+    LE SITE DOIT AFFICHER 
+        UNE PAGE D'ACCUEIL
+        UNE PAGE CONTACT
+        UNE PAGE PRESENTATION
+
+    LE DEVELOPPEUR ET LE CLIENT DISCUTENT EN LANGAGE NATUREL 
+    (SUJET VERBE COMPLEMENT)    
+
+    LE TRAVAIL DU DEVELOPPEUR EST UN TRAVAIL DE TRADUCTION 
+    DU FRANCAIS EN LANGAGE DE PROGRAMMATION
+
+    SI LE DEVELOPPEUR UTILISE UN LANGAGE ORIENTE OBJET
+    => PLUS FACILE POUR CODER
+
+    LE SITE DOIT AFFICHER 
+        UNE PAGE D'ACCUEIL
+        UNE PAGE CONTACT
+        UNE PAGE PRESENTATION
+
+    // EN POO
+    // OBJET METHODE PARAMETRE
+    // TRADUCTION DU FRANCAIS 
+    // SUJET VERBE COMPLEMENT
+    $site->afficherPage("accueil");
+    $site->afficherPage("contact");
+    $site->afficherPage("presentation");
+
+
+    AMBITIONS AVEC LA POO...
+    AVOIR DES OUTILS DE GENERATION AUTOMATIQUE DE CODE A PARTIR DU LANGAGE NATUREL
+    => LANGAGE UML (Unified Modelling Language)...
+
+    ACTUELLEMENT, IL Y A BEAUCOUP DE TRAVAUX EN INTELLIGENCE ARTIFICIELLE
+    => EST-CE QU'IL Y AURA DES OUTILS QUI VONT CODER A PARTIR DU LANGAGE NATUREL ?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
