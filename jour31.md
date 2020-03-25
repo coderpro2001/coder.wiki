@@ -98,6 +98,12 @@ https://zoom.us/j/619258395?pwd=Q0Q2UnNHK1hkaFpPVUU0bFBNTUtGZz09
     PHP         => 80% DES SITES INTERNET
     WORDPRESS   => 36% DES SITES INTERNET
 
+    * EVOLUTION SUR 10 ANS DES PARTS DE MARCHE
+
+    https://w3techs.com/technologies/history_overview/programming_language/ms/y
+
+    https://w3techs.com/technologies/history_overview/content_management/all/y
+
 
 ## TEMPLATES AVEC UN THEME WORDPRESS
 
