@@ -33,3 +33,17 @@ Ce que vous verrez dans ce tuto :
 - Création d'une clé d'API (pour établir une connexion)
 - Enchaînement des requêtes asynchrones (on contacte une ressource, elle renvoie un résultat et on utilise ce résultat pour faire une autre requête)
 - Utilisation d'une librairie d'icônes
+
+Récap des liens API :
+
+Pour récupérer notre adresse IP
+
+- ipify : https://api.ipify.org?format=json
+
+Pour récupérer le nom de la ville qui correspond à l'adresse IP
+
+- ipstack : http://api.ipstack.com/{ADRESSE_IP}?access_key={CLE_API}
+
+Pour récupérer les infos météo de la ville
+
+- openWeatherMap : http://api.openweathermap.org/data/2.5/weather?q={NOM_DE_LA_VILLE}&appid={CLE_API}&lang=fr&units=metric
