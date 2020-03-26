@@ -4,7 +4,7 @@
 
     LIVESHARE
 
-    https://prod.liveshare.vsengsaas.visualstudio.com/join?402ECE1BB6205A1ED2A3ADC77B0FFE99FFE0
+    https://prod.liveshare.vsengsaas.visualstudio.com/join?D990BB7F9FF854A551D7174B4A6CFD7E0F46
 
     ZOOM
 
