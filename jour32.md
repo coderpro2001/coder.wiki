@@ -47,3 +47,17 @@ Pour récupérer le nom de la ville qui correspond à l'adresse IP
 Pour récupérer les infos météo de la ville
 
 - openWeatherMap : http://api.openweathermap.org/data/2.5/weather?q={NOM_DE_LA_VILLE}&appid={CLE_API}&lang=fr&units=metric
+
+### Résolution des problèmes
+
+Ce matin en essayant de contacter les API utilisées dans le tuto, vous avez rencontré des problèmes.
+
+En effet, une API a migré et les résultats qu'elle retourne maintenant ont changé ce qui implique que nous devons en tenir compte et adapter notre code.
+
+Ce cas n'est pas une exception, les conditions d'utilisation, les conditions d'accès peuvent changer avec le temps, impliquant que le code qui les utilise pourrait ne plus fonctionner de la même manière. Il arrive même que certaines API disparaissent purement et simplement.
+
+Il faut être vigilant à ça et être en mesure d'identifier le problème pour le traiter. Ca fera partie de votre travail de développeu.r.se.
+
+En l'occurence ici quel est le problème ?
+
+L'API ipstack (anciennement freegeoip) renvoie un nom de ville qui est mal formaté, par ex `Marseille 01` si on passe l'adresse IP de Marseille.
