@@ -4,9 +4,11 @@
 
     LIVESHARE
 
-
+    https://prod.liveshare.vsengsaas.visualstudio.com/join?A0D3B950D06139A45FA0E72757004ECC3B9A
 
     ZOOM
+
+    https://zoom.us/j/447617357?pwd=Q1FTVDZYZmVtT3VuTm1UalhhLzF6Zz09
 
 ## RESUME DE L'EPISODE PRECEDENT
 
