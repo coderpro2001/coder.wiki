@@ -60,4 +60,28 @@ Il faut être vigilant à ça et être en mesure d'identifier le problème pour 
 
 En l'occurence ici quel est le problème ?
 
-L'API ipstack (anciennement freegeoip) renvoie un nom de ville qui est mal formaté, par ex `Marseille 01` si on passe l'adresse IP de Marseille.
+L'API ipstack (anciennement freegeoip) renvoie un nom de ville qui peut être mal formaté, par ex `Marseille 01` si on passe l'adresse IP de Marseille.
+
+Il va donc falloir prendre en compte ce cas et formater la chaîne pour qu'elle corresponde à ce qu'on attend.
+
+#### Etapes :
+
+1.  on utilise la méthode `split()` de js qui permet de découper une chaîne de caractères en sous-chaînes en fonction d'un séparateur et retourne un `tableau`.
+
+Ici ce qu'on recherche c'est les morceaux de la chaîne séparés par des espaces.
+
+Par ex : `const stringArray = string.split(" ");`
+
+2.  on va chercher le premier élément dans le tableau, celui qui est à l'index `0` et qui contient le nom de la ville
+
+Par ex : `const cityName = stringArray[0];`
+
+3.  on s'assure que le nom de la ville est en minuscule pour limiter les risques d'erreur
+
+Par ex : `const formattedCityName = cityName.toLowerCase();`
+
+En js on a la possibilité de `chaîner` les méthodes, donc on aurait pu écrire le code précédent sur une seule ligne :
+
+Par ex : `const formattedCityName = string.split(" ")[0].toLowerCase();`
+
+On pourrait aussi extraire ce code dans une fonction utilitaire réutilisable
