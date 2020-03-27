@@ -20,5 +20,5 @@ Dans le cadre d'un petit projet d'application météo :
 
 - Finalisation du projet météo
 - Consolidation des connaissances JS
-  - Parcours FreeCodeCamp
+  - Parcours FreeCodeCamp : https://www.freecodecamp.org/learn/
 - Projets groupe ou autre en fonction de vos besoins
