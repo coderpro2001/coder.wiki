@@ -84,7 +84,7 @@ define( 'FS_METHOD', 'direct' );
     * BEAUCOUP D'UTILISATEURS
     * BIEN NOTES
     * MIS A JOUR RECEMMENT
-    
+
 https://www.wpserveur.net/securite-wps/
 
 
@@ -147,29 +147,43 @@ EXEMPLE:    ON VA AJOUTER L'AFFICHAGE DES ARTICLES
 
 https://developer.wordpress.org/themes/basics/the-loop/#multiple-loops
 
+```php
+<?php
 
+// BOUCLE MULTIPLE
+// https://developer.wordpress.org/themes/basics/the-loop/#multiple-loops
 
-<?php 
 // Example argument that defines three posts per page. 
-$args = array( 'posts_per_page' => 3 ); 
+$args = [ 
+   "posts_per_page"     => 3,
+   "category_name"      => "sport",
+]; 
  
+// POO: ON INSTANCIE UN OBJET DEPUIS LA CLASSE WP_Query
 // Variable to call WP_Query. 
 $the_query = new WP_Query( $args ); 
- 
+
+// ON APPELLE DES METHODES AVEC L'OBJET have_posts
 if ( $the_query->have_posts() ) : 
     // Start the Loop 
     while ( $the_query->have_posts() ) : $the_query->the_post(); 
-        the_title(); 
-        the_excerpt(); 
+?>    
+        <article>
+            <?php the_post_thumbnail() ?>
+            <h3><?php the_title() ?></h3>
+            <div><?php the_content() ?></div>
+        </article>
+<?php        
     // End the Loop 
     endwhile; 
 else: 
-// If no posts match this query, output this text. 
+    // If no posts match this query, output this text. 
     _e( 'Sorry, no posts matched your criteria.', 'textdomain' ); 
 endif; 
  
 wp_reset_postdata(); 
 ?>
+```
 
 ## BALISE img ET ATTRIBUT srcset
 
