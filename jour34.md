@@ -160,12 +160,142 @@ wp_reset_postdata();
 ## BALISE img ET ATTRIBUT srcset
 
     WORDPRESS VA CREER PLUSIEURS IMAGES DE DIFFERENTES TAILLES POUR CHAQUE IMAGE UPLOADE
-    
+
     POUR OPTIMISER L'AFFICHAGE DES IMAGES SUIVANT LA TAILLE DES ECRANS
     ON PEUT UTILISER L'ATTRIBUT srcset
     ...
 
 https://www.alsacreations.com/article/lire/1621-responsive-images-srcset.html
+
+
+## PROGRAMMATION PAR CLASSE
+
+```php
+<?php
+
+
+// ETAPE1: DECLARATION DE LA CLASSE ET DES METHODES
+class Enseignant
+{
+    // PROPRIETES DE CLASSE => static
+    // VOCABULAIRE: UNE PROPRIETE EST UNE VARIABLE RANGEE DANS UNE CLASSE
+    static $cours = "PHP";
+    // ...
+
+    // PROGRAMMATION PAR CLASSE => METHODE static
+    static function faireGreve ()
+    {
+        echo "(ON FAIT GREVE)";
+        // SI JE VEUX UTILISER LA PROPRIETE static
+        echo Enseignant::$cours;
+    }
+
+    static function corrigerExamen ()
+    {
+
+    }
+
+    static function expliquer ()
+    {
+
+    }
+}
+
+// ETAPE2: APPEL A LA METHODE STATIC EN PASSANT PAR LA CLASSE
+Enseignant::faireGreve();
+
+
+// ATTENTION DIFFERENCE ENTRE Boucher ET Bucheron ;-p
+// LE Bucheron COUPE LES ARBRES
+// LE Boucher COUPE LA VIANDE
+class Bucheron
+{
+    // PROPRIETES static
+    static $outil = "Hache";
+
+    // METHODES static
+    static function couper ()
+    {
+        // LECTURE DE LA VALEUR DANS LA PROPRIETE
+        echo "(couper avec " . Bucheron::$outil . ")";
+    }
+
+}
+
+
+// SI JE VEUX APPELER LA METHODE couper
+Bucheron::couper();
+
+// ECRIRE UNE VALEUR DANS LA PROPRIETE
+// SI JE VEUX DONNER UNE VALEUR A LA PROPRIETE static
+Bucheron::$outil = "Scie";
+
+// SI JE VEUX APPELER LA METHODE couper
+Bucheron::couper();
+
+
+```
+
+
+## CHARGEMENT AUTOMATIQUE DE CLASSE
+
+POUR LE MOMENT, ENTRE FONCTIONNEL ET ORIENTE OBJET
+=> ON A UN CONTAINER SUPPLEMENTAIRE QUI EST LA CLASSE
+=> PLUS PENIBLE DE CODER EN ORIENTE OBJET
+
+=> ON VA GAGNER SUR UN AUTRE POINT
+=> CHARGEMENT AUTOMATIQUE DE CLASSE
+=> PHP PEUT ALLER CHERCHER LE CODE D'UNE CLASSE AU MOMENT OU PHP EN A BESOIN
+    => SIMPLIFICATION LE CODAGE
+            ON N'A PLUS A GERER LES require_once POUR CHAQUE CLASSE
+
+    => AMELIORER LES PERFORMANCES
+            PHP NE CHARGE QUE LE CODE DES CLASSES DONT IL A BESOIN
+            PHP CHARGE LE CODE JUSTE AU MOMENT OU IL EN A BESOIN
+             
+
+```php
+// ON VA POUVOIR METTRE EN PLACE UN CHARGEMENT AUTOMATIQUE DE CLASSE
+// https://www.php.net/manual/fr/function.spl-autoload-register.php
+// UN PEU COMME LES addEventListener EN JS...
+spl_autoload_register(function($nomClasse){
+    // DEBUG 
+    echo "<h4>(PHP A BESOIN DE CHARGER $nomClasse)</h4>";
+    // ???
+    // SI ON VEUT FAIRE PLAISIR A PHP, IL FAUT CHARGER LE CODE DE LA CLASSE ATTENDUE
+    // ON A ETE MALIN
+    // LE FICHIER A LE MEME NOM QUE LA CLASSE
+    require_once "php/class/$nomClasse.php";
+
+});
+
+
+```
+
+
+AUTRE VERSION PLUS LISIBLE
+
+```php
+<?php
+// ON VA POUVOIR METTRE EN PLACE UN CHARGEMENT AUTOMATIQUE DE CLASSE
+// https://www.php.net/manual/fr/function.spl-autoload-register.php
+// UN PEU COMME LES addEventListener EN JS...
+function chargerCodeClasse ($parametre)
+{
+    // DEBUG 
+    echo "<h4>(PHP A BESOIN DE CHARGER $parametre)</h4>";
+    // ???
+    // SI ON VEUT FAIRE PLAISIR A PHP, IL FAUT CHARGER LE CODE DE LA CLASSE ATTENDUE
+    // ON A ETE MALIN
+    // LE FICHIER A LE MEME NOM QUE LA CLASSE
+    require_once "php/class/$parametre.php";
+
+}
+
+// CE SERA PHP QUI VA APPELER LA FONCTION chargerCodeClasse
+spl_autoload_register("chargerCodeClasse");
+
+```
 
 
 
