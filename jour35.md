@@ -48,7 +48,7 @@ PRINCIPE DE LA POO
 
 
 10h00 - 11H00   JS/AJAX
-11H15 - 12H30   COURS POO
+11H15 - 12H30   JS/AJAX (POO)
 13H30 - 15H00   PROJET EQUIPE
 15H00 - 15H30   POINT AVANCEMENT
 15H45 - 17H00   INDIVIDUEL
@@ -57,7 +57,7 @@ PRINCIPE DE LA POO
 ## JS / AJAX
 
 dom (manipulation)
-fetch
+fetch / ajax
 api
 
 
@@ -90,5 +90,24 @@ DOM
 
 
 
+innerHTML           => CHANGER LE CODE HTML DES BALISES ENFANTS
+getAttribute()      => LIRE LA VALEUR D'UN ATTRIBUT D'UNE BALISE
+setAttribute()      => ECRIRE /MODIFIER LA VALEUR D'UN ATTRIBUT D'UNE BALISE
+
+addEventListener    => INTERACTIVE (PROGRAMMATION EVENEMENTIELLE)
+                            LE CODE D'UNE FONCTION SERA DECLENCHE PAR UNE ACTION DU VISITEUR
 
 
+POUR MODIFIER LES CLASSES SUR UNE BALISE HTML
+classList
+https://developer.mozilla.org/fr/docs/Web/API/Element/classList
+
+## AJAX / FETCH / API
+
+
+Asynchronous
+Javascript
+And
+XML
+
+fetch
