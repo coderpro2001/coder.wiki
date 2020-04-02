@@ -72,6 +72,12 @@ Peut être un processus collaboratif entre le client et vous
 - choix des polices
 - définition d'une ambiance
 
+#### Ressources
+
+- bien fait et complet mais en anglais : https://www.cleveroad.com/blog/step-by-step-tutorial-how-to-create-a-website-mockup-avoiding-common-mistakes-and-pitfalls
+
+- bien fait aussi et en français : https://www.alsacreations.com/tuto/lire/1803-Mettre-en-place-un-design-workflow-efficace-pour-la-conception-de-maquettes-web.html
+
 ### Intégration
 
 - les `media-queries`
