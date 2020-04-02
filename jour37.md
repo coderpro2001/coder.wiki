@@ -80,5 +80,14 @@ Peut être un processus collaboratif entre le client et vous
 
 ### Intégration
 
+L'intégration est la phase de "traduction" de la maquette en code HTML/CSS.
+Pour un.e intégrat.eur.rice, la maquette est essentielle puisqu'elle va être son document de référence
+
+- le `Responsive Web Design` (RWD)
+
+  - un peu d'histoire et les principes de base ici : https://developer.mozilla.org/fr/docs/Apprendre/CSS/CSS_layout/Responsive_Design
+
 - les `media-queries`
-- le `responsive design`
+  - une ressource en français ici : https://www.pierre-giraud.com/html-css-apprendre-coder-cours/introduction-responsive-design/
+  - la doc MDN : https://developer.mozilla.org/fr/docs/Web/CSS/Requ%C3%AAtes_m%C3%A9dia/Utiliser_les_Media_queries
+  - une vidéo (en anglais) courte (7mn) mais efficace : https://www.youtube.com/watch?v=yU7jJ3NbPdA
