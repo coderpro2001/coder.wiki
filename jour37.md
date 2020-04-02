@@ -54,21 +54,23 @@ UX : User Experience
 
 #### les outils
 
-- photoshop (payant ou crack)
-- gimp (gratuit et libre)
-- adobe XD (gratuit, il faut s'enregistrer)
-- figma (propose une version gratuite)
-- balsamiq (version gratuite)
-- marvel (idem balsamiq sur le principe)
-- canva.com
+- photoshop (à installer, payant)
+- gimp (à installer, gratuit et libre)
+- adobe XD (à installer, gratuit, il faut s'enregistrer)
+- figma (en ligne, propose une version gratuite)
+- balsamiq (en ligne, version gratuite)
+- marvel (en ligne, idem balsamiq sur le principe)
+- canva.com (en ligne, gratuit, il faut s'enregistrer)
 - etc...
 
 #### charte graphique
 
-Souvent pour définir une charte graphique on utilise des planches de tendances ou "moodboards"
+Pour définir une charte graphique on utilise des planches de tendances ou "moodboards"
+Peut être un processus collaboratif entre le client et vous
 
 - cohérence des couleurs
 - choix des polices
+- définition d'une ambiance
 
 ### Intégration
 
