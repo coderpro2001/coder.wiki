@@ -26,7 +26,7 @@ https://zoom.us/j/246790300?pwd=MDlRa0F1VlY4RWZmaVJuN0tpNkpsQT09
     11H15 - 12H30  PHP+JS ORIENTE OBJET
     13H30 - 14H30  PROJET EN EQUIPE
     14H30 - 15H30  Vanessa Marcié sur le management par le rire
-    15H45 - 16H15  CHECKPOINT PROJET EQUIPE
+    15H45 - 16H15  CHECKPOINT PROJET EQUIPE (DEV+CLIENT) QUOTIDIEN
     16H15 - 17H30  TEMPS INDIVIDUEL
 
 
@@ -196,4 +196,111 @@ add_shortcode( 'carte', 'carte_func' );
 
 
 
+## INTRODUCTION A LA METHODE AGILE
 
+    MAINTENANT QUE VOUS AVEZ ETE CONFRONTE AUX PROBLEMATIQUES DU TRAVAIL EN EQUIPE ;-p
+
+    IL Y A EU UN MANIFESTE SUR LA METHODE AGILE
+
+    https://agilemanifesto.org/iso/fr/manifesto.html
+
+
+    MANIFESTE: UN GROUPE QUI DECLARE DES VALEURS COMMUNES
+
+
+    Manifeste pour le développement Agile de logiciels
+
+
+    Nous découvrons comment mieux développer des logiciels
+    par la pratique et en aidant les autres à le faire.
+    Ces expériences nous ont amenés à valoriser :
+
+    * 4 VALEURS DU DEVELOPPEMENT "AGILE"
+
+    Les individus et leurs interactions plus que les processus et les outils
+    Des logiciels opérationnels plus qu’une documentation exhaustive
+    La collaboration avec les clients plus que la négociation contractuelle
+    L’adaptation au changement plus que le suivi d’un plan
+
+    Nous reconnaissons la valeur des seconds éléments,
+    mais privilégions les premiers.
+
+    * 12 PRINCIPES AU DEVELOPPEMENT AGILE
+
+    https://agilemanifesto.org/iso/fr/principles.html
+
+    Nous suivons ces principes:
+
+    Notre plus haute priorité est de satisfaire le client
+    en livrant rapidement et régulièrement des fonctionnalités
+    à grande valeur ajoutée.
+
+    Accueillez positivement les changements de besoins,
+    même tard dans le projet. Les processus Agiles
+    exploitent le changement pour donner un avantage
+    compétitif au client.
+
+    Livrez fréquemment un logiciel opérationnel avec des
+    cycles de quelques semaines à quelques mois et une
+    préférence pour les plus courts.
+
+    Les utilisateurs ou leurs représentants et les
+    développeurs doivent travailler ensemble quotidiennement
+    tout au long du projet.
+
+    Réalisez les projets avec des personnes motivées.
+    Fournissez-leur l’environnement et le soutien dont ils
+    ont besoin et faites-leur confiance pour atteindre les
+    objectifs fixés.
+
+    La méthode la plus simple et la plus efficace pour
+    transmettre de l’information à l'équipe de développement
+    et à l’intérieur de celle-ci est le dialogue en face à face.
+
+    Un logiciel opérationnel est la principale mesure d’avancement.
+
+    Les processus Agiles encouragent un rythme de développement
+    soutenable. Ensemble, les commanditaires, les développeurs
+    et les utilisateurs devraient être capables de maintenir
+    indéfiniment un rythme constant.
+
+    Une attention continue à l'excellence technique et
+    à une bonne conception renforce l’Agilité.
+
+    La simplicité – c’est-à-dire l’art de minimiser la
+    quantité de travail inutile – est essentielle.
+
+    Les meilleures architectures, spécifications et
+    conceptions émergent d'équipes autoorganisées.
+
+    À intervalles réguliers, l'équipe réfléchit aux moyens
+    de devenir plus efficace, puis règle et modifie son
+    comportement en conséquence.
+
+
+    * EN PRATIQUE: 
+        COMME LES PRINCIPES RESTENT TRES VAGUES, 
+        BEAUCOUP DE DEV PROCLAMENT TRAVAILLER EN METHODE AGILE
+
+        => IL Y A DES METHODES AGILES PLUS DETAILLEES
+        => SCRUM
+
+    POUR EN SAVOIR PLUS...
+    https://agiliste.fr/introduction-methodes-agiles/
+
+
+## CERTIFICATION OPQUAST
+
+    COURS A APPRENDRE
+    (QUALITE WEB, ACCESSIBILITE, etc...)
+
+    ENTRAINEMENT AUX QCMS...
+    VISER UN SCORE +700
+
+    https://www.opquast.com/certification/scores/  
+
+
+    https://www.opquast.com/certification/deroulement/
+
+
+    (CONSEIL: PASSER LA CERTIFICATION D'ICI 1 A 2 MOIS...)
