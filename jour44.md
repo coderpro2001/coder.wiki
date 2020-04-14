@@ -33,7 +33,7 @@ https://zoom.us/j/91308846667?pwd=OW1HZE5RNldHMmgwYkNYbFVzYVo4QT09
 
     09H30 - 11H     SYNTHESE FORMATION     
     11H15 - 12H30   OPQUAST
-    13H30 - 14H
+    13H30 - 14H     FEEDBACK OPQUAST    
     14H00 - 15H     REUNION PROJET
     15H30 - 15H45   PAUSE
     15H45 - 17H30 
@@ -148,6 +148,98 @@ https://zoom.us/j/91308846667?pwd=OW1HZE5RNldHMmgwYkNYbFVzYVo4QT09
     CMS:                WORDPRESS       DRUPAL, JOOMLA, ...
     FRAMEWORK BACK:     LARAVEL         SYMFONY, LAMINAS (ZEND FRAMEWORK), ...
     FRAMEWORK FRONT:    VUEJS           REACTJS, ANGULAR, ...
+
+
+
+## OPQUAST: EPISODE 1
+
+    PREMIERES IMPRESSIONS ?
+
+    * termes techniques => glossaire
+    * temps typique pour préparer l'examen: environ 20H...
+    * première session 65 min... trop court ? trop long ? ok ?
+
+    COMBIEN D'HEURES PAR SEMAINE, ON REPARTIT SUR OPQUAST ?
+    * 5H
+
+    35H DE FORMATION PAR SEMAINE
+    => COMMENT REPARTIR LE TEMPS SUR CHAQUE PARTIE ?
+    * OPQUAST 5H PAR SEMAINE (1H PAR JOUR ?)
+        => 20H => 4 SEMAINES MINIMUM AVANT DE PASSER L'EXAMEN...
+        => PEUT-ETRE RAJOUTER DES HEURES ... 40H ?
+        => OBJECTIF: PLUS DES 2/3 DE REPONSES CORRECTES...
+
+        ASTUCE: PRENDRE EN COMPTE LE POINT DE VUE DU VISITEUR DU SITE
+                => CHOISIR CE QUI EST LE MIEUX POUR LE VISITEUR
+
+
+## PROJET : SOPHIE M.
+
+    PODOLOGUE
+
+    * site pour patients et autres professionnels
+    * horaires
+    * infos pratiques
+    * video youtube
+    * textes rédigés (+10 pages)
+    * local
+    * 2 sites confrères inspirants
+    * couleurs
+    * police ?
+    * aspect legal du métier (pas de réseau social...)
+    * prise de rdv ? optionnel, plateforme trop chère pour le moment
+    * pas de blog
+    * référencement naturel
+    * public visé: local, plutôt agée, enfants, sportifs
+    * français
+    * accessibilité 
+    * ergonomie, simple
+    * clair simple précis
+    * pas de gestion de l'inventaire
+    * raison rdv => temps de soin différent
+
+
+    EXERCICE PROJET:
+    PREPARER LES PROCHAINES ETAPES
+    * CHOIX TECHNIQUES
+    * PAGES
+    * TEMPLATES
+    * ...
+
+    EXERCICES CODE:
+    * FONCTIONS ? EN PHP ET EN JS ?
+
+    * PROJET EN EQUIPE:
+    * CODE A AVANCER ?
+
+    OPQUAST:
+    * LIRE LA DOC
+    * CONTINUER A SE FORMER...
+
+    WORDPRESS
+    * REALISER UN PROJET AVEC WORDPRESS ?
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
