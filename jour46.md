@@ -8,6 +8,6 @@ https://zoom.us/j/92346309911?pwd=a1VuNXlZTVZvZGVtSWNyT1FLMnNtUT09
 
 LIVESHARE
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?37D0CFA2FA62B13582289815A86F8A0ECF68
+https://prod.liveshare.vsengsaas.visualstudio.com/join?DFCF23705D1771B162EADA8A9309219FE80E
 
 ## PROGRAMME DE LA JOURNEE
