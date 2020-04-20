@@ -61,3 +61,236 @@ https://prod.liveshare.vsengsaas.visualstudio.com/join?757900C5244A5D32467ECD166
     PROJET EQUIPE CLIENT: 10H PAR SEMAINE
 
     => 24H DE PLANNIFIE SUR UNE SEMAINE
+
+
+### CODE
+
+    * BASES DE PHP JS
+    * DOCUMENTATION PHP
+
+    RESUME:
+    METIER DE DEVELOPPEUR 
+    => ECRIRE DU CODE
+    => ENVIRON 100.000 LIGNES DE CODE / AN POUR UN DEVELOPPEUR
+
+    => PROBLEMATIQUE D'ORGANISATION DU CODE
+    => ON ECRIT DU CODE DANS DES FICHIERS
+
+    * TECHNIQUE 1:
+
+    => ON VA DEVOIR S'ORGANISER EN DOSSIERS ET EN FICHIERS POUR REPARTIR LE CODE
+    => FRAMEWORK NECESSAIRE POUR ORGANISER LE CODE D'UNE EQUIPE
+            UN DEVELOPPEUR JUNIOR VA INTEGRER UNE EQUIPE QUI VA S'APPUYER SUR UN FRAMEWORK
+            => VOUS ALLEZ TOMBER SUR PLEIN DE CODE DEJA DISPONIBLE
+            => LIRE ET COMPRENDRE ET ADAPTER
+    => SITES INTERNET ON UTILISE L'ORGANISATION MVC (DESIGN PATTERN...)
+            Model
+            Vue
+            Controller
+
+    COTE FRONT:
+        HTML    => Model        => CONTENU
+        CSS     => Vue          => APPARENCE VISUELLE
+        JS      => Controller   => INTERACTION/ANIMATION
+
+    COTE BACK:
+        PHP     => Model + Vue + Controller
+        SQL     => MODEL        
+
+
+    * TECHNIQUE 2:
+
+    FRONT JS
+    BACK PHP
+
+    PROGRAMMATION FONCTIONNELLE
+    => ETAPE1: ON DECLARE DES FONCTIONS 
+        ET ON RANGE SON CODE DANS DES FONCTIONS
+    => ETAPE2: ON ACTIVE LE CODE EN APPELANT LA FONCTION
+
+
+```php
+<?php
+
+// ETAPE1: DECLARER UNE FONCTION
+function attackCorona ()
+{
+    // JE RANGE MON CODE ICI
+}
+
+
+// ETAPE2: APPELER LA FONCTION
+attackCorona();
+
+```
+
+```js
+
+// ETAPE1: DECLARER UNE FONCTION
+function attackCorona ()
+{
+
+}
+
+// ETAPE2: APPELER LA FONCTION
+attackCorona();
+
+```
+
+### PROGRAMMATION FONCTIONNELLE ET PARAMETRES ET VALEUR DE RETOUR
+
+    POUR ALLER PLUS LOIN DANS LA PROGRAMMATION FONCTIONNELLE
+    => ON PEUT VOIR UNE FONCTION COMME UNE BOITE AVEC DES ENTREES ET UNE SORTIE
+
+    VARIABLES ET VALEURS
+    CONDITIONS  if
+    BOUCLES     foreach for while
+
+
+```php
+<?php
+
+// ETAPE1: DECLARER UNE FONCTION
+function attackCorona ($entree1, $entree2, $entree3)
+{
+    // JE RANGE MON CODE ICI
+    $sortie = "valeur par défaut";
+
+    // JE RAJOUTE LE CODE QUI VA MANIPULER LES ENTREES ET PRODUIRE LA SORTIE
+    // ...
+
+    return $sortie;
+}
+
+
+// ETAPE2: APPELER LA FONCTION
+$resultat = attackCorona("valeur1", "valeur2", "valeur3");  
+                // PHP FAIT $entree1 = "valeur1" 
+                //      ET  $entree2 = "valeur2" 
+                //      ET  $entree3 = "valeur3"
+
+
+function trouverPlusPetit ($nombre1, $nombre2)
+{
+    // LE CODE MANQUANT ?
+    $plusPetitNombre = $nombre1;    // ON PREND $nombre1 AU HASARD
+    // IL FAUT GERER LE CAS OU C'EST $nombre2 LE PLUS PETIT...
+    // if ($nombre2 - $nombre1 < 0)
+    // if ($nombre1 - $nombre2 > 0)
+    // CONDITION...
+    if ($nombre2 < $nombre1)
+    {
+        $plusPetitNombre = $nombre2;
+    }
+    // ON VEUT QUE LA FONCTION RENVOIE LE PLUS NOMBRE ENTRE LES 2
+    return $plusPetitNombre;
+}
+
+```
+
+
+    VIE REELLE DU DEVELOPPEUR:
+        LIRE ET COMPRENDRE DU CODE TROUVE (SUR INTERNET OU FOURNI PAR UN GENTIL FORMATEUR ;-p)
+        ADAPTER CE CODE POUR REPONDRE AUX BESOINS DE VOTRE PROJET...
+
+
+### PARAMETRES PAR DEFAUT D'UNE FONCTION
+
+
+    ATTENTION: LES PARAMETRES QUI ONT UNE VALEUR PAR DEFAUT (OPTIONNELS) 
+                    SONT A LA FIN DE LA LISTE
+                    APRES LES PARAMETRES SANS VALEURS PAR DEFAUT (OBLIGATOIRES)
+
+    EXEMPLE: LE TAUX DE TVA
+
+```php
+<?php
+
+// COMME LA PLUPART DU TEMPS LE TAUX EST A 20% ON PEUT DONNER CETTE VALEUR PAR DEFAUT AU PARAMETRE
+function calculerPrixTTC ($prixHT, $tauxTVA=20)
+{
+    // EXERCICE
+    // ECRIRE LE CODE QUI MANQUE...
+}
+
+// SI JE VEUX CALCULER UN PRIX TTC AVEC UN TAUX DE TVA DE 20%
+// => JE N'AI PAS BESOIN DE PRECISER CETTE VALEUR 
+$prixOrdinateur = calculerPrixTTC(1000);
+                        // PHP FAIT $prixHT = 1000
+                        //      ET $tauxTVA = 20 (VALEUR PAR DEFAUT DU PARAMETRE...)
+
+
+$prixMasque = calculerPrixTTC(2, 5);
+                        // PHP FAIT $prixHT = 2
+                        //      ET  $tauxTVA = 5 (ON PREND LA VALEUR FOURNI A L'APPEL ET PAS LA VALEUR PAR DEFAUT) 
+
+```
+
+
+### PHP ET DOCUMENTATION SUR LES FONCTIONS
+
+    CE QUI FAIT LA RICHESSE DE PHP 
+    => IL Y A DES MILLIERS DE FONCTIONS DEJA DISPONIBLES
+
+    https://www.php.net/manual/fr/langref.php
+
+
+    SI JE VEUX UTILISER LA FONCTION min DE PHP
+    https://www.php.net/manual/fr/function.min
+
+
+    SI ON VEUT GENERER AUTOMATIQUEMENT DES DOCUMENTATIONS TECHNIQUES
+    A PARTIR DU CODE 
+    => PHPDOCUMENTOR
+    https://www.phpdoc.org/
+
+    => ANNOTATIONS A RAJOUTER EN COMMENTAIRE DES FONCTIONS
+    =>  EXTRAIT ET VA SERVIR DE DOCUMENTATION
+
+    /**
+     * 
+     */
+
+
+    => INTERESSANT POUR LE DOSSIER PROJET POUR LA CERTIF...
+
+    POUR JS AUSSI, IL Y A DES OUTILS DE DOCUMENTATION...
+
+
+## PROGRAMMATION ORIENTE OBJET (POO)
+
+    LA PROGRAMMATION FONCTIONNELLE EST SUFFISANTE POUR DES PROJETS EN 10.000 DE LIGNES DE CODE
+    MAIS INSUFFISANTE POUR DES VOLUMES DE CODE > 100.000 DE LIGNES DE CODE
+
+    OUTIL SUPPLEMENTAIRE POUR GERER DES ENORMES VOLUMES DE CODE > 100.000
+
+    => PROGRAMMATION ORIENTE OBJET
+    => POPULAIRE ET STANDARD DEPUIS LES ANNEES 90
+
+    LE PRINCIPE DE BASE DE LA POO
+    => ON RANGE NOS FONCTIONS DANS DES CLASSES 
+    => ON LES APPELLE MAINTENANT DES METHODES
+
+```php
+<?php
+
+class Comptabilite
+{
+    // METHODE: UNE FONCTION RANGEE DANS UNE CLASSE
+    function calculerPrixTTC ($prixHT, $tauxTVA=20)
+    {
+
+        return $prixTTC;
+    }
+
+    // METHODES SUPPLEMENTAIRES
+    // ...
+}
+
+
+
+
+
+
+
+
