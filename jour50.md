@@ -119,4 +119,12 @@ https://zoom.us/j/97827935923?pwd=TTgrZXU3TzZXNTJPK0doV09uN3llUT09
     LA PROGRAMMATION ORIENTE OBJET EST BIEN ADAPTE AU TRAVAIL EN EQUIPE
     => NORMALEMENT ON AURA UN FICHIER PAR CLASSE
     EXEMPLE: LA CLASSE MaClasse SERA DANS LE FICHIER MaClasse.php
+
+
+## JS: localStorage ET sessionStorage
+
+    PERMET DE STOCKER DANS LE NAVIGATEUR DES INFOS A TRAVERS LES PAGES DU SITE...
+
+    https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API
+
     
