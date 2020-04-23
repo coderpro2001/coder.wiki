@@ -194,9 +194,38 @@ https://zoom.us/j/97934873211?pwd=NXkzNXpBWXNVL1ZTUjN6V0tWL2ttQT09
                     (SANS PASSER PAR UN DEVELOPPEUR...)
 
 
+## QUESTIONS
+
+###    CSS BOX SIZING
+
+    => CALCUL DES LARGEURS (width)
+
+https://developer.mozilla.org/fr/docs/Web/CSS/box-sizing
+
+###    FLEX WRAP
+
+    => POUR REPARTIR LES ELEMENTS FLEX SUR PLUSIEURS LIGNES
+
+https://developer.mozilla.org/fr/docs/Web/CSS/CSS_Flexible_Box_Layout/Ma%C3%AEtriser_passage_%C3%A0_la_ligne_des_%C3%A9l%C3%A9ments_flexibles
 
 
+###    PLUTOT FRONT (JS) OU PLUTOT BACK (PHP) ?
 
+    SI LE REFERENCEMENT EST IMPORTANT
+    => LE CONTENU DEVRAIT PLUTOT ETRE CREE COTE BACK (DIRECTEMENT EN HTML)
+    => GOOGLE A DU MAL A COMPRENDRE JS...
 
+    SUR LES PARTIES ADMIN (NON REFERENCEES CAR PROTEGEES PAR UN LOGIN)
+    => PAS DE CONTRAINTES DE REFERENCEMENT
+    => ON PEUT SE LACHER COTE JS ;-p
 
+    * DIFFERENCE ENTRE TELECHARGEMENT ET STREAMING ?
+    SANS AJAX => TELECHARGEMENT DE TOUTE LA PAGE WEB
+    AVEC AJAX => STREAMING DE CONTENU DANS VOTRE PAGE WEB
+
+    CLIENT SIDE RENDERING OR SERVER SIDE RENDERING
+    CSR / SSR
+    CONTENU CREE COTE CLIENT OU COTE SERVER
+
+https://openclassrooms.com/fr/courses/5922626-optimisez-le-referencement-de-votre-site-seo-en-ameliorant-ses-performances-techniques/6055261-decidez-entre-client-side-et-server-side-rendering
 
