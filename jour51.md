@@ -196,6 +196,15 @@ https://zoom.us/j/97934873211?pwd=NXkzNXpBWXNVL1ZTUjN6V0tWL2ttQT09
 
 ## QUESTIONS
 
+
+###    DROPDOWN MENUS
+
+    => MENUS DEROULANTS
+
+https://www.w3schools.com/howto/howto_css_dropdown_navbar.asp
+
+https://freefrontend.com/css-dropdown-menus/
+
 ###    CSS BOX SIZING
 
     => CALCUL DES LARGEURS (width)
