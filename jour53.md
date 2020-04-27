@@ -243,6 +243,7 @@ https://fr.vuejs.org/v2/guide/instance.html#Diagramme-du-cycle-de-vie
         claude
         zakaria
         guillaume
+        sadadine        
 
     * FERME 
         ECOMMERCE ****
@@ -273,7 +274,6 @@ https://fr.vuejs.org/v2/guide/instance.html#Diagramme-du-cycle-de-vie
         jafor
         ange
         maxime
-        sadadine        
 
 
 
