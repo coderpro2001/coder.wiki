@@ -2,11 +2,11 @@
 
 ## LIENS
 
-LIVESHARE
+    LIVESHARE
 
 https://prod.liveshare.vsengsaas.visualstudio.com/join?FAA2524F72B435320BDD4BA2B2E742C3AD30
 
-ZOOM
+    ZOOM
 
 https://us02web.zoom.us/j/89008131724?pwd=K2hDcXBDMlpEQ3FxaVJ3RzR4RmVmdz09
 
@@ -26,17 +26,17 @@ https://us02web.zoom.us/j/89008131724?pwd=K2hDcXBDMlpEQ3FxaVJ3RzR4RmVmdz09
 
     09H30 - 11H00 VUEJS
     11H00 - 11H15 PAUSE
-    11H15 - 12H30 
+    11H15 - 12H30 VUEJS
     12H30 - 13H30 DEJEUNER
-    13H30 - 14H00 
+    13H30 - 14H00 VUEJS
     14H00 - 15H00 RDV PROJET CLIENT
     15H30 - 15H45 GOUTER
-    15H45 - 17H30 
+    15H45 - 17H30 DEBRIEF ET AUTONOMIE
 
-CSS             MEDIA QUERIES, GRID
-BOOTSTRAP       FRAMEWORK FRONT
-VUEJS           FRAMEWORK FRONT
-CMS DE ZERO     LEVEL4 => INSCRIPTION, LOGIN
+    CSS             MEDIA QUERIES, GRID
+    BOOTSTRAP       FRAMEWORK FRONT
+    VUEJS           FRAMEWORK FRONT
+    CMS DE ZERO     LEVEL4 => INSCRIPTION, LOGIN
 
 
 ## MAQUETTAGE
@@ -139,10 +139,130 @@ https://fr.vuejs.org/v2/guide/instance.html#Diagramme-du-cycle-de-vie
     => DANS LES WEBAPPS (TRES A LA MODE...)
     => ON PEUT SE LACHER AVEC VUEJS ;-p
 
+## PROJET CLIENT
+
+    AUDREY ET ELODIE (DESIGN ET FABRICATION, COUTURIERES...)
+    AU PAYS D'ANGE
+    2 MAMANS
+    ARTICLES ZERO DECHETS
+    FEMMES ET BEBE, MAISON, MASQUES
+    ENTREPRISE FEMININE
+    MOTIVATION: PRODUITS SAINS, ECONOMIQUE, ECOLOGIQUE, ...
+    Création 100% made in france, fait main, etc...
+
+    MATIERE PREMIERE VEGETALE, BIO
+    SOUS-TRAITANCE DE LA PRODUCTION 
+        PAR DES PERSONNES EN SITUATION DE HANDICAP VERS GAP 
+        (COUCHES...)
+    FACEBOOK (300 => +500 FOLLOWERS EN QUELQUES SEMAINES...)
+        groupes facebooks déjà qualifiées
+    INSTAGRAM
+    SNAPCHAT
+    pinterest
+    EXPEDITIONS MARSEILLE ET EN DEHORS 
+    PAS DE BOUTIQUE POUR LE MOMENT
+    DEPOT VENTE (CASINO, PHARMACIE, etc...) via PAGES FACEBOOKS
+    EN COURS... REUNION "TUPPERWARE" CONSEILLERES PUERICULTURES...
+    DEP 13, 30 et 84 
+    => BESOIN DE PASSAGE DE COMMANDE APRES REUNION
+    BESOIN DE PAIEMENT EN LIGNE (PAYPAL...)
+    DEJA SUR FACEBOOK (MAIS PERTE DE CLIENT...)
+    suivi panier moyen
+    livraison 
+    ptt, colissimo, mondial relay ?
+    rgpd à vérifier
+    nom de domaine
+        aupaysdange.com
+    ouvertes aux propositions des apprenants
+    dejà une boutique sur wix
+    paiement avec paypal et cb
+    marchés créateurs et en plein air, festivals, etc...
+    déplacements sur la france... (marché national)
+    20 - 25 produits
+    3 catégories (maternité bébé, femme, maison)
+        en plus: promotion ? pour écouler fin de stock
+    charte graphique (logo ok)
+    contenu descriptif
+    photos
+    police caractères (déjà print...)
+    couleurs déjà choisies (pastel...écailles gris bleu rose...)
+    cartes visites déjà dans cette charte
+    page d'accueil (proposition dans doc...)
+    benchmark: site d'inspiration
+    choix couleurs et motifs pour chaque article...
+    panier composé d'articles avec différents modèles...
+    pages:
+    * qui sommes nous
+    * devenez partenaire
+    * contactez-nous
+    * partenaires: les chrysalides, etc...
+    * conseils utilisation
+    * CGV, CGU, mentions légales
+    * 
+
+    * 2500 euros en jetables
+    * 1200 euros en couches lavables
+
+    * persona client déjà qualifié
+    * formation à prévoir... pour utiliser le site
+    * changer les photos et références par année
+    * faire simple au possible
+    * peu d'évolution à prévoir sur le site en dehors des produits
 
 
+### DEBRIEF
+
+    https://trends.builtwith.com/shop
 
 
+    https://themes.woocommerce.com/storefront/
+
+
+    https://techcrunch.com/2015/05/19/automattic-buys-woocommerce-the-popular-plugin-for-turning-wordpress-into-a-store/
+
+
+    https://www.ecommerce-nation.fr/
+
+
+    https://www.ecommerce-nation.fr/top-cms-ecommerce/
+
+
+## SYNTHESE PROJETS
+
+    * PODOLOGUE
+        CONTACT/RESERVATION ***
+        baptiste
+        frank
+        yacine
+        melodie
+    * POLAR
+        BLOG ***
+        claude
+        zakaria
+        guillaume
+    * FERME 
+        ECOMMERCE ****
+        hussein
+        virgine
+        yvan
+        fahad
+    * ASSOCIATION APPRENDRE
+        SITE VITRINE / CONTACT ***
+        neslihan
+        ismael Al
+        ismael Ay
+        merve
+    * LOCATION BATEAU
+        RESERVATION ****
+        mohamed
+        pierre guillaume
+        isabelle
+    * BOUTIQUE BEBE
+        ECOMMERCE ****
+        jafor
+        ange
+        maxime
+        sadadine        
 
 
 
