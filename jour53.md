@@ -243,7 +243,7 @@ https://fr.vuejs.org/v2/guide/instance.html#Diagramme-du-cycle-de-vie
     * FERME 
         ECOMMERCE ****
         hussein
-        virgine
+        virginie
         yvan
         fahad
     * ASSOCIATION APPRENDRE
