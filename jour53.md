@@ -241,7 +241,6 @@ https://fr.vuejs.org/v2/guide/instance.html#Diagramme-du-cycle-de-vie
         BLOG ***
         ----------
         claude
-        zakaria
         guillaume
         sadadine        
 
@@ -274,6 +273,7 @@ https://fr.vuejs.org/v2/guide/instance.html#Diagramme-du-cycle-de-vie
         jafor
         ange
         maxime
+        zakaria
 
 
 
