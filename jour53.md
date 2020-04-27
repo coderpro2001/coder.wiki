@@ -231,34 +231,45 @@ https://fr.vuejs.org/v2/guide/instance.html#Diagramme-du-cycle-de-vie
 
     * PODOLOGUE
         CONTACT/RESERVATION ***
+        ----------
         baptiste
         frank
         yacine
         melodie
+
     * POLAR
         BLOG ***
+        ----------
         claude
         zakaria
         guillaume
+
     * FERME 
         ECOMMERCE ****
+        ----------
         hussein
         virginie
         yvan
         fahad
+
     * ASSOCIATION APPRENDRE
         SITE VITRINE / CONTACT ***
+        ----------
         neslihan
         ismael Al
         ismael Ay
         merve
+
     * LOCATION BATEAU
         RESERVATION ****
+        ----------
         mohamed
         pierre guillaume
         isabelle
+
     * BOUTIQUE BEBE
         ECOMMERCE ****
+        ----------
         jafor
         ange
         maxime
