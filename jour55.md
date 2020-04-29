@@ -41,6 +41,7 @@ define( 'FS_METHOD', 'direct' );
 ## EQUIPE PROJETS
 
     * PODOLOGUE
+        https://???.coderpro.fr
         CONTACT/RESERVATION ***
         ----------
         baptiste
@@ -49,6 +50,7 @@ define( 'FS_METHOD', 'direct' );
         melodie
 
     * POLAR
+        https://???.coderpro.fr
         BLOG ***
         ----------
         guillaume
@@ -57,6 +59,7 @@ define( 'FS_METHOD', 'direct' );
         (GERARD EN GUEST STAR...)        
 
     * FERME 
+        https://ferme.coderpro.fr
         ECOMMERCE ****
         ----------
         hussein
@@ -65,6 +68,7 @@ define( 'FS_METHOD', 'direct' );
         sadadine
 
     * ASSOCIATION APPRENDRE
+        https://???.coderpro.fr
         SITE VITRINE / CONTACT ***
         ----------
         neslihan
@@ -73,6 +77,7 @@ define( 'FS_METHOD', 'direct' );
         merve
 
     * LOCATION BATEAU
+        https://seaboat.coderpro.fr
         RESERVATION ****
         ----------
         pierre guillaume
@@ -81,6 +86,7 @@ define( 'FS_METHOD', 'direct' );
         claude
 
     * BOUTIQUE BEBE
+        https://???.coderpro.fr
         ECOMMERCE ****
         ----------
         jafor
