@@ -196,6 +196,20 @@ https://us02web.zoom.us/j/82099418598?pwd=cENySXEyNnYyc0ZOS0haOXpob3dmQT09
 
     En présentiel, la personne qui parle se tient debout...
     Mais en visioconférence, ça perd de son intérêt d'être debout tout seul dans son bureau ;-p
-    
+
     https://www.axance.fr/2019/01/29/le-daily-stand-up-meeting/
 
+
+## RSS Really Simple Syndication
+
+
+    PAGE EN XML (VARIANTE DE HTML, AVEC DES BALISES...) 
+    centrée sur le contenu d'un site
+    (sans css, header, footer, sidebar, etc...)
+
+    => PRATIQUE POUR RECUPERER LE CONTENU D'UN SITE 
+    
+    => Flux RSS
+    => AVOIR LA LISTE DES DERNIERS ARTICLES PUBLIES SUR UN SITE D'ACTUALITES
+
+    MOINS POPULAIRE MAINTENANT AVEC LA MISE EN AVANT DES API JSON...
