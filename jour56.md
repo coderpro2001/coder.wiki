@@ -129,7 +129,9 @@ https://us02web.zoom.us/j/82099418598?pwd=cENySXEyNnYyc0ZOS0haOXpob3dmQT09
 ## EQUIPE PROJETS
 
     * PODOLOGUE
-        https://???.coderpro.fr
+        + site créé
+        https://podologue.coderpro.fr
+        https://podologue.coderpro.fr/wp-admin/
         CONTACT/RESERVATION ***
         ----------
         baptiste

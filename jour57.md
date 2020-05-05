@@ -16,14 +16,82 @@ https://us02web.zoom.us/j/83214921394?pwd=OWtGSFd6cEtDeFFnMFI1NUJmNUpsZz09
 
 ## PLANNING DU JOUR
 
-    09H30 - 11H00 POO 
+    09H30 - 11H00 POO
     11H00 - 11H15 PAUSE CAFE
-    11H15 - 12H00 POO / CREER UN MINI FRAMEWORK POO POUR UN CMS...
+    11H15 - 12H00 POO
     12H30 - 13H30 PAUSE DEJEUNER
     13H30 - 15H00 PROJET CLIENT
     15H00 - 15H30 (B)DSM DAILY STANDUP MEETING ;-p
     15H30 - 15H45 PAUSE GOUTER
     15H45 - 17H30 INDIVIDUEL
+
+
+## EQUIPE PROJETS
+
+    * PODOLOGUE
+        + site créé
+        https://podologue.coderpro.fr
+        https://podologue.coderpro.fr/wp-admin/
+        CONTACT/RESERVATION ***
+        ----------
+        baptiste
+        frank
+        yacine
+        melodie
+
+    * POLAR
+        + site créé
+        https://sangpoursang-polar.coderpro.fr
+        https://sangpoursang-polar.coderpro.fr/wp-admin/
+        BLOG ***
+        ----------
+        guillaume
+        zakaria
+        mohamed
+
+    * FERME
+        + site créé
+        https://ferme.coderpro.fr
+        https://ferme.coderpro.fr/wp-admin/
+        ECOMMERCE ****
+        ----------
+        hussein
+        virginie
+        yvan
+        sadadine
+
+    * ASSOCIATION APPRENDRE
+        + site créé
+        https://apprendre.coderpro.fr
+        https://apprendre.coderpro.fr/wp-admin/
+        SITE VITRINE / CONTACT ***
+        ----------
+        neslihan
+        ismael Al
+        ismael Ay
+        merve
+
+    * LOCATION SEABOAT
+        + site créé
+        https://seaboat.coderpro.fr
+        https://seaboat.coderpro.fr/wp-admin/
+        RESERVATION ****
+        ----------
+        pierre guillaume
+        isabelle
+        fahad
+        claude
+
+    * BOUTIQUE AU PAYS D'ANGE
+        + site créé
+        https://aupaysdange.coderpro.fr
+        https://aupaysdange.coderpro.fr/wp-admin/
+        ECOMMERCE ****
+        ----------
+        jafor
+        ange
+        maxime
+
 
 ## POO ET METHODES MAGIQUES
 
