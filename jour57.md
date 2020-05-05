@@ -140,6 +140,140 @@ echo $user2->login; // julie
 
 
 
+## VISIBILITE: public, protected et private
+
+    https://www.php.net/manual/fr/language.oop5.visibility.php
 
 
+```php
 
+<?php
+
+class User
+{
+    // propriétés
+    public $login       = "";
+    public $motdepasse  = "";
+
+    // méthodes
+}
+
+
+// SI UNE PROPRIETE EST public, 
+// ALORS JE PEUX LIRE ET ECRIRE 
+// DANS CETTE PROPRIETE EN DEHORS DES METHODES DE LA CLASSE
+
+$user1 = new User;
+// ICI ON EST A L'EXTERIEUR DES METHODES DE LA CLASSE User
+// ON PEUT LIRE ET ECRIRE LES VALEURS DES PROPRIETES public
+$user1->login = "paul";     // ECRITURE: JE STOCKE UNE VALEUR DANS LA PROPRIETE
+
+echo $user1->login;         // LECTURE: JE PEUX ACCEDER A LA VALEUR DANS LA PROPRIETE
+
+```
+
+## METHODES GETTERS ET SETTERS
+
+    LES ARCHITECTES LOGICIELS RECOMMENDENT DE NE JAMAIS CREER DE PROPRIETES public
+    => MAIS ALORS COMMENT ON FAIT SI ON VEUT LIRE/ECRIRE DANS SES PROPRIETES DE L'EXTERIEUR ???
+    => COMME LES PROPRIETES NE SONT PAS public
+    => BLOQUE L'ACCES DIRECT AUX PROPRIETES protected OU private
+    ON VA OBLIGER LES DEV EXTERNES A PASSER PAR DES METHODES POUR ACCEDER A CES PROPRIETES
+
+    MOTIVATION DES ARCHITECTES LOGICIEL:
+    CETTE SOLUTION PERMET DE RAJOUTER DU CODE DE SECURITE DANS LES METHODES GETTERS ET SETTERS
+
+    MALHEUREUSEMENT: 
+    DANS LA REALITE, DANS 99% DES CAS, 
+    LES DEVS NE RAJOUTENT JAMAIS DE CODE DE SECURITE DANS LES GETTERS ET LES SETTERS
+
+    ON ABOUTIT A UNE SITUATION ABERRANTE :-/
+
+    DANS LES AUTRES LANGAGES AVEC COMPILATION (C++, JAVA, OBJECTIVE-C, etc...)
+    => LE COMPILATEUR SAIT QUE CA NE SERT A RIEN ET MEME CELA NUIT AUX PERFORMANCES DU PROGRAMME
+    => LE COMPILATEUR VA DEFAIRE CE CODE ET REPASSER EN VISIBILITE public ?!
+
+
+    DANS LE MONDE PHP, UN FRAMEWORKS COMME Symfony 
+    ESSAIE DE SUIVRE AU MAXIMUM LES RECOMMENDATIONS DES ARCHITECTES LOGICIELS
+    => DANS LE CODE DE Symfony 
+        VOUS ALLEZ DEVOIR CREER DES CLASSES AVEC DES PROPRIETES protected OU private
+        ET DES METHODES GETTERS ET SETTERS
+
+    AVEC Laravel, ON SE PREND MOINS LE CHOUX ;-p
+    => PLUS ORIENTE PRATIQUE POUR LE DEV
+
+    NOTE: DANS LES OUTILS POUR DEVELOPPEURS... 
+    ON A DES GENERATEURS DE GETTERS ET SETTERS
+    IL SUFFIT POUR LE DEV DE CREER LA PROPRIETE ET L'OUTIL AJOUTE LES METHODES GETTERS ET SETTERS
+
+
+```php
+
+<?php
+
+class User
+{
+    // propriété => protected OU private
+    protected $login        = "valeur par défaut";
+    protected $motdepasse   = "password par défaut";
+
+    // méthodes GETTER et SETTER
+    // GETTER => LECTURE
+    public function getLogin ()
+    {
+        // Y'A PAS DE SECURITE EN PLUS :-/
+        return $this->login;
+    }
+
+    // SETTER => ECRITURE
+    public function setLogin ($param)
+    {
+        // Y'A PAS DE SECURITE EN PLUS :-/
+        $this->login = $param;
+    }
+
+    public function getMotdepasse ()
+    {
+        // IL FAUDRAIT AJOUTER DE LA SECURITE
+        // EXEMPLE: ON NE DEVRAIT JAMAIS AFFICHER LE MOT DE PASSE DE L'UTILISATEUR
+        // MAIS UNE VERSION HASHE
+        $hash = md5($this->motdepasse);
+        return $hash;
+    }
+
+    public function setMotdepasse ($param)
+    {
+        // IL FAUDRAIT AJOUTER DE LA SECURITE
+        if (mb_strlen($param) < 8)
+        {
+            // ERREUR
+        }
+        else
+        {
+            // SI TOUTES LES VALIDATIONS SONT OK ALORS ON CHANGE LA VALEUR
+            $this->motdepasse = $param;
+        }
+    }
+}
+
+
+$user1 = new User;
+// blocage de l'accès direct car protected
+// echo $user1->login;
+// ok car la méthode est public
+echo $user1->getLogin();
+
+echo "<hr>";
+
+// $user1->login = "une nouvelle valeur";
+$user1->setLogin("une nouvelle valeur");
+echo $user1->getLogin();
+
+```
+
+
+### METHODES ET VISIBILITE
+
+    PAR DEFAUT SI ON NE PRECISE RIEN, UNE METHODE EST EN VISIBILITE public
+    MAIS ON PEUT AUSSI DONNER UNE VISIBILITE protected OU private AUX METHODES
