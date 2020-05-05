@@ -347,3 +347,30 @@ echo $user1->getLogin();
 
     PAR DEFAUT SI ON NE PRECISE RIEN, UNE METHODE EST EN VISIBILITE public
     MAIS ON PEUT AUSSI DONNER UNE VISIBILITE protected OU private AUX METHODES
+
+
+
+## CONSEILS METHODO AGILE
+
+    https://agiliste.fr/introduction-methodes-agiles/
+
+    * Les individus et leurs interactions plus que les processus et les outils
+
+    * Des logiciels opérationnels plus qu’une documentation exhaustive
+
+    * La collaboration avec les clients plus que la négociation contractuel
+
+    * L’adaptation au changement plus que le suivi d’un plan
+
+    EN PRATIQUE:
+
+    * CONSIDERER LE CLIENT COMME UN MEMBRE DE L'EQUIPE
+        => BESOIN DE GARDER UN CONTACT REGULIER AVEC LE CLIENT
+        => FAIRE UN RDV AVEC CLIENT CHAQUE SEMAINE
+
+    * CONSEILS SCRUM POUR LE PLANNING DE DEVELOPPEMENT
+        => DEFINIR DES "SPRINTS" DE 2 OU 3 SEMAINES
+        => DECOUPER LE PLANNING EN ETAPES
+        => DEFINIR LES OBJECTIFS EN TERME DE SITE OPERATIONNEL (EN LIGNE)
+        => DEVELOPPER SUR DES CYCLES DE 2/3 SEMAINES
+        => POUR METTRE UNE NOUVELLE VERSION DU SITE EN LIGNE AVEC DE NOUVELLES FONCTIONNALITES
