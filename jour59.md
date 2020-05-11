@@ -200,11 +200,6 @@ class Astronaute                    // CLASSE ENFANT Astronaute VA HERITER D'UNE
     => public:      SEULEMENT LES METHODES ACCESSIBLES A TOUT LE MONDE...
 
 
-## SURCHARGE DES METHODES DANS LES CLASSES ENFANTS
-
-
-
-
 ## AUTRES DELIRES DE LA POO...
 
     CLASSES ABSTRAITES
@@ -224,8 +219,10 @@ class Astronaute                    // CLASSE ENFANT Astronaute VA HERITER D'UNE
         IL FAUT CREER UNE CLASSE ENFANT 
         ET DANS LA CLASSE ENFANT, ON DONNERA LE CODE MANQUANT...
 
-    EN PRATIQUE: SI VOUS AVEZ LE CHOIX, NE PAS UTILISER CETTE TECHNIQUE...
-    MAIS DANS CERTAINS FRAMEWORKS (Symfony, ...) VOUS ALLEZ RENCONTRER CETTE TECHNIQUE...
+    EN PRATIQUE: 
+    SI VOUS AVEZ LE CHOIX, NE PAS UTILISER CETTE TECHNIQUE...
+    MAIS DANS CERTAINS FRAMEWORKS (Symfony, ...) 
+    VOUS ALLEZ RENCONTRER CETTE TECHNIQUE...
 
 ```php
 <?php
@@ -245,9 +242,305 @@ abstract class MaClasseAbstraite
     }
 
 }
+```
+
+
+## SURCHARGE DES METHODES DANS LES CLASSES ENFANTS
+
+    SI ON VEUT ETRE PLUS SYMPA, IL VAUT MIEUX NE PAS UTILISER LES CLASSES ABSTRAITES
+    MAIS PREFERER LA SURCHARGE DE METHODE (OVERRIDE)
+    (NOTE: EN POO ON VA ENTENDRE DE OVERRIDE OU DE OVERLOAD... ET OVERLOAS N'EXISTE PAS EN PHP...)
+
+
+    PROBLEMATIQUE AVEC L'HERITAGE...
+    QUE SE PASSE-T-IL SI ENTRE UNE CLASSE PARENTE ET UNE CLASSE ENFANT, ON A 2 FOIS LA MEME METHODE ?
+
+
+```php
+<?php
+
+class Employe
+{
+    function travailler ()
+    {
+        echo "<h3>(Employe travailler)</h3>";
+    }
+}
+
+
+class Developpeur
+    extends Employe         // LA CLASSE ENFANT Developpeur HERITE DE LA CLASSE PARENTE Employe
+{
+    function travailler ()
+    {
+        echo "<h3>(Developpeur travailler)</h3>";
+    }
+}
+
+$developpeur = new Developpeur;
+$developpeur->travailler();         // QUELLE METHODE PHP VA APPELER ? CELLE DU PARENT OU CELLE DE L'ENFANT
+
+// PHP DONNE LA PRIORITE A LA METHODE ENFANT
+// (MOTIVATION: $developpeur EST CREE A PARTIR DE LA CLASSE ENFANT Developpeur...)
+
+
+```
+
+
+### SURCHARGE: PRATIQUE POUR AVOIR UNE METHODE GENERALE ET AJOUTER DES EXCEPTIONS
 
 
 
+```php
+<?php
+
+class Limace
+{
+
+    public function afficherComposition ()
+    {
+        echo "<h3>J'ai juste un corps</h3>";
+    }
+}
+
+class Escargot
+    extends Limace
+{
+    public function afficherComposition ()
+    {
+        echo "<h3>J'ai un corps et aussi une coquille</h3>";
+    }
+}
+
+$tabLimace = [
+   new Limace,
+   new Limace,
+   new Escargot,
+   new Limace,
+];
+
+// POUR NOUS, IL N'Y A QUE DES LIMACES...
+foreach($tabLimace as $limace)
+{
+    // POUR TOUS LES ELEMENTS ON FAIT APPEL A LA MEME METHODE
+    // MAIS SUIVANT L'OBJET ON PEUT OBTENIR UN RESULTAT DIFFERENT
+    $limace->afficherComposition();
+}
+
+```
+
+    EMPLOYES DANS UNE ENTREPRISE
+
+```php
+<?php
+
+class Employe
+{
+    function travailler ()
+    {
+        echo "<h4>JE FAIS MES 35 HEURES...</h4>";
+    }
+}
+
+
+$listeEmploye = [
+    new Employe,
+    new Employe,
+    new Employe,
+    new Employe,
+    new Employe,
+];
+
+
+foreach($listeEmploye as $employe)
+{
+    $employe->travailler();
+}
+
+```
+
+
+## COMMENT APPELER LA METHODE PARENTE SI ON A SURCHARGE CETTE METHODE DANS UNE CLASSE ENFANT
+
+
+    https://www.php.net/manual/fr/language.oop5.paamayim-nekudotayim.php
+
+```php
+<?php
+
+class Employe
+{
+    function travailler ()
+    {
+        echo "<h4>JE FAIS MES 35 HEURES...</h4>";
+    }
+}
+
+
+class Testeur
+    extends Employe
+{
+    function travailler ()
+    {
+        // SI ON VEUT FAIRE APPEL A LA METHODE DANS LA CLASSE PARENTE
+        parent::travailler();
+        echo "<h4>JE FAIS MES TESTS...</h4>";
+    }
+    
+}
+
+```
+
+    PAR DEFAUT: LA METHODE ENFANT REMPLACE LA METHODE PARENT, 
+        MAIS JE PEUX DECIDER D'APPELER AUSSI LA METHODE PARENT AVEC parent::
+
+
+## INTERFACES
+
+
+    UNE INTERFACE DEFINIT SEULEMENT DES METHODES SANS CODE (SANS CORPS...)
+
+    https://www.php.net/manual/fr/language.oop5.interfaces.php
+
+
+    => A QUOI CA SERT SI IL N'Y A PAS DE CODE ???
+    => UNE INTERFACE EST UN CONTRAT ENTRE DEVELOPPEURS
+
+```
+<?php
+
+// CLASSE ABSTRAITE => CLASSE INCOMPLETE
+// ON A QUAND MEME DU CODE MAIS IL MANQUE UN BOUT
+abstract class MaClasseAbstraite
+{
+    asbtract function faireAbstract ();
+
+    public function faireTravail()
+    {
+        echo "(LE CODE QUI VA BIEN)";
+    }
+}
+
+// IL N'Y A AUCUN CODE DANS UNE INTERFACE
+// ATTENTION: ON UTILISE interface ET PAS class
+interface MonInterface
+{
+    // METHODES SANS CORPS...
+    public function faireA ();
+    protected function faireB ();
+    private function faireC ();
+
+}
+
+```
+
+
+    EN PRATIQUE:
+        ON A UN DEV1 QUI CODE LA CLASSE
+        ET ON A UN DEV2 QUI VA APPELER LES METHODES DE CLASSE DE DEV1
+        => ILS SE METTENT D'ACCORD SUR LES NOMS ET LES PARAMETRES DES METHODES
+
+```php
+<?php
+
+// AU DEBUT, LES 2 DEVS SE METTENT D'ACCORD SUR UNE INTERFACE
+interface MonInterface1
+{
+    // METHODES QUI DOIVENT ETRE CREEES
+    function afficherPage ();
+    function envoyerEmail ();
+}
+
+// CHAQUE DEV PEUT TRAVAILLER DANS SON COIN
+
+// DEV1
+class MaClasse1
+    implements MonInterface1        // LE DEV1 S'ENGAGE ICI A RESPECTER MonInterface1
+{
+    // PHP VA VERIFIER SI LES METHODES SONT BIEN DEFINIES
+    // => SINON PHP VA PREVENIR AVEC UNE ERREUR
+    // Fatal error: Class MaClasse1 contains 2 abstract methods and must therefore be declared abstract 
+    // or implement the remaining methods 
+
+    function afficherPage ()
+    {
+        // ATTENTION: PHP SE CONTENTE DE VERIFIER QUE LE BLOC D'ACCOLADE EST PRESENT
+        // MAIS IL PEUT ETRE VIDE ;-p
+    }
+
+    function envoyerEmail ()
+    {
+
+    }
+}
+
+
+// DEV2
+class MaClasse2
+{
+
+    function faireTravail()
+    {
+        // JE PEUX UTILISER LE CODE DE DEV1
+        $objet = MaClasse1;
+        $objet->afficherPage(); // GRACE A L'INTERFACE, LE DEV2 SAIT QUELLE METHODE IL PEUT APPELER
+    }
+}
+
+```
+
+
+### TRAITS
+
+    https://www.php.net/manual/fr/language.oop5.traits.php
+
+    => COMPOSITION
+    => PLUS FLEXIBLE
+
+    AU LIEU DE FAIRE DE L'HERITAGE, ON PEUT PREFERER FAIRE DE LA COMPOSITION
+
+    ON PEUT UTILISER LE CODE DU TRAIT COMME SI C'ETAIT LE CODE DE LA CLASSE
+
+    AVANTAGE: ON PEUT COMPOSER UNE CLASSE AVEC PLUSIEURS TRAITS
+
+    ATTENTION: ON NE PEUT PAS CREER D'OBJETS SUR UN TRAIT
+        ALORS AVEC L'HERITAGE, ON PEUT CREER DES OBJETS AVEC LA CLASSE PARENTE
+
+```php
+<?php
+
+trait MetierParent
+{
+    public $nom;
+    function getNom()
+    {
+        return $this->nom;
+    }
+}
+
+class Docteur
+{
+    // ATTENTION: ON EST L'INTERIEUR DU {}
+    use MetierParent;
+}
+
+
+class Astronaute
+{
+    // ATTENTION: ON EST L'INTERIEUR DU {}
+    use MetierParent;
+
+}
+
+$docteur = new Docteur;
+$docteur->nom = "WHO";
+echo $docteur->getNom();
+
+$astronaute = new Astronaute;
+$astronaute->nom = "BUCK ROGERS";
+echo $astronaute->getNom();
+
+```
 
 
 
