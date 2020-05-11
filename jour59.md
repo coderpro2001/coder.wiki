@@ -34,9 +34,9 @@ https://us02web.zoom.us/j/89167835349?pwd=TjlPeXRLanZqblJ4YWhTYzkwZWptQT09
     11H00 - 11H15 PAUSE CAFE
     11H15 - 12H30 EXERCICES POO
     12H30 - 13H30 PAUSE DEJEUNER
-    13H30 - 15H30 PROJET CLIENT
+    13H30 - 15H30 CODE ZERO CMS EN POO
     15H30 - 15H45 PAUSE GOUTER
-    15H45 - 17H30 INDIVIDUEL
+    15H45 - 17H30 INDIVIDUEL / PROJET CLIENT
 
 ## COURS POO
 
@@ -543,6 +543,64 @@ echo $astronaute->getNom();
 ```
 
 
+## POINT ENTREE UNIQUE
+
+
+    ON PEUT RAJOUTER UNE CONFIGURATION POUR APACHE
+    DANS UN FICHIER .htaccess
+
+    CE FICHIER VA ACTIVER LES RE-ECRITURES D'URLS
+    => EN ANGLAIS REWRITE RULES
+
+    https://httpd.apache.org/docs/2.4/fr/rewrite/intro.html
+
+
+    HISTORIQUEMENT LES MODULE DE REWRITE_RULES
+    EST UN MODULE OPTIONNEL DE APACHE
+    EN PRATIQUE, EN 2020, IL EST ACTIF SUR LA PLUPART DES SERVEURS APACHE...
+    (ATTENTION SUR MAC AVEC MAMP... DES FOIS IL N'EST PAS ACTIVE...)
+
+    SI LA RACINE DU SITE EST SUR CETTE URL
+    http://localhost/simplon/coder/cms-poo/
+    ALORS IL FAUT DONNER SUR LA LIGNE
+    RewriteBase /simplon/coder/cms-poo/
+
+    SUR UN VRAI SITE, ON AURAIT
+    https://monsite.fr/
+    ALORS IL FAUT DONNER SUR LA LIGNE
+    RewriteBase /
+
+
+    => AVANTAGES
+    * LE NAVIGATEUR CROIT DEMANDER DES FICHIERS
+        MAIS LE SERVEUR REPOND CE QU'IL VEUT
+        => SECURITE: ON CACHE LA PARTIE SERVEUR
+    * SI ON VEUT FAIRE UN SITE AVEC DES MILLIERS DE PAGE
+        => ON N'AURA PAS BESOIN D'AVOIR UN FICHIER PAR PAGE ;-p
+        => TOUTES LES PAGES SERONT PRISES EN CHARGE PAR index.php ;-p
+            
+
+```
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /simplon/coder/cms-poo/
+
+# CAS1: SIMPLE LE NAVIGATEUR DEMANDE index.php ON LUI DONNE
+RewriteRule ^index\.php$ - [L]
+
+# CAS2: PLUS COMPLIQUE, 
+# SI LE NAVIGATEUR DEMANDE UNE URL
+#                   QUI N'EST PAS UN FICHIER (!-f)
+RewriteCond %{REQUEST_FILENAME} !-f
+
+#                   QUI N'EST PAS UN DOSSIER (!-d)
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# ALORS ON DELEGUE LE TRAVAIL A index.php
+RewriteRule . /simplon/coder/cms-poo/index.php [L]
+
+</IfModule>
+```
 
 
 
