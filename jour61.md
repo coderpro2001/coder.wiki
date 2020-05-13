@@ -83,4 +83,149 @@ AUTRES ?
 
     (POSSIBILITES DE CHANGER LE CSS AVEC DES THEMES...)
 
+## EXOS POO
+
+### EXO1
+
+    CREER UN FICHIER poo-exo1.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
+
+```php
+<?php
+// AJOUTER LE CODE POUR AFFICHER coucou
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+
+// CODE NON MODIFIABLE 
+// (LAISSER CE CODE TEL QUEL SINON TU PAIES UNE AMENDE...)
+$objet = new Exo1;
+
+```
+
+
+### EXO2
+
+    CREER UN FICHIER poo-exo2.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
     
+```php
+<?php
+// AJOUTER LE CODE POO POUR AFFICHER
+/*
+(header)
+(section)
+(footer)
+*/
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+
+// CODE NON MODIFIABLE 
+// (LAISSER CE CODE TEL QUEL SINON TU PAIES UNE AMENDE...)
+// CODE NON MODIFIABLE
+$objetHeader    = new Header;
+$objetSection   = new Section;
+$objetFooter    = new Footer;
+
+```
+
+### EXO3
+
+    CREER UN FICHIER poo-exo3.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
+    
+```php
+<?php
+// AJOUTER LE CODE MANQUANT EN POO
+// POUR AFFICHER
+// (header)
+// (LE CONTENU DE MA PAGE)
+// (footer)
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+// CODE NON MODIFIABLE
+$objetPage = new Page;                              
+$objetPage->setContenu("LE CONTENU DE MA PAGE");    
+$objetPage->afficher();                             
+
+
+```
+
+### EXO4
+
+    CREER UN FICHIER poo-exo4.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
+    
+```php
+<?php
+
+// AJOUTER LE CODE MANQUANT EN POO
+// POUR AFFICHER
+/*
+
+(header)
+(SECTION1)
+(SECTION2)
+(SECTION3)
+(footer)
+
+*/
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+// CODE NON MODIFIABLE
+$objetPage = new Page;                     
+$objetPage->ajouterContenu("SECTION1");
+$objetPage->ajouterContenu("SECTION2");
+$objetPage->ajouterContenu("SECTION3");
+$objetPage->afficherListe();
+
+```
+
+### EXO5
+
+    CREER UN FICHIER poo-exo5.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
+    
+```php
+<?php
+// AJOUTER LE CODE MANQUANT EN POO
+// POUR AFFICHER
+/*
+(CODE DU HEADER)
+(CODE DE LA SECTION1)
+(CODE DE LA SECTION2)
+(CODE DU FOOTER)
+*/
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+// CODE NON MODIFIABLE
+$objet1 = new PageV2;
+$objet1->ajouter("header", "(CODE DU HEADER)");
+
+$objet2 = new PageV2;
+$objet2->ajouter("footer", "(CODE DU FOOTER)");
+
+$objet3 = new PageV2;
+$objet3->ajouter("section1", "(CODE DE LA SECTION1)");
+
+$objet4 = new PageV2;
+$objet4->ajouter("section2", "(CODE DE LA SECTION2)");
+
+$objet5 = new PageV2;
+$objet5->afficherTab(["header", "section1", "section2", "footer"]);
+
+
+```
+
+
+
+
