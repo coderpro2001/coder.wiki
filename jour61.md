@@ -446,3 +446,71 @@ CODEHTML;
 
 ```
 
+## Daily Standup Meeting (DSM)
+
+    * PODOLOGUE
+        https://podologue.coderpro.fr
+        https://podologue.coderpro.fr/wp-admin/
+        CONTACT/RESERVATION ***
+        ----------
+        baptiste
+        frank
+        yacine
+        melodie
+
+    * POLAR
+        https://sangpoursang-polar.coderpro.fr
+        https://sangpoursang-polar.coderpro.fr/wp-admin/
+        BLOG ***
+        ----------
+        guillaume
+        zakaria
+        mohamed
+        (GERARD EN GUEST STAR...)        
+
+    * FERME
+        https://ferme.coderpro.fr
+        https://ferme.coderpro.fr/wp-admin/
+        ECOMMERCE ****
+        ----------
+        hussein
+        virginie
+        yvan
+        sadadine
+
+    * ASSOCIATION APPRENDRE
+        https://apprendre.coderpro.fr
+        https://apprendre.coderpro.fr/wp-admin/
+        SITE VITRINE / CONTACT ***
+        ----------
+        neslihan
+        ismael Al
+        ismael Ay
+        merve
+
+    * LOCATION BATEAU
+        https://seaboat.coderpro.fr
+        https://seaboat.coderpro.fr/wp-admin/
+        RESERVATION ****
+        ----------
+        pierre guillaume
+        isabelle
+        fahad
+        claude
+
+    * BOUTIQUE BEBE
+        + site créé
+        https://aupaysdange.coderpro.fr
+        https://aupaysdange.coderpro.fr/wp-admin/
+        ECOMMERCE ****
+        ----------
+        jafor
+        ange
+        maxime
+
+
+## PUBLICITE ADSENSE
+
+    GAGNER DE L'ARGENT EN AFFICHANT DES PANNEAUX PUBLICITAIRES SUR SON SITE
+    
+    https://www.google.com/intl/fr_fr/adsense/start/
