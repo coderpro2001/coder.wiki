@@ -39,7 +39,7 @@ MARDI   LH
 12H30-13H30 PAUSE
 13H30-15H30 OPQUAST
 15H30-15H45 PAUSE
-15H45-17H30 INDIVIDUEL / GROUPE
+15H45-17H30 INDIVIDUEL / PROJET GROUPE
 
 
 
@@ -93,6 +93,41 @@ https://kinsta.com/fr/base-de-connaissances/mapping-domaines-multisites-wordpres
 https://www.elegantthemes.com/documentation/divi/
 
 ET AUSSI LES TUTOS VIDEOS...
+
+## TODOMVC
+
+
+APP TODOLIST (CRUD) EN VANILLA JS ET AVEC LES DIFFERENTS FRAMEWORKS JS...
+
+http://todomvc.com/
+
+
+## LEAFLET JS
+
+https://leafletjs.com/index.html
+
+## GOOGLE MAPS
+
+https://developers.google.com/maps/documentation/javascript/examples
+
+## YOUTUBE API
+
+https://developers.google.com/youtube/v3/code_samples/javascript?hl=fr
+
+
+## BABYLONJS (MOTEUR 3D)
+
+https://doc.babylonjs.com/examples/
+
+
+## PHASER (MOTEUR DE JEU EN 2D)
+
+https://phaser.io/examples/v3/view/games/breakout/breakout
+
+## D3JS (DATA VISUALISATION)
+
+https://d3js.org/
+
 
 
 
