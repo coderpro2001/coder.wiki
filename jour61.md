@@ -446,6 +446,192 @@ CODEHTML;
 
 ```
 
+### EXO9
+
+    CREER UN FICHIER poo-exo9.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
+    
+```php
+<?php
+
+// AJOUTER LE CODE MANQUANT EN POO
+// POUR AFFICHER
+/*
+<header>
+    <h1>TITRE1</h1>
+    <nav>
+        <ul>
+            <li><a href="index.php">accueil</a></li>
+            <li><a href="galerie.php">galerie</a></li>
+            <li><a href="contact.php">contact</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <section>
+        <h2>TITRE DE LA SECTION1</h2>
+        <div class="container">
+            <div>
+                BLOC1
+            </div>
+            <div>
+                BLOC2
+            </div>
+        </div>
+    </section>
+    <section>
+        <h2>TITRE DE LA SECTION2</h2>
+        <div class="container">
+            <div>
+                BLOC3
+            </div>
+            <div>
+                BLOC4
+            </div>
+            <div>
+                BLOC5
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    TOUS DROITS RESERVES
+</footer>
+*/
+
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+
+// CODE NON MODIFIABLE
+$page     = new PageMax;
+
+$page
+    ->ajouterInfo("h1",         "TITRE1")
+    ->ajouterInfo("footer",     "TOUS DROITS RESERVES")
+    ->ajouterInfo("section1",   "TITRE DE MA SECTION1")
+    ->ajouterInfo("section2",   "TITRE DE MA SECTION2")
+    ->ajouterInfo("bloc1",      "BLOC1")
+    ->ajouterInfo("bloc2",      "BLOC2")
+    ->ajouterInfo("bloc3",      "BLOC3")
+    ->ajouterInfo("bloc4",      "BLOC4")
+    ->ajouterInfo("bloc5",      "BLOC5")
+
+    ->ajouterMenu("accueil",    "index.php")
+    ->ajouterMenu("galerie",    "galerie.php")
+    ->ajouterMenu("contact",    "contact.php")
+
+    ->ajouterBloc("section1",   ["bloc1", "bloc2"])
+    ->ajouterBloc("section2",   ["bloc3", "bloc4", "bloc5"])
+
+    ->afficherHTML();
+
+```
+
+### EXO10
+
+    CREER UN FICHIER poo-exo10.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
+
+
+```php
+<?php
+
+// AJOUTER LE CODE MANQUANT EN POO
+// POUR AFFICHER
+/*
+
+(avant)
+(mon contenu)
+(apres)
+
+*/
+
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+
+// NE PAS MODIFIER LE CODE SUIVANT
+// A LA SYMFONY...
+// https://symfony.com/doc/current/page_creation.html
+
+class Response
+{
+    // PROPRIETES
+    protected $contenu;
+
+    // METHODES
+    function __construct($contenu)
+    {
+        $this->contenu = $contenu;
+    }
+
+    function afficherHTML()
+    {
+        echo "(avant)";
+        echo $this->contenu;
+        echo "(apres)";
+    }
+}
+
+
+$objetController    = new Controller;
+$objetResponse      = $objetController->gererPage();
+$objetResponse->afficherHTML();
+
+```
+
+
+### EXO11
+
+    CREER UN FICHIER poo-exo11.php
+    POUR COMPLETER LE CODE...
+    (ATTENTION: VOUS NE DEVEZ PAS MODIFIER LE CODE APRES LA LIGNE "CODE NON MODIFIABLE")
+
+
+```php
+<?php
+
+// AJOUTER LE CODE MANQUANT EN POO
+// POUR AFFICHER
+/*
+
+(header)
+(mon contenu)
+(footer)
+
+*/
+
+
+// ... AJOUTER VOTRE CODE DIRECTEMENT ICI ...
+
+
+// NE PAS MODIFIER LE CODE SUIVANT
+class View
+{
+    // METHODES
+    function afficherContenu()
+    {
+        echo "(header)";
+        echo $this->lireContenu();
+        echo "(footer)";
+    }
+
+    function lireContenu()
+    {
+        return "coucou";
+    }
+}
+
+$objet = new MaView;
+$objet->afficherContenu();
+
+```
+
+
+
 ## Daily Standup Meeting (DSM)
 
     * PODOLOGUE
