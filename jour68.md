@@ -1,0 +1,12 @@
+JOUR 68
+LIENS
+LIVESHARE
+
+...
+
+ZOOM
+
+https://us02web.zoom.us/j/85192949768?pwd=bkwwR3JoanNPV2Nmei9ZeVRJajB3dz09
+
+HOW ARE U TODAY ?
+PLANNING DE LA JOURNEE
