@@ -1,6 +1,6 @@
 # Lien pour le live share :
 
-https://prod.liveshare.vsengsaas.visualstudio.com/join?E884BB7C07EF83EF5334C312053927784212
+https://us02web.zoom.us/j/87970212165?pwd=c3VmbXdDR2hLbmpIOHF0OVU5dE54dz09
 
 # Lien pour Zoom
 
