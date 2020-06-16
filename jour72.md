@@ -11,4 +11,3 @@ https://us02web.zoom.us/j/88229769899?pwd=U090SWlxS0djQkRNak5qYlQyOVM0dz09
 - 13h30 : entretien Eurêka
 - (14h00 : entretien client pour le groupe projet "Sang pour sang")
 - Après entretien Eurêka : correction des premiers exercices js
-- 15h45 : Session Opquast (1h30)
