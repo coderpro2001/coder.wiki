@@ -2,7 +2,7 @@
 
 # Lien pour Zoom
 
-https://us02web.zoom.us/j/84132819488?pwd=QXJBWlhGVURmc1FOL1BNZ0M1VzJyUT09
+https://us02web.zoom.us/j/89105047562?pwd=cm40bGdtQ0YxOWJTQkhNSGcySStOQT09
 
 ## Aujourd'hui
 
