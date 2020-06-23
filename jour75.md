@@ -95,3 +95,25 @@ Oubli : driver php-sqlite3 :
 sudo apt-get install php-sqlite3
 ```
 sudo apt install sqlitebrowser
+
+# Faux serveur smtp 
+npm install maildev
+Pour le lancer : 
+ ./node_modules/maildev/bin/maildev
+ Ou sinon on peut faire l'installation en global : 
+ npm install -g maildev
+ pour le lancer : 
+ maildev
+
+
+Configuration dans le fichier .env : 
+```
+MAIL_MAILER=smtp
+MAIL_HOST=localhost
+MAIL_PORT=1025
+MAIL_USERNAME=null
+MAIL_PASSWORD=null
+MAIL_ENCRYPTION=null
+#MAIL_FROM_ADDRESS=laravel@test.org
+#MAIL_FROM_NAME="${APP_NAME}"
+```
