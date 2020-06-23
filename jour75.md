@@ -23,8 +23,16 @@ On ne travillera pas dans le répertoire htdocs, nous utiliserons le serveur de 
 
 Nous allons installer les paquets pré-requis : 
 ```
-sudo apt install php php-xml php-pdo composer php-mbstring php-tokenizer php-json
+sudo apt install php php-xml php-pdo composer php-mbstring php-tokenizer php-json php-sqlite3 sqlitebrowser sqlite
 ```
+Après cette installation, il se peut que vous n'arriviez plus à accéder à votre localhost contenant wordpress. C'est parcequ'un autre apache a été installé.  
+Pour corriger cela, on va le stopper, le désactiver et realncer lampp
+``` 
+sudo systemctl stop apache2
+sudo systemctl disable apache2
+sudo /etc/init.d/lampp start
+```
+
 
 Ensuite, on va choisir un répertoire pour l'installation du projet laravel. Le repétoire que vous souhaitez tant que : 
  - Vous vous en souvenez et parvenez à y accéder facilement
@@ -36,31 +44,41 @@ composer create-project --prefer-dist laravel/laravel simplon-laravel
  ```
 Remarque : Composer est gestionnaire de php avec gestion de dépendances. 
 
-ON initialise le dépôt git en local :
+On initialise le dépôt git en local :
  ```
  git init
+```
+On modifie le fichier .git/config pour y ajouter les champs suivants :
+Créer le repository sur github SANS CREER LE FICHIER README.md 
+
+ ```
+[remote "origin"]
+    url = https://Username:Password@github.com/username/simplon-laravel.git
+    fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+    remote = origin
+    merge = refs/heads/master
+[user]
+    name = username
+    email = username@gmail.com
+ ```
+
+On synchronise le repository. 
+```
+git pull
+```
+On prépare pour le push 
+```
  git add .
  git commit -m "Création projet laravel - first commit"
  ```
-
- Créer le repository sur github et copier l'url 
-On ajout notre nouveau repository au git de notre projet  
- ```
- git remote add origin http://github/????????
- ```
-
- On  peut vérifer que ça a fonctoinné en tapant la commande : 
- ```
- git remote -v 
- ``` 
 
  On peut mainteant faire note premier push 
  ```
  git push origin master
  ```
 
- git pull --allow-unrelated-histories
-
+### Lancement d'un serveur de développement local 
 Pour lancer le serveur, on utilise la commande artisan qui est la boîte à outil de Laravel : 
 ```
 php artisan serve
@@ -81,6 +99,22 @@ Il faut aussi installer le binaire sqlite sur le système :
 ```
 sudo apt install sqlite
 ```
+Configuration du fichier .env
+
+##### Pour Windows ######
+#DB_CONNECTION=mysql
+#DB_HOST=127.0.0.1
+#DB_PORT=3306
+#DB_DATABASE=laravel_db
+#DB_USERNAME=root
+#DB_PASSWORD=
+#########################
+
+##### Pour linux ####
+DB_CONNECTION=sqlite
+DB_DATABASE=/chemin_absolu_de_votre_projet???/simplon-laravel/database/database.sqlite
+DB_FOREIGN_KEYS=true
+#####################
 
 
 pour installer facilement l'authentification : 
